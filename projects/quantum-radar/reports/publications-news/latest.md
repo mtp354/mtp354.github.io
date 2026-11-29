@@ -1,6 +1,6 @@
 # Quantum publications and news digest
 
-_Generated: 2026-11-27 11:17 UTC_
+_Generated: 2026-11-29 11:17 UTC_
 
 ## Publications
 
@@ -66,62 +66,62 @@ _Generated: 2026-11-27 11:17 UTC_
 
 ## News
 
-1. [Pasqal Leads EU-Backed Project on Quantum Error Correction - HPCwire](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMjZJWWJCS3R5QkpzaVBrWnl4cXZtMTlyR0RCeC1EUG80WjlwSmtoQnF0MW1CYy1kdVlFeElhVGZmMmprRERmOUxOaXBodWRtRks3RDRja3I0bklzTEREdzZ4MXRQZ0dVc3N5ampSMnZIM2JqSElsSk9lNEVVUlRtZGJ3OURwU2pSRDJhdnlxdkdaYU9Ld3lIMU1KOGY?oc=5)
-   - Published: 2026-11-24
-   - Query bucket: neutral atom quantum computing
-   - Matched: quantum computing, error correction, neutral atom
+1. [IBM quantum computing roadmap targets 200 logical qubits for Starling by 2029 - The Cryptonomist](https://news.google.com/rss/articles/CBMid0FVX3lxTE9LSmRYa3R2Wk5ZV2lMU2Y4ZE9vWktwSldGeko4WDd5V1ZOcEZOR0pPUW9Fem92Ql8zaUlXN2gyaVBfSXlYNElFcmpqWnJtejZQTG15M0hDYjN2VTlDYlgyU1NtNW5ybC1GTXFISjNNb0I0Wk1vR2Vz?oc=5)
+   - Published: 2026-11-28
+   - Query bucket: quantum error correction
+   - Matched: quantum computing, error correction, logical qubit
 
-2. [QuEra Joins $12 Million DOE Project on AI-Designed Quantum Error Correction - The Quantum Insider](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRW11d0xOVFhHS0JfaXFvTUxaNnh2aGd2TXk5b1V2TDRXRktfVTRwNlZ1bHZwYnZvRUxrY3EtaU1kR1VPdDJQMGNmNGs0cXlNOFd3UENiaDVmSHlOODRXNk5wTVoyZHRBN1BGSG1HMm1UQVBGeWNxNGd6VEJiMzdUbkFFTF9rQmRqM0dqNXM1c0k3SDh4?oc=5)
-   - Published: 2026-11-23
-   - Query bucket: neutral atom quantum computing
-   - Matched: quantum computing, error correction, neutral atom
-
-3. [Finding faster quantum algorithms with agents and formal verification - Google DeepMind](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHgtLVdkZ2RMbU9jQTdrTS1ZeVpJaTBSTERLM2RObThRYmRtQW9kNW8ycUxLX3ozSXJDcTM5cHdsMjNYME5hWmM4anJUREVMMG9ndzQwdlVWVS1DdVhHcnZqclBQUDNoNmtmeEYwbWxqdlB0ZkpVMWVXUnpEb0oxcHJFUTd2bzcwd1phVWtPRzRiSEFmWFdNNzBsSmNYWVlX?oc=5)
-   - Published: 2026-11-23
-   - Query bucket: quantum computing
-   - Matched: quantum computing, quantum algorithm, verification
-
-4. [IBM advances modular quantum hardware for Starling - The Engineer](https://news.google.com/rss/articles/CBMihwFBVV95cUxNNmRrOFlaRnhsYU5qQXdrR3pDa2h4QlphWnl6dFREMEhBcEJJOUlIUHY2SlNzMEtZYnBWN2xwOEJ1Z1dZLTlzYVhwbnZmMHFRME01U293MTIycE5mYTlOdjJ1RS0wbWExSWpmMl9obVZWRENUd09jUXN1azl4TEZPVTd0Qkw0V0k?oc=5)
+2. [Quantum Error Correction Takes Centre Stage At Leaning Into Fault Tolerance 2027 - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3MwQlRmNG80WXlCTjNDSG04SjFDTVQtalpXRVJFcktKR3llb28yR3F1S1p3dFViX2dWeGg5WjVBcUFIWXpIQ012VUlVYVJIamVhVUhGTjQtMFR2UXE5aUphazJaMks3WEpoOFV0SE9Na3NuUjM3MHhlajBpeHNrM3dmQQ?oc=5)
    - Published: 2026-11-27
+   - Query bucket: fault tolerant quantum computing
+   - Matched: quantum computing, fault tolerance, error correction
+
+3. [Infleqtion's Sqale Entangles 30 Logical Qubits With 80 Atoms - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMigwFBVV95cUxNVnB5VXl5dUdYMWZ3MHZsdDhYSlFUN3dkVnNDZkswVkVUWE9Zb3licjJqSUdLd2E4cC04RUtmclJFZGU1ZE4yUkI2MHJDejZPcGl2dXZYcDQ4OE5qU1VyRWRQdkU0QVI1M2JiREVFMDA1cGdmSmVMOGNTMTdWRV9MN2pKcw?oc=5)
+   - Published: 2026-11-20
+   - Query bucket: neutral atom quantum computing
+   - Matched: quantum computing, logical qubit, neutral atom
+
+4. [memQ and Infleqtion Sign MoU to Validate Quantum Networking Interoperability for Distributed Neutral-Atom Systems - Quantum Computing Report](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVHhpSGE2WWpMNl9OWTZNYXQtaEJCNWlteXNFNGxKUWhQWTM0eEtoSXVtbmJUYkRfM2JHR2xudl9zbU1CcXdMSndCVENHVDNnVnlVSFNtUi03VnQ2OFZUX3ZFWjJXWmVrZDV3ZE5mUXpkaGpJUnR2T21qZEN1Yi1DWmNzTE9tN1AxSDZUaDlYdmJHWE5yWW01eGw4OUNGR3lNYk9GTElMQWl5NGE5Mk5iMUdNd0cxNEFTeFNiTkZ3LWpLN0hWR282WnV0Ql9qR3Q4d3l6UGpfTHhGUU5NR0lETVBpc9IB6AFBVV95cUxOZFNtQnNoOTBjZG1LZlhpc0Z6QmV2a3Uyd3I4VmxWY2RqVnlXOHZ6WVE5ZnN2SUs2U09WTnE5UjNqcER6TGZCMUI4bk5VeUJfeF82WERtejVmTEpfTW00dnJmSVBfWEtfMVhFcGpHWGZkam8zOEhpZFEtcDhtd0tFRVotX0RSREZQUmJJTWl1LVRCT0gwbWd1TW1CSklsdjNqUmJIVE5xd3psem5YOGNnTVhwMFpkM3k4WFBqaE1zOEs5VWdtRHN3aklzVVlnM3BTeHNvNEJBTjJOZ1dwbl9UUlZLTWZmQXIz?oc=5)
+   - Published: 2026-11-19
+   - Query bucket: neutral atom quantum computing
+   - Matched: quantum computing, neutral atom, quantum network
+
+5. [Tsukuba Team Finds Faster Quantum Algorithm For Travelling Salesman Problem - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlFYRGVXejdFNEp6ZGVVTjJGTW5YX3dXUFpEdE94U0w3UWJycWszWFVmT3U5T3p1ckoyeTg4dmJsdFN1cTlqUWdNQ2pjalpoU3l4Vm9lWGgxZWlHUU84QXRZZURoMnVHU3p1Y1pMdldHR3pqX1pabmNKb2JMSDJ2ZEtBcTlNcUk5MndiWXRvMko5MWx1Ymc?oc=5)
+   - Published: 2026-11-29
    - Query bucket: quantum computing
+   - Matched: quantum computing, quantum algorithm
+
+6. [The Investor’s Guide to Quantum Computing, Part 1 - Quantum Computing Report](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0NXR1ZmZl9xVUwtZG5YbzUzNFR4UC00czdaeDQtWExZQjM1c2FhSURJaU90enpiZ3ZpenJVaUt2N0paWC1uSEJpQUZPcVJGaW9VYVIwa3F4UW11RXh3bk9mbV9MbTNBcklvdDFzZ1ZPY0NBV1lnaDhKRGMwSVZUM05VMTM2U1gzRGJn0gGQAUFVX3lxTE42cXRja05xZmxfR29nXzNsUDRMQ0RHMmY2b3JOV1A4SjhhRXJCWDVhemZwR0lnVl9oc29OQk02a1VaYXV4T1c5dWdZRmhkdExKMEhUS29Ka0hYdG94SThBVkpJMkNkRXNVWEs4VkM3WEM4LWxWbFVvRXFLbHgxVkRiazJGRHVaai13aVVsZmdsdw?oc=5)
+   - Published: 2026-11-28
+   - Query bucket: neutral atom quantum computing
+   - Matched: quantum computing, neutral atom
+
+7. [Vector Singularity raises second round within six months as Alibaba makes first quantum computing investment - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5VVndPdzdLU0oxNU1POUdOVkFmZDBYaUt0SDBSSWJXU3kzSTFGbm5YRXd0blM5YlBkclg0V2dCOGNGbmk0NkNGV3NfLW5rTEdmVkZCUklGQUM5MmFrTW81RllYcXA5X21nNE9GMkFrcVhyLUpEM3c?oc=5)
+   - Published: 2026-11-28
+   - Query bucket: neutral atom quantum computing
+   - Matched: quantum computing, neutral atom
+
+8. [Leonardo DRS Receives Contract to Develop Infrared Focal Plane Array: Week in Brief: 11/27/26 - Photonics Spectra](https://news.google.com/rss/articles/CBMijwFBVV95cUxQVHo5T3M4bzh3R1JvMkRjR3FMYWwyaW93ZURyV25fNHRMV3NXd2l4a09keWw5bkZOeXlsYlBFQ3otQU4ydkxVUEZTUmtlNnhJSENXZTlQZVMzanhBWnFoaXFMdjZ2TWk5bE5oN2FYRE1ZSUNBd1FPNlc1S1BjYUxULUZnM291T0tWb0g5bS1pMA?oc=5)
+   - Published: 2026-11-27
+   - Query bucket: neutral atom quantum computing
+   - Matched: quantum computing, neutral atom
+
+9. [Researchers Unify Theories Of Quantum Fault Tolerance - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMikgFBVV95cUxOLWdGSW5ITzNaTUFrcWJfeVhKVHMwM2NDWEpwZ2ZUcDdfUTNuRFpOamZFckJ5Sngzd0NyV3d5WHl2b3NuY1RKYVN2NHJadWJ3cEhneHhmYlVueUxwaXhMQTlHRWdVLURZSXF0b1FVSDRUamRuZUVhd2lMaXE1V3lndjhkT0NpS1dWOFhSQTdIREpWdw?oc=5)
+   - Published: 2026-11-27
+   - Query bucket: fault tolerant quantum computing
+   - Matched: quantum computing, fault tolerance
+
+10. [IBM advances modular quantum hardware for Starling - The Engineer](https://news.google.com/rss/articles/CBMihwFBVV95cUxNNmRrOFlaRnhsYU5qQXdrR3pDa2h4QlphWnl6dFREMEhBcEJJOUlIUHY2SlNzMEtZYnBWN2xwOEJ1Z1dZLTlzYVhwbnZmMHFRME01U293MTIycE5mYTlOdjJ1RS0wbWExSWpmMl9obVZWRENUd09jUXN1azl4TEZPVTd0Qkw0V0k?oc=5)
+   - Published: 2026-11-27
+   - Query bucket: fault tolerant quantum computing
    - Matched: quantum computing, modular quantum
 
-5. [Alibaba Makes First Quantum Company Investment During Tech De-Bubbling Era - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrVURNRlduZ3hkYkNoazNoQWlyTnpuRTg0RmVBZjJkc2c4SlhyVWVwSkRZcUFpYldLR1VfZmRFU01HdFhpWmtDajFFaGVJTkFvajZj?oc=5)
-   - Published: 2026-11-27
-   - Query bucket: neutral atom quantum computing
-   - Matched: quantum computing, neutral atom
-
-6. [Riverlane’s Code Cuts Qubit Count For Error Correction By A Third - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMifkFVX3lxTFBOM0h0NUdzdGpGTHljdGxoZFBVdDlmZS1hSUVHUVZ4UExDU19NSFVpLTE0cksyMW9ENG1VQjREd3E5SWRVMGFtVXhpckV3OWF3UDlrZksxTGw5OHN0LXFrTXU5aFJKNTBfbjFfUkd3b0RwUFlsZTNwZFhVb2tRUQ?oc=5)
-   - Published: 2026-11-27
-   - Query bucket: quantum computing
-   - Matched: quantum computing, error correction
-
-7. [Portfolio Optimization Runs Natively On A Photonic Quantum Computer - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMiiwFBVV95cUxONmFlOW5ybUtfUXpHSWJPVWNaaDI5aXZMYWJ0RGphZHF1MVVHTi1HTnNadlZ6Y0dETFg3akVuNmRMV1AwdlBmYWxvbHY1eHYtUzVYbDVuckJzek9ZUzhqeTJOTEN1YWpwRU9NZTQyLV9KcUw4amV6V2tOUzc1bXVsTVBSLWFtU0RfQjY4?oc=5)
-   - Published: 2026-11-26
-   - Query bucket: quantum computing
-   - Matched: quantum computing, photonic quantum
-
-8. [Planqc And SAP Expand Quantum Computing Partnership - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMiekFVX3lxTE5jTDV0U3VJcDVkamJ2R0ZoUlFWMDVvNHgyM3RWQlJ4bFR1SEdjNnpCMVJBbHRsZlpqRXJpaEY3Nk1JUWEwQlBaNFRyUkVWV25xRFlld1ZHSjZmY0RSOTJ3LVNOVUdNd0lLVGdjejBCczZQR1NSRDZzT29B?oc=5)
+11. [Planqc And SAP Expand Quantum Computing Partnership - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMiekFVX3lxTE5jTDV0U3VJcDVkamJ2R0ZoUlFWMDVvNHgyM3RWQlJ4bFR1SEdjNnpCMVJBbHRsZlpqRXJpaEY3Nk1JUWEwQlBaNFRyUkVWV25xRFlld1ZHSjZmY0RSOTJ3LVNOVUdNd0lLVGdjejBCczZQR1NSRDZzT29B?oc=5)
    - Published: 2026-11-26
    - Query bucket: neutral atom quantum computing
    - Matched: quantum computing, neutral atom
 
-9. [SAP links its software to planqc's quantum computer, plans hardware tests in 2027 - MLQ.ai](https://news.google.com/rss/articles/CBMiogFBVV95cUxOaUpSSVdmczFIVFR6b0lsQm0zbU45QnhIMThjVWl0S1dBbjlTalNOT3B5NTdaRnFzUDFldDFPcFZhcHgwMmVIQ0JhNlYwYUxvQnN5NG9uRHF2V3pBbThtWUE3d1QyeTVTVHBid184LW5hTzdJNEdlQjk2dTlpMEdwVXlFWDNhdS02REt2Y0R3bWthLV9tM2tVT2VsY0xyakllNXc?oc=5)
+12. [SAP and planqc Expand Quantum Computing Partnership, Plan Hardware Tests in 2027 - The Quantum Insider](https://news.google.com/rss/articles/CBMivgFBVV95cUxNVVNmS19GUEtQbEVHWEUwSXE1b3VVdllJNTZFblJrTi04cjFBZF9PTjRQV2dXSWVhbVpfVjVOLV9XTmgwNTRSYVo0ZEJJSHdKdDN0N3M0WTF1ZHIzcFk1RFcwWnJpTjZ1MVF2d3NzM1JWSUk0Z1k1LTF1TnFmdWt2bnZsTkY3THZ6Nkhxb1VlcWlKWTNDUlBDODBOaTVtVGZCT2VSNDVUNFhqVmpKQXlESkdUdWJWdEJmZnhMTjh3?oc=5)
    - Published: 2026-11-26
    - Query bucket: neutral atom quantum computing
    - Matched: quantum computing, neutral atom
-
-10. [SAP and planqc Expand Quantum Computing Partnership, Plan Hardware Tests in 2027 - The Quantum Insider](https://news.google.com/rss/articles/CBMivgFBVV95cUxNVVNmS19GUEtQbEVHWEUwSXE1b3VVdllJNTZFblJrTi04cjFBZF9PTjRQV2dXSWVhbVpfVjVOLV9XTmgwNTRSYVo0ZEJJSHdKdDN0N3M0WTF1ZHIzcFk1RFcwWnJpTjZ1MVF2d3NzM1JWSUk0Z1k1LTF1TnFmdWt2bnZsTkY3THZ6Nkhxb1VlcWlKWTNDUlBDODBOaTVtVGZCT2VSNDVUNFhqVmpKQXlESkdUdWJWdEJmZnhMTjh3?oc=5)
-   - Published: 2026-11-26
-   - Query bucket: neutral atom quantum computing
-   - Matched: quantum computing, neutral atom
-
-11. [SAP and planqc Bring Quantum Computing into Business Processes - SAP News Center](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVWxzSnlBS21IMGpFWk14aWdVbzFDbXVIaDJrd25KSVkyYVAxcW02V3gtaHdKajBXbDYyTXZBelFia1d5OVZfdHd5YWNxTjI0VnlBSXZKY2VyVlI4c1I1elRST29ncXJ1QzhQSDc3QzA0R0hRWVRQT0RoWDR1cF9NaW51YlFjNlBXVHpZ?oc=5)
-   - Published: 2026-11-26
-   - Query bucket: neutral atom quantum computing
-   - Matched: quantum computing, neutral atom
-
-12. [Riverlane and Nature Research Intelligence Release 2026 Quantum Error Correction Report Highlighting Shift to Full-Stack Engineering - Quantum Computing Report](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOblR0aW41Mmwwd0h4ek9PX1I0Q3V5UTZKVlJOWjBMX1J1bTJ1M2JyMkxrTFFua1pBMGFGdGZmVFp4MkZEeXE2MzdlemNzcnkxaGFiamRrTXlyQjZKVllia3p2ZVU3UE4xQ0doNDRPbmNQWHhZeXhmMm9FZVN1S0FNZmhnRHBoYWhDT21Cc1ZDX2xrcE5jdy1GNGxuZUhEUVNFWmpIaVE0VTg0RHFlX24wMzJLcTFsaVhUV2JwQl93MWgxdF84V3RyTmNuMWFuWVd1cDZKdHBuUGlwRWhWRDFIN1ZjcFZpdHRJZGFZRVhDQ0FSSHp6VXg1aFJJdmPSAYICQVVfeXFMT0pVeWpDb3VFX3Nwc0xmbHZ0VERwRGFjMlhLX1BDZTEzS1FKSGs2WTJVcS1EYmtINHdYQVJtSXNlRWpUNGl2bF9oU0NxUW8xUkRwU0RlUHhWeHlzRG1FTFNJZ2xFb0VVRXBVdnU4Rlk4VnBobXRzVHN1dXJLLVpaUDZKSjNqUkxLUmZ3cTc1ZmUtR21SbHVfUTZwVXF5S1lYUllGbmdqaVpoY3FoZ3dCYXktQVl6Y0VSeWZ6Z0lIeGVsR3d1QVdnTDEtdXBYa1hFRlM1ZS1IaVhzSTZodjhrbDZobFI5ekZ0SklaLU1HZV9ITEhjcFYwbzFMdnNCRjNoQzh3?oc=5)
-   - Published: 2026-11-26
-   - Query bucket: quantum computing
-   - Matched: quantum computing, error correction
