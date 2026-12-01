@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-28T13:34:08Z",
+  "generated_at": "2026-12-01T13:40:21Z",
   "items": [
     {
       "application_source": "Grants.gov",
       "deadline": "2027-04-30",
       "eligibility": [
-        "Public and State controlled institutions of higher education",
-        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
-        "For profit organizations other than small businesses",
-        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
-        "Independent school districts",
-        "Individuals",
         "Private institutions of higher education",
-        "Small businesses"
+        "Independent school districts",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "For profit organizations other than small businesses",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Public and State controlled institutions of higher education",
+        "Small businesses",
+        "Individuals"
       ],
       "grant_disposition": "actionable",
       "id": "1a7530639af44b85",
@@ -41,8 +41,8 @@
       "application_source": "Grants.gov",
       "deadline": "2027-02-19",
       "eligibility": [
-        "Public and State controlled institutions of higher education",
-        "Private institutions of higher education"
+        "Private institutions of higher education",
+        "Public and State controlled institutions of higher education"
       ],
       "grant_disposition": "actionable",
       "id": "6e9991a9c7c3a870",
@@ -69,11 +69,11 @@
       "application_source": "Grants.gov",
       "deadline": "2026-12-11",
       "eligibility": [
-        "Public and State controlled institutions of higher education",
-        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
         "Private institutions of higher education",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
         "For profit organizations other than small businesses",
-        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        "Public and State controlled institutions of higher education"
       ],
       "grant_disposition": "actionable",
       "id": "c1c2bc0b077c471d",
@@ -122,6 +122,22 @@
       "url": "https://www.grants.gov/search-results-detail/352741"
     },
     {
+      "id": "98aac26a13f32df5",
+      "matched_keywords": [
+        "workshop",
+        "quantum",
+        "quantum computing",
+        "quantum technology"
+      ],
+      "published": "2026-11-28T08:00:00Z",
+      "query": "quantum computing workshop students",
+      "score": 10,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOFJvNHNOdUtfU2Vma1JRTkw5SHVVeVhGMU5ZYndZVTY3YTRyZUVqdjhnaVNvb2RscFJYMGFxRklCWGhOVklsMkpOMmZ2eERid0FaTEoxRnliRXZJb2V2dURPanI3dnFKYXRoRVZVTFZyTXhDc0FlSEdyV0cxQUpmenJPeWlhekVpTi1jYV9XQnFybHJxM2VXbnFEek5mWXpmUDhIMzdfMVUyY1RyTnkxZll1Uko1Y3U0aEN5X0E4eW51bER6ZDI0QTlfM1U4R3Zmc1dROGZmR1ZaRU9KbFhSVzVvMFVTT0pQTnc?oc=5\" target=\"_blank\">FROM TEXTBOOKS TO LABS: Industry-academia tie-ups bring quantum technology closer to students</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Education Times</font>",
+      "title": "FROM TEXTBOOKS TO LABS: Industry-academia tie-ups bring quantum technology closer to students - Education Times",
+      "type": "other",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOFJvNHNOdUtfU2Vma1JRTkw5SHVVeVhGMU5ZYndZVTY3YTRyZUVqdjhnaVNvb2RscFJYMGFxRklCWGhOVklsMkpOMmZ2eERid0FaTEoxRnliRXZJb2V2dURPanI3dnFKYXRoRVZVTFZyTXhDc0FlSEdyV0cxQUpmenJPeWlhekVpTi1jYV9XQnFybHJxM2VXbnFEek5mWXpmUDhIMzdfMVUyY1RyTnkxZll1Uko1Y3U0aEN5X0E4eW51bER6ZDI0QTlfM1U4R3Zmc1dROGZmR1ZaRU9KbFhSVzVvMFVTT0pQTnc?oc=5"
+    },
+    {
       "id": "f17fb68574cf4a41",
       "matched_keywords": [
         "workshop",
@@ -154,22 +170,6 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDg4V1lSdkd5VVFjNndpN21rYkZVUlJqSHFhVDh3alZGVjNCYVRoV3A3UFRBeFU0ZjFXZEdqX0NIdXJxSWg5Ul9FSEpvNUR6djdEZjFaX2lRVkFmRldyQWlPVHdNN1pTTkUyZDBmcEtNc1h6eFRHNDVWUVNBQmpiOHFSZTRWTTJBXzRxekM2dXJ3VkxKZXFJZ0M2NGJLUjVIX2N1cmcyTWxEMFgz?oc=5"
     },
     {
-      "id": "63e01bd3270bd404",
-      "matched_keywords": [
-        "fellowship",
-        "fellowships",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-11-19T23:39:36Z",
-      "query": "quantum fellowship",
-      "score": 9,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNbmZOTTVqdFlqdURwdDZjYXlfU1VxUy1nNTM0dlJKT1IwOTBzUWNhNHBZczZtYm9tbUYwUHhqeHBSX0lRY0wxT2hET2p2UDlmaVpIQzN3N2ZkMGNvNFhTc1R6UUxuX0lHZnBQbHBYWEZQODllSzZpRjRYanRjU1VVcGVWc0I3eV90SGlVd1NOWWplZFplUDVRT0RuQ3Byb2h4SzJF?oc=5\" target=\"_blank\">FAU Science Pioneers Quantum Computing Fellowships for FAU High School Scholars</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Florida Atlantic University</font>",
-      "title": "FAU Science Pioneers Quantum Computing Fellowships for FAU High School Scholars - Florida Atlantic University",
-      "type": "fellowships",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbmZOTTVqdFlqdURwdDZjYXlfU1VxUy1nNTM0dlJKT1IwOTBzUWNhNHBZczZtYm9tbUYwUHhqeHBSX0lRY0wxT2hET2p2UDlmaVpIQzN3N2ZkMGNvNFhTc1R6UUxuX0lHZnBQbHBYWEZQODllSzZpRjRYanRjU1VVcGVWc0I3eV90SGlVd1NOWWplZFplUDVRT0RuQ3Byb2h4SzJF?oc=5"
-    },
-    {
       "id": "87346be5e73da824",
       "matched_keywords": [
         "hackathon",
@@ -177,7 +177,7 @@
         "quantum",
         "quantum computing"
       ],
-      "published": "2026-11-19T16:16:38Z",
+      "published": "2026-11-19T08:00:00Z",
       "query": "quantum hackathon",
       "score": 9,
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHNGaDJTQWU0MVZaTk5hTlJxUmF3UkdqaGdoZnlnSHJTd2dXMGdtWmZOelZBcnhkMUlCUHhzWng3NUttNFE2MTB0NW9ldjRfY2psanhkMGZ2SnNJTjFwTnRnVUNEeGlrcW0zblJxeXlMNlJOTWQzQ2RaaVRYR2pQWWpJaHFybGpYSVdNWlh2M2g4NGVOdGE5MkZ4QTZuWXI5RzdYU053N3p3TzJLYURpWl9R?oc=5\" target=\"_blank\">Students Use Quantum Computing to Address Electric Grid Challenges at Tennessee Hackathon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Quantum Insider</font>",
@@ -186,36 +186,20 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHNGaDJTQWU0MVZaTk5hTlJxUmF3UkdqaGdoZnlnSHJTd2dXMGdtWmZOelZBcnhkMUlCUHhzWng3NUttNFE2MTB0NW9ldjRfY2psanhkMGZ2SnNJTjFwTnRnVUNEeGlrcW0zblJxeXlMNlJOTWQzQ2RaaVRYR2pQWWpJaHFybGpYSVdNWlh2M2g4NGVOdGE5MkZ4QTZuWXI5RzdYU053N3p3TzJLYURpWl9R?oc=5"
     },
     {
-      "id": "f06ff5e0b8873bc5",
+      "id": "63e01bd3270bd404",
       "matched_keywords": [
-        "internship",
-        "intern",
+        "fellowship",
+        "fellowships",
         "quantum",
         "quantum computing"
       ],
-      "published": "2026-10-28T17:58:11Z",
-      "query": "quantum computing internship",
+      "published": "2026-11-19T08:00:00Z",
+      "query": "quantum fellowship",
       "score": 9,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWHlQekVaWjlZemlNVERfTlBYWFdvT3VJanJCOXRYa1FYR1NENXRkdENDOTdOaUlnS3RpcldpZFkwelhzRW5BMVVRTUEzMGJwTk05U3VDRFlLX0Z1a0J2eEN1S2MyS2xTVTdrRURod1llX09mQ1N0VVM5OXROZC13MWNPMGg5MkpEMExhZGxySHYwY3BvY1l1WERNYkplQ3FtU2pmeHZqQ2JlalJzT0dnelkydmloekRoOEpQVHBjNS1tbTE2MXllYjhmOWZINWx1eU1uS3FLekJzcmlGSk9JcVVTUG9SLVRB?oc=5\" target=\"_blank\">A research intern’s journey from computer vision to physical intelligence at Microsoft Research Asia – Tokyo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Microsoft</font>",
-      "title": "A research intern’s journey from computer vision to physical intelligence at Microsoft Research Asia – Tokyo - Microsoft",
-      "type": "internships",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWHlQekVaWjlZemlNVERfTlBYWFdvT3VJanJCOXRYa1FYR1NENXRkdENDOTdOaUlnS3RpcldpZFkwelhzRW5BMVVRTUEzMGJwTk05U3VDRFlLX0Z1a0J2eEN1S2MyS2xTVTdrRURod1llX09mQ1N0VVM5OXROZC13MWNPMGg5MkpEMExhZGxySHYwY3BvY1l1WERNYkplQ3FtU2pmeHZqQ2JlalJzT0dnelkydmloekRoOEpQVHBjNS1tbTE2MXllYjhmOWZINWx1eU1uS3FLekJzcmlGSk9JcVVTUG9SLVRB?oc=5"
-    },
-    {
-      "id": "41d12fc55456c9a5",
-      "matched_keywords": [
-        "internship",
-        "intern",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-10-19T07:00:00Z",
-      "query": "quantum computing internship",
-      "score": 9,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcTFKQXRmRkZCLURGU1FZYXl5a3U0UDBLcHE1UzVxUDFZTkRmYnZGaFhKdVNOdHR5cnA5amp4cE83YTJCdmktdUcxbFhYQl9wN3owR0RSWUFEbHpoSWoyQzJ6anJOd2VHTGptbDU3Wk8yMXdnaW9MNVFVZmxpSmsxZEwxbkxxSi0xTVM5di1xbVRMX2ZqaVJhRUttS2NsejhLUTN2MU9oaENrZw?oc=5\" target=\"_blank\">Summer Interns Explore Science and Self-Discovery</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Simons Foundation</font>",
-      "title": "Summer Interns Explore Science and Self-Discovery - Simons Foundation",
-      "type": "internships",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcTFKQXRmRkZCLURGU1FZYXl5a3U0UDBLcHE1UzVxUDFZTkRmYnZGaFhKdVNOdHR5cnA5amp4cE83YTJCdmktdUcxbFhYQl9wN3owR0RSWUFEbHpoSWoyQzJ6anJOd2VHTGptbDU3Wk8yMXdnaW9MNVFVZmxpSmsxZEwxbkxxSi0xTVM5di1xbVRMX2ZqaVJhRUttS2NsejhLUTN2MU9oaENrZw?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNbmZOTTVqdFlqdURwdDZjYXlfU1VxUy1nNTM0dlJKT1IwOTBzUWNhNHBZczZtYm9tbUYwUHhqeHBSX0lRY0wxT2hET2p2UDlmaVpIQzN3N2ZkMGNvNFhTc1R6UUxuX0lHZnBQbHBYWEZQODllSzZpRjRYanRjU1VVcGVWc0I3eV90SGlVd1NOWWplZFplUDVRT0RuQ3Byb2h4SzJF?oc=5\" target=\"_blank\">FAU Science Pioneers Quantum Computing Fellowships for FAU High School Scholars</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Florida Atlantic University</font>",
+      "title": "FAU Science Pioneers Quantum Computing Fellowships for FAU High School Scholars - Florida Atlantic University",
+      "type": "fellowships",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbmZOTTVqdFlqdURwdDZjYXlfU1VxUy1nNTM0dlJKT1IwOTBzUWNhNHBZczZtYm9tbUYwUHhqeHBSX0lRY0wxT2hET2p2UDlmaVpIQzN3N2ZkMGNvNFhTc1R6UUxuX0lHZnBQbHBYWEZQODllSzZpRjRYanRjU1VVcGVWc0I3eV90SGlVd1NOWWplZFplUDVRT0RuQ3Byb2h4SzJF?oc=5"
     },
     {
       "application_source": "Grants.gov",
@@ -314,6 +298,21 @@
       "url": "https://www.grants.gov/search-results-detail/363621"
     },
     {
+      "id": "e16b3af191a8caae",
+      "matched_keywords": [
+        "workshop",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-11-30T19:13:10Z",
+      "query": "quantum computing workshop students",
+      "score": 7,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTAySnlYLTM0Q3BOdnJ5eDBJSGNYN1o5MkhOX0E1Y0xiVVpJWnRULWViVEN6bnFpaDQxc3l5X3huM1hfWXc0VVpMSlljVUZzdUlNbU1wSHRkM0dIYXZ0ODZIQ1dIYnBlZmdpVEcwY3dSbGxqVjJjZDVTck5SVFhKNmFDZnVmN2c?oc=5\" target=\"_blank\">UA Little Rock to Host Arkansas Quantum Summit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">University of Arkansas at Little Rock</font>",
+      "title": "UA Little Rock to Host Arkansas Quantum Summit - University of Arkansas at Little Rock",
+      "type": "other",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTAySnlYLTM0Q3BOdnJ5eDBJSGNYN1o5MkhOX0E1Y0xiVVpJWnRULWViVEN6bnFpaDQxc3l5X3huM1hfWXc0VVpMSlljVUZzdUlNbU1wSHRkM0dIYXZ0ODZIQ1dIYnBlZmdpVEcwY3dSbGxqVjJjZDVTck5SVFhKNmFDZnVmN2c?oc=5"
+    },
+    {
       "id": "cf68a5fa79fae0e8",
       "matched_keywords": [
         "workshop",
@@ -327,36 +326,6 @@
       "title": "NIELIT Hyderabad trains over 200 students in quantum computing, cryptography - EdexLive",
       "type": "other",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU2JmcU9KNUZHb0pCRElpdkFwczBBTmZlMlRYMkxmUWhaRlVEZm9Xc0ZqcEdEQk1PVzE5VkN4S05ER3Z0LURGQ1NubmFuV2kxSVFUQjhFTW5ORXkwUE9TZTQtaHJWZWNmV1lhY3BfcFZxcmZnYWQ0ZXJ2WlNVakhsNlVLM2VvSmdNMDNmUTlEZWNGUnZUcXFkQ2gxTnB5el9TRnRhUDdhTUPSAbYBQVVfeXFMUG1iVVRBcGMwQlRCOEp1ME9obmhaa0tiRHREV1J6eFVaSUNxaEF3Z2ZhdGNhTWt6dk5hNGtXTXZaeS1vZHpZSTVvRlpjcDAzTzB2Qk1HRXp0Vnk3TF9LZWNiOW03ZlJHOVBoT3Y4TkV5MmpYZmthNzBQQ3dhV215T0Y2VERWSUpRM1poaE1UNUhPOEtrbGdMdXoycjFhT21QLVVsR2hhUmpuNzVBUDg4ZS1FM29GN1E?oc=5"
-    },
-    {
-      "id": "acc7cf07b1c42088",
-      "matched_keywords": [
-        "workshop",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-11-16T09:55:29Z",
-      "query": "quantum computing workshop students",
-      "score": 7,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE8zV1R3ckYxdEczWThTbkxIeWVrVHA4VjJleklMbF9EdlJBWVkyaVFVc1A0eHd5Y3d6c2Ywa0YwMDBWSFhRRFg5d293dGRWRVNEaTFQeW14bzY2TEVtc3FDMkZhZFFCUDItamVxMzJteDNRWldaSzhz?oc=5\" target=\"_blank\">St. John’s Students Study Quantum Physics Alongside The Great Books</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
-      "title": "St. John’s Students Study Quantum Physics Alongside The Great Books - Quantum Zeitgeist",
-      "type": "other",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zV1R3ckYxdEczWThTbkxIeWVrVHA4VjJleklMbF9EdlJBWVkyaVFVc1A0eHd5Y3d6c2Ywa0YwMDBWSFhRRFg5d293dGRWRVNEaTFQeW14bzY2TEVtc3FDMkZhZFFCUDItamVxMzJteDNRWldaSzhz?oc=5"
-    },
-    {
-      "id": "9b7c0499df8fd93e",
-      "matched_keywords": [
-        "hackathon",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-11-11T08:00:00Z",
-      "query": "quantum hackathon",
-      "score": 7,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBfZVJXWnltZFh6X1hwQVVCM2dpZ3dlT2FzVTd1NDRpdjZWcFVEWFp1Yy1IM0M3aUk5WmNkVC1Lc3ZWQTZfWm9mR2J3LUI0S055S2JoZUxpY2pONnBMdll3cmZZc21Qb0Z6ZDhkYnNJZl9iMXV1RHpTTHItMkdXYksxY0FjZUZFSUdXQmxKeU1MdWEwRzZkb1Z3?oc=5\" target=\"_blank\">IHRD and Bloq Quantum Partner to Expand Quantum Computing Education in Kerala</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Quantum Insider</font>",
-      "title": "IHRD and Bloq Quantum Partner to Expand Quantum Computing Education in Kerala - The Quantum Insider",
-      "type": "other",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBfZVJXWnltZFh6X1hwQVVCM2dpZ3dlT2FzVTd1NDRpdjZWcFVEWFp1Yy1IM0M3aUk5WmNkVC1Lc3ZWQTZfWm9mR2J3LUI0S055S2JoZUxpY2pONnBMdll3cmZZc21Qb0Z6ZDhkYnNJZl9iMXV1RHpTTHItMkdXYksxY0FjZUZFSUdXQmxKeU1MdWEwRzZkb1Z3?oc=5"
     },
     {
       "id": "f6697997dedc2b42",
@@ -402,6 +371,36 @@
       "title": "Google Awards A Third Quantum Computing PhD Fellowship To Berlin Researcher - Quantum Zeitgeist",
       "type": "fellowships",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRDRucEZvWjNuYkhRdUswZ0RCazBacnlVTlpNc1o1VElTdmhpeUNtRUpFS2dYV3M3SGJkWXVycVpNTmxISzc5dXdPM3VYMmRhQjQyQVBHaXl6dUd0RkVwWnB3T2ZKcHAyT0dPYl9Sa25MaFFWcFRDU1RHTGJLVEd5cGJNbTFiQQ?oc=5"
+    },
+    {
+      "id": "f21c9d5ca63f208e",
+      "matched_keywords": [
+        "workshop",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-11-02T08:00:00Z",
+      "query": "quantum computing workshop students",
+      "score": 7,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE51eFBadi1ER1ptLXJZdkc3S1FyZ251eGlOcVRJc3VkbmozOExoSVlJREFfSVRsMG94NGRaRU9CeDhpZ29VUEczTXhfNW9NdTVHakFzNXhfMXFRbWdXdkIyYm5qYTlhZ1Q2SHpSbkZDNVByMmJt?oc=5\" target=\"_blank\">IQST Backs Events For The Next Quantum Innovators</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
+      "title": "IQST Backs Events For The Next Quantum Innovators - Quantum Zeitgeist",
+      "type": "other",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51eFBadi1ER1ptLXJZdkc3S1FyZ251eGlOcVRJc3VkbmozOExoSVlJREFfSVRsMG94NGRaRU9CeDhpZ29VUEczTXhfNW9NdTVHakFzNXhfMXFRbWdXdkIyYm5qYTlhZ1Q2SHpSbkZDNVByMmJt?oc=5"
+    },
+    {
+      "id": "3149b8e27a7178ae",
+      "matched_keywords": [
+        "workshop",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-10-28T07:00:00Z",
+      "query": "quantum computing workshop students",
+      "score": 7,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOREs1ZmtKMVIxYmVRVWF3VGEzVEE4Y1B4RWVidWw2aS1KTUdoeUdpTzM2d09zVnN5V1dfVG1LTE5xR2t4bk1kQkduQXlLdUhkMGR5aFlSU3VQbXRkS0wtbUZMOFpzRzZac1l0bGtXOW13SXpjRVNCeEEzb1BQVlJQWWFtWQ?oc=5\" target=\"_blank\">Barbara Terhal’s Quantum Return To Amsterdam As QuSoft’s 2026 Turing Chair</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
+      "title": "Barbara Terhal’s Quantum Return To Amsterdam As QuSoft’s 2026 Turing Chair - Quantum Zeitgeist",
+      "type": "other",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOREs1ZmtKMVIxYmVRVWF3VGEzVEE4Y1B4RWVidWw2aS1KTUdoeUdpTzM2d09zVnN5V1dfVG1LTE5xR2t4bk1kQkduQXlLdUhkMGR5aFlSU3VQbXRkS0wtbUZMOFpzRzZac1l0bGtXOW13SXpjRVNCeEEzb1BQVlJQWWFtWQ?oc=5"
     }
   ]
 }
