@@ -1,127 +1,122 @@
 # Quantum publications and news digest
 
-_Generated: 2026-12-01 11:23 UTC_
+_Generated: 2026-12-03 11:23 UTC_
 
 ## Publications
 
-1. [Error-tolerant gate set for single-ion logical qubits](http://arxiv.org/abs/2611.40935v1)
-   - Published: 2026-11-30
-   - Authors: Kyle DeBry, Agustin Valdes Martinez, Alexandra Plocki, Gabriel J. Gregory, et al.
-   - Matched: quantum computing, error correction, logical qubit, trapped ion
+1. [An Efficient, Universal and Scalable Quantum Compiler](http://arxiv.org/abs/2612.04231v1)
+   - Published: 2026-12-02
+   - Authors: Tao Zhang, Linghui Chen, Hui Zhai
+   - Matched: quantum computing, quantum compiler, verification
 
-2. [Product Formulas for Hamiltonian Simulation: A Survey of Optimization Techniques](http://arxiv.org/abs/2611.41812v1)
-   - Published: 2026-11-30
-   - Authors: Anna Matsekh, John Golden, Reuben Tate, Stephan Eidenbenz
-   - Matched: quantum computing, quantum architecture, quantum algorithm
+2. [Evaluation of Helium Cryogenic Plant Integration for Future Quantum Computing Data Centers: An Efficiency Analysis and Cost Assessment](http://arxiv.org/abs/2612.04207v1)
+   - Published: 2026-12-02
+   - Authors: Grzegorz Lukasz Tatkowski, Matthew Dubiel, Matthew Ian Hollister, David Kendellen, et al.
+   - Matched: quantum computing, superconducting qubit
 
-3. [Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application](http://arxiv.org/abs/2611.41716v1)
-   - Published: 2026-11-30
-   - Authors: Christopher Erickson, Annie Ray, Aleksei V. Ivanov, Jonathan Kunjummen, et al.
-   - Matched: quantum computing, surface code, superconducting qubit
+3. [A categorical harness for simultaneous end-to-end compilation of variational quantum programs](http://arxiv.org/abs/2612.03441v1)
+   - Published: 2026-12-02
+   - Authors: Ximo Wang, Xi Zhao, Rui Li, Shikun Zhang, et al.
+   - Matched: quantum computing, quantum compiler
 
-4. [A quantum store-and-forward switch achieving order-of-magnitude throughput gains from combining logical ebits on atom-cavity arrays](http://arxiv.org/abs/2611.41826v1)
-   - Published: 2026-11-30
-   - Authors: Willers Yang, Nayana P. Tiwari, Tina Oberoi, Dahlia Ghoshal, et al.
-   - Matched: logical qubit, quantum network
+4. [Contour-Integral Quantum Algorithm for Nonlinear Dynamics](http://arxiv.org/abs/2612.03850v1)
+   - Published: 2026-12-02
+   - Authors: Soumyadip Das, Mehul Pandita, Ugo Varetto, Jingbo B. Wang
+   - Matched: quantum algorithm, verification
 
-5. [GraphSpec: Whole-Chip Hamiltonian Spectroscopy by Graph Coloring](http://arxiv.org/abs/2611.41752v1)
-   - Published: 2026-11-30
-   - Authors: Amy F. Brown, Daniel A. Lidar
-   - Matched: error correction, quantum algorithm
+5. [QSCI-Seeded DMRG: Initializing Density Matrix Renormalization Group Calculations with Quantum-Selected Configuration Interaction Wave Functions](http://arxiv.org/abs/2612.03802v1)
+   - Published: 2026-12-02
+   - Authors: Yuya O. Nakagawa, Soichiro Nishio, Wataru Mizukami
+   - Matched: quantum computing
 
-6. [Comparison of long-distance entanglement generation protocols with trapped ions and multiplexed atomic ensembles](http://arxiv.org/abs/2611.40958v1)
-   - Published: 2026-11-30
-   - Authors: Chris Gustin, Benedikt Tissot, Emil R. Hellebek, Anders Søndberg Sørensen
-   - Matched: trapped ion, quantum network
+6. [Hierarchical Equations of Motion for Single-Qubit Fixed and Randomized Superconducting Circuits under Composite $1/f$ and Random Telegraph Noise](http://arxiv.org/abs/2612.03743v1)
+   - Published: 2026-12-02
+   - Authors: Yinjia Chen, Qiang Shi
+   - Matched: superconducting qubit
 
-7. [Realization of Quantum Switch with Superconducting Qubits](http://arxiv.org/abs/2611.40759v1)
-   - Published: 2026-11-30
-   - Authors: Z. H. Yang, Z. T. Wang, Kaixuan Huang, Jingning Zhang, et al.
-   - Matched: logical qubit, superconducting qubit
-
-8. [Implications of Sub-Exponential Counting for Quantum Advantage](http://arxiv.org/abs/2611.41566v1)
-   - Published: 2026-11-30
-   - Authors: Konstantinos Meichanetzidis, Tuomas Laakkonen, Richie Yeung, Marcello Benedetti, et al.
+7. [Parallel quantum phase estimation for non-eigenstate input states](http://arxiv.org/abs/2612.03449v1)
+   - Published: 2026-12-02
+   - Authors: Ryosuke Kimura, Kosuke Mitarai
    - Matched: quantum algorithm
 
-9. [Quantum Speedups for Integer Linear Programming](http://arxiv.org/abs/2611.41559v1)
-   - Published: 2026-11-30
-   - Authors: Brandon Augustino, Shouvanik Chakrabarti
+8. [Observing Loop dynamics and a crossover in string persistence in $2+1$dimensional 80-site $\mathbb Z_2$ gauge theory](http://arxiv.org/abs/2612.03193v1)
+   - Published: 2026-12-02
+   - Authors: Md. Osama Ali, Adithya A. Vasista, Krish Patel, Siddhant Kedia, et al.
+   - Matched: superconducting qubit
+
+9. [Hybrid Quantum--Classical Proximal Policy Optimization with Variational Quantum Circuits](http://arxiv.org/abs/2612.02991v1)
+   - Published: 2026-12-02
+   - Authors: Sheng-Chieh Tseng, Samuel Yen-Chi Chen, Ying-Jer Kao
    - Matched: quantum algorithm
 
-10. [Lisbon university deployed fiber Quantum Key Distribution with Post-Quantum bootstrapping](http://arxiv.org/abs/2611.41427v1)
-   - Published: 2026-11-30
-   - Authors: Gonçalo Lobato Teixeira, Manuel Goulão, Emmanuel Zambrini Cruzeiro, Preeti Yadav
-   - Matched: quantum cryptography
+10. [Strain susceptibility of vanadium in silicon carbide](http://arxiv.org/abs/2612.02669v1)
+   - Published: 2026-12-01
+   - Authors: Christina Wicker, Nolan Bitner, Benedikt Tissot, Guodong Bian, et al.
+   - Matched: quantum network
 
-11. [One Construction To Find Them: Matrix Product Quantum Codes for More Logical Qubits and Finer $Z$-Rotations](http://arxiv.org/abs/2611.41321v1)
-   - Published: 2026-11-30
-   - Authors: Reza Dastbasteh, Eduardo Camps Moreno, Josu Etxezarreta Martinez, Elena Berardini, et al.
-   - Matched: logical qubit
-
-12. [Post-Quantum Cryptography in Data Centres: Fat-tree and Jellyfish Case Studies](http://arxiv.org/abs/2611.41023v1)
-   - Published: 2026-11-30
-   - Authors: Ignazio Pedone, Stefano Pirandola
-   - Matched: quantum cryptography
+11. [Self-tuning Evolutionary Search in Quantum Circuits for Classification and Continuous Control](http://arxiv.org/abs/2612.02645v1)
+   - Published: 2026-12-01
+   - Authors: Devroop Kar, Ryan Vogt, Travis Desell
+   - Matched: quantum architecture
 
 ## News
 
-1. [Riverlane Raises $140M Series D for Quantum Error Correction - HPCwire](https://news.google.com/rss/articles/CBMingFBVV95cUxOQmlzSW9CYklpaVdPQWlHQVpCd0JEa1BJT3daOHBOY1JJTG43bVMzQW1rX3d0Q2VWdndSU3FNR3U1V0k3U2ZvRjJtUm1ZY1JPTENWU1hQRTdZX0haUnQ2MXgyN1B2UDhVVFdsTFk0bVBWcnhwVE9MM3l5WGk0azZzTldOLWNBMkZLM05MbU9uQ1RhX0N1U1p0LTl1cXlJdw?oc=5)
-   - Published: 2026-11-30
+1. [Quantum Compiler Could Cut Native Gate Count To One Seventh Of Rivals - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMijgFBVV95cUxOa0dtZ3NKYUQ5YWZFOEV4OUdwR3QwZ2tfUnlVVldyRmRIdjVnQVpLM0hSZ0E4eTR5UzUwaTB0RXVPbmY1TkRVbjNSWFpXQUdjT3RFVElydnB2TXJmTkV1bkpEQXJ0X3pHdW5HcXFIeGVSNHRlOVZGTUo3QmNfbnV6WFhXUE9IVlB3Y2tackl3?oc=5)
+   - Published: 2026-12-03
    - Query bucket: neutral atom quantum computing
-   - Matched: quantum computing, error correction, neutral atom
+   - Matched: quantum computing, neutral atom, quantum compiler
 
-2. [Nvidia says its inference chips speed quantum error correction nearly 14-fold - Superpower Daily](https://news.google.com/rss/articles/CBMisAFBVV95cUxQaEF3WGRNVGpwaUtYeXVxSkxOOHVLRzBsNjY5aXdua2xZUElQTEVvbXExQXByencxRzNmYVNDbnctVklfSUdwa3ZCMDFkX2hyWkR6UjdSLXRvbWpRUHFwUmxtOTIyYXBrU2l4SFVLbFBndkhScGFpc1RMWGVSd1JJZVFDc0d2Vy0tamxPYkMtSGJTSFNYTU5jNzM5akFiRFZIMnV5UzBnc1ZLUlNTZlJQVA?oc=5)
-   - Published: 2026-12-01
-   - Query bucket: quantum computing
-   - Matched: quantum computing, error correction
-
-3. [Infleqtion, Nvidia to Collaborate on Quantum Error Correction and Fault-Tolerant Computing - marketscreener.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdlVPYnk3TjRPb0dWU3A2RS1La3o1OG5iTFdDdzh3NnBBekpEYUlBT2xDbjBZSENVa2cxY2FPQ29ZdzBtMi1FeE83NVJDanNVb0pRRVk4dUZDZHJWTXh5MjNJdXBNTXRhTFRqZFhEVXY4bXJBbEVmdC1xQ0ZuSVZrbkVHLWRuZmd6SDc0cXlIQWFiSm0tWEYtcVAzbHVhODBRd0ZVTXRqYWdvZEgyMHo4MUpnOTk1TlFmZ3FZbHNlU0VkMmJJd1picnZhN3RSZlJIMUhzQ1ZNbFp0dw?oc=5)
-   - Published: 2026-12-01
+2. [Haiqu Releases Orqid to Test Error Correction for Quantum Algorithms - HPCwire](https://news.google.com/rss/articles/CBMiqgFBVV95cUxONHpvZmpZYkV2VUd5YS1aYlN2eV93QVZMNkhXQUZVZVhHeTBxRWJrdjBFSUcwTWVzQjR6MnE5N1VNRXI2UDdRdlc2RDBRbTBuYVdEZzVmblJfVzlCbXBYZGo1aGdZZU5zN0FxTDNmY2xvSXRYVkxKd2FVZkNMYzZDT3BtQm14dUNYRjM4UlduVVJORl9Ld2hjRWc5M1hWMVZxRktHN3VCRk9jdw?oc=5)
+   - Published: 2026-12-02
    - Query bucket: fault tolerant quantum computing
-   - Matched: quantum computing, error correction
+   - Matched: quantum computing, error correction, quantum algorithm
 
-4. [Q-CTRL Expands Fire Opal into Fault-Tolerant Quantum Computing - IndyStar](https://news.google.com/rss/articles/CBMitgFBVV95cUxOWFl1VG9VWWNLUlJ0SHFhVGd4d0Z6dFJpQU5IaHUtcU5oRmllNGtDWU9KYnhOQXRLc3JBM2g5NmpEOHRFTWRPOUZaLVV4Nk80U1NDelZKRGRlbmNMZFI5YVhlWEFBZGlkeUowWVBubjlYdEZMZE1vbXFnZThydE5YUDViR0ZYUWdCa3NtbzhKajdneEFBR0phRkx0Nnl4QmR1X3hacE1XYmtXYU5DMXRndkx5ZU9Rdw?oc=5)
-   - Published: 2026-12-01
-   - Query bucket: quantum error correction
-   - Matched: quantum computing, error correction
-
-5. [Infleqtion to install neutral atom quantum computer at Nvidia center - StreetInsider](https://news.google.com/rss/articles/CBMixgFBVV95cUxPemlueE9YeEVzLXJWZ0o4d3loSG1ha08xUEpLeVhFazNpaDEtdWh4MTVGb0NuTjRQSDhCc2RMUWxlYVpwTWx1RnlCWmpfQXRkSUMyWUZLNVpXX0NnM0IydU5fd3lvQlpHRG96VlRCRnBoWUtfZjdrWk1iOVpYTnB4TUVBZF9DWmdDNllUa2dlbXNxT3d4NTdNUGljbkRhVEJxUmxhVkZqcHJqUElEa215Rnc1THhvejdOTElBdnRfZDBkMlRxcXc?oc=5)
-   - Published: 2026-12-01
-   - Query bucket: quantum computing
-   - Matched: quantum computing, neutral atom
-
-6. [NVIDIA Reports Nearly 14-Fold Speedup in Quantum Error-Correction Decoding - The Quantum Insider](https://news.google.com/rss/articles/CBMitwFBVV95cUxQbTBrT1RQR3hubTNtN09FM0doeVRvQ29keUhxUWRXTm1ocUctTXZ2eEI5NlF4dWNqMFNudjU4TXZWYVJtMUhsWjNWY3h4RHlETmNMZHY1eDVPOS05dDdjOWgxRXhTZWJvQmZnWEZkWTZ2bEFFVFl1QjVteS1BNmlXckNzR0tXd29JRUFJc3pXbHljOElYZGg3VVVISUZ3RzhieldTLThicFZ4Zi1aLTJXYms2NExpVjQ?oc=5)
-   - Published: 2026-12-01
-   - Query bucket: neutral atom quantum computing
-   - Matched: quantum computing, neutral atom
-
-7. [Qarakal Designs A Reset That Keeps Pace With Quantum Error Correction - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMiggFBVV95cUxNYjg5eGpDWmdPMVV6UVRmVmtTanZweFZEUHFOWms2Q1lDTUpzTndGU0J0MmVPOTFVeWNUTjNiU0h3TndIZkxNRF9Zdy1uWHJHNXVfZ052eHhvUkRyZXNhVEdTemd1MkFqNlhQeXV0Ty1QWjQ4dUczaGtSRVV0VHZIbjdn?oc=5)
-   - Published: 2026-12-01
-   - Query bucket: quantum computing
-   - Matched: quantum computing, error correction
-
-8. [Infleqtion Installs Quantum Computer At NVIDIA’s New Research Center - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdTBiMW1CNjBNXzdUOHY1aFVHSFdyYmE0OHFEendCOTVwVkhWUkVXLTVuZFd6c1lublcwaWlkd1dINk95OUs3eWotTlcxdjhGeTJWdHNqVF8xbzRsSUkwV243OGIyM3dfQXVMWEt6UmhVRDdOM3Nfd1AyV0djVk13dV9NQkZtV0Nzd0dkVA?oc=5)
-   - Published: 2026-12-01
-   - Query bucket: neutral atom quantum computing
-   - Matched: quantum computing, neutral atom
-
-9. [How Will Infleqtion’s Sqale and NVIDIA GPUs Work Together at the NVIDIA Accelerated Quantum Research Center? - Infleqtion](https://news.google.com/rss/articles/CBMie0FVX3lxTE13TzB3LXZsWDk0YWVnQnpwVmc4Z0J0Uk5MZXotNUJqVG9oVW9EQmVZQkR4V1l6Mk5yS3otQmVNeWN6WTFMVEZBa2lVX3F6WlBHZ3VVWXoyclNxN0ZKLTVqSzFySERhcHhlOElzTjhLblB5YkVDclZWM0Qtaw?oc=5)
-   - Published: 2026-12-01
-   - Query bucket: neutral atom quantum computing
-   - Matched: quantum computing, neutral atom
-
-10. [NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction - NVIDIA Blog](https://news.google.com/rss/articles/CBMieEFVX3lxTE9PZWdvcVdTQ0UtdGRRQ0dRcjhQcDYwT3lJTGVVdTdWaFpyNkZxaV9tS2QwbTNZMnkweE1LeFR0aG9SU21ZdVp5azNWMk53eUNCbWFHdVZ3aDJXbGVPQ1BnbG02Qk5BS3pRSG1JZUV1TWVPQ3E2OFBqSg?oc=5)
-   - Published: 2026-12-01
-   - Query bucket: quantum computing
-   - Matched: quantum computing, error correction
-
-11. [Atom Computing Deploys Advanced AI Agent to Accelerate Utility-Scale Quantum Computing Roadmap with NVIDIA Ising - Business Wire](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVlBfVUFDTTJqa0RhR2ZuVHJtd25zMzk0NVJFNzJCQk0zT3NkVlc4Z3RjX0RCTjZGQ3l3NzVfUWhWMjM4X1c3NDJjS21CSmViS1pLeV9EYXE0Tk1idk1Say1Lc0x5WS02ZzJNZFYxdXJvYVVIdG5yQ2s2RklDWFVNWjlWXy1TWTgtVW5zemdycklJNTJUUUlSc212YmxhLVJodW9IUERHamtuQzVuWWNJMnJCUmVXeHlyQ3FGWTBBS2FxX0dMSjY5bTBpTV9tQnNDd2xiTzNadnlBdnA4bFZVSC1aeGoxYUFfSXJGdURPb3FLd2RQeTFxbkp1S0ttZw?oc=5)
-   - Published: 2026-12-01
-   - Query bucket: neutral atom quantum computing
-   - Matched: quantum computing, neutral atom
-
-12. [Infleqtion to Install First Neutral Atom Quantum Computer at NVIDIA Accelerated Quantum Research Center to Advance Quantum Supercomputing - Business Wire](https://news.google.com/rss/articles/CBMinwJBVV95cUxNNHFiTVVDYkhndGFpX1A2Mkx1Q3VrelZrcTRZSFo0dG41X1BnVTZXZExSaXJMZ3NSQUNzQ2QyZ19ZY2hSaGR0WTNMclYzamZ5Mm4wWWl4VzFCM19TTzVXV2wwX1luazF2VFRydENkOE1sS1VOeHNJd1FscG1lMFNwLTM3VVVZSmk4ckd1WFNpRElkU3k5V21kY1piY0pvTzZjWFJ1TEZrY0F6aXNVUzhiR0dOMjFvYnNZZXhIRmxZS3BEUnJLQlQ1Q0FWRE4zclVnZHFrbEN5M2p5enQ4SlZIM0pEbWZnRTNCSlJyZWtYYkFlRTFON0RPNmM5TFVmaWZiUTg1VjNncVZiWTZMOGZQRFAwZGg4WHd5bUo3aktOTQ?oc=5)
-   - Published: 2026-12-01
+3. [Quantum Error Correction Takes Centre Stage At Leaning Into Fault Tolerance 2027 - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3MwQlRmNG80WXlCTjNDSG04SjFDTVQtalpXRVJFcktKR3llb28yR3F1S1p3dFViX2dWeGg5WjVBcUFIWXpIQ012VUlVYVJIamVhVUhGTjQtMFR2UXE5aUphazJaMks3WEpoOFV0SE9Na3NuUjM3MHhlajBpeHNrM3dmQQ?oc=5)
+   - Published: 2026-11-27
    - Query bucket: fault tolerant quantum computing
+   - Matched: quantum computing, fault tolerance, error correction
+
+4. [Anthropic's AI Found A Quantum Algorithm Unexpectedly - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ2ZKeV9HdzJGQlp0WERHQ1daRzROM0FJMWthRkpYdmxiY1dTSXdwbGJHU3hlSXI1ajNsMUdHd2RGcjliRk9WaXMtYjBuamx6eW81V1YxX3p2Qms2cWJvSDV4cmkxQmJxTEpmZDRUWnJPeUs2MEFWUFNzYTV3eU55aG1n?oc=5)
+   - Published: 2026-12-03
+   - Query bucket: quantum computing
+   - Matched: quantum computing, quantum algorithm
+
+5. [What is post-quantum cryptography and why does it matter? - New Scientist](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlhlYWRXZFNqVFc3OTRsZ0dZN1dXN2w1TlNQYVFmaWpSVUk0T0tkcjJuVUlpN0I5YVRIMWY5OE9Vb0x0NTVDTkFRRjVFaEpCWlhGM3J6SDYyYmlVS3JaUlE3WGxEMWpBVjVrbXNMMXR5dGVQeFozTFhEQWRHTXVJVVNmM0hkb1pRNlJ4MWRPV29LNXg2TGtCbTFiUE9jVmRKSlRtaA?oc=5)
+   - Published: 2026-12-03
+   - Query bucket: quantum computing
+   - Matched: quantum computing, quantum cryptography
+
+6. [planqc Closes First Stage of Its Series B Funding - FinSMEs](https://news.google.com/rss/articles/CBMijwFBVV95cUxPYS1CNGFxcXc1dVRjZ2xPeHRmbC1aT0EyMnJKRTJpU3Z2Um9qM0lmMDZBN2pBMlgxSklQWDBKWnZlR0t5X1dtRHBFQlg1X09SOGhJY0ZOWUhXNU9XN0dWM3pRMlhHT1lXMDcyeVlIUld6UFBrMTRiWWU5WmNGb2NNVUtBdGRjNEJLZG1LZ1ZUOA?oc=5)
+   - Published: 2026-12-03
+   - Query bucket: neutral atom quantum computing
    - Matched: quantum computing, neutral atom
+
+7. [planqc raises Series B led by Scaleup Europe Fund to scale neutral-atom quantum computers - Tech.eu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWF3V2dFOXNHNmh0bi1GSl8wZkI4YTJJbmNEVjdsaXUzQXlnUkpSSnVucExHWEpiMlJUZHF2NXh2SGpuVnZUY1RVaDVFaEt2WGl6RGpGZ0U0VE5KcWV6SWViTEZ4Z3BSYUlQd2JnakN1ZmJsRkFYb3FFR25vRWVZczB6NDczMUdoamxzQlFyaEtDdVlTa1dsckYxOE5iMEgtOHhua0pQSVVuQ3NrQjlMOFZjWnRtRVh5?oc=5)
+   - Published: 2026-12-03
+   - Query bucket: neutral atom quantum computing
+   - Matched: quantum computing, neutral atom
+
+8. [Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography - The Quantum Insider](https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFg3TzZxb3BtS2FhcURWWTZCd1JPRUZralZwN3NNQUhISkZZQ1NHWXJmMDhaUGl6Z1dzUkUwZ3BKSnlXVzdTQzlTcHpwTjZNOGg3WnNlWFI3SGNwQXFkUUVRWG5jZDV5ZVVhZ09OaU1pZ3R1M2lRMEp3bnZ4T0RCeVVRWllmMzBKNVpQc3VzNDFPcTM5ZzZDN2RBcW9fdUZkUGdxVlZJSFRoSXI4WE5VSw?oc=5)
+   - Published: 2026-12-03
+   - Query bucket: quantum computing
+   - Matched: quantum computing, quantum cryptography
+
+9. [Scaleup Europe Fund & Artal Group Back Planqc’s Quantum Computer Manufacturing - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMid0FVX3lxTE45QkMwSHMzYUctb2dEb21LcG9XYzVlU1dUbTQyMmZxbWJxN1htc0xjS3M2OV9kS0hDQTltMU5lSVQzVE84OVgxbHQ1a3VtUEhXak9iUTFWWmtRYW1lX2daeEY3c0E4U0lKRFE0UEEzRWJBMGM4ZWd3?oc=5)
+   - Published: 2026-12-03
+   - Query bucket: neutral atom quantum computing
+   - Matched: quantum computing, neutral atom
+
+10. [Physics Lectures Led To A Quantum Career For Shachar Baransky - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMidkFVX3lxTE1feTctVVZzVkhJU3B6eDBRRm9tVWlXYzBNdkV5ekJhV1U0NXFjaEVJREdvX1FPTklYa2k4VGJZWTJCSHdYSEd1ZHBwRmFXWUFVT1BhcS04T1pqbHVLb3ozTUpCUWpHcy1TdnpsUVhORE82MHh6eGc?oc=5)
+   - Published: 2026-12-03
+   - Query bucket: neutral atom quantum computing
+   - Matched: quantum computing, neutral atom
+
+11. [Post-Quantum Cryptography and Bitcoin: What Does the 500,000-Qubit Estimate Mean? - WEEX](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0JuOGdjYXNRcDVYbW11eVlBMVlldzRIdXRLNjMyTHVEaGxTYUpFSTRwUjhJWlNvOFBwWHg5ZGJTbVRRUFZ2elh4clBXTFhRek1jRjJ1aU9sYnV5VlVJUlBOQTlZUjlRdWVKb0dvZWxycnN0YVlSYl9BVnAzWTMtQTAxYTcxNDE3TnBzQkpmU3FJWGNMQUlrOFBxcTIxRTBBblkwelBfVWxZNTc4cDEwNC1rZDFLN0NWTU1rbkdoUXRDS3ZlcjJ0UUFsZmdKdkpPbnZYanRR?oc=5)
+   - Published: 2026-12-03
+   - Query bucket: fault tolerant quantum computing
+   - Matched: quantum computing, quantum cryptography
+
+12. [What Are RSA and Elliptic Curve Cryptography, and Why Moving to Post-Quantum Cryptography Matters Now - Startup Fortune](https://news.google.com/rss/articles/CBMixwFBVV95cUxQZUozZVhWWlpwZDU4LXA1M25TUEtHa0tYSkdfRG9lSDd0OXJ3TzNDWDBleW9jWWVQZDI5dHpEVUNwdlRHelhnamFfMUhOSlZGaGlTOVo3YV9XZjVsQmpkYmt5VVF3eVhJMjdXblpIaV9NeERRWHJqcGZuNERJa2FKeEVhMEcwdDRJbUl5a05tVkNWTHh4ZEhraE1lQ042NS1TOU9zYVFDeC1WNnJqa2FCbk5IZkV0dnV5MFYzLWdXdV9aaUhYWFFV?oc=5)
+   - Published: 2026-12-03
+   - Query bucket: quantum computing
+   - Matched: quantum computing, quantum cryptography
