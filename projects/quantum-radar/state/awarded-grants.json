@@ -1,6 +1,13 @@
 {
-  "generated_at": "2026-12-01T13:40:21Z",
+  "generated_at": "2026-12-04T13:34:29Z",
   "items": [
+    {
+      "amounts": [],
+      "id": "ff80b0813013cb24",
+      "published": "2026-12-04T08:45:51Z",
+      "title": "Poland's Creotech Quantum gets state funding for quantum-secure communications system - ET Telecom",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQR1VhZ3hVazR3b3dETkxCVUs4V0h4LTRsYXYzMHVRUUI4ZENyV21QQ3dGLVFzVUFxdzN5aTJTc2FlSVBwN1d5QWF0Qzd1NlRTSVNVQ2tsdWFMdnlscGZ2UDNFcFZ6cjhRSVNlWEJxaHR4LTA0Z0RTWWZnVXRtOHV5RnBrQjVqOHhfV3VUV3dfYzNERUk1V3c3dHQyMGJ3aWhqWXI0M29ZdncyRHJ5UE1Ec21hM1RmWGUtLVdvRkdrWFRvcFlIMV9GZk5GaW5pSlR4TXdzNTVrYzF6bFRodm41eXlkSTctUWJkaTZWUmh30gHuAUFVX3lxTFBHVWFneFVrNHdvd0ROTEJVSzhXSHgtNGxhdjMwdVFRQjhkQ3JXbVBDd0YtUXNVQXF3M3lpMlNzYWVJUHA3V3lBYXRDN3U2VFNJU1VDa2x1YUx2eWxwZnZQM0VwVnpyOFFJU2VYQnFodHgtMDRnRFNZZmdVdG04dXlGcGtCNWo4eF9XdVRXd19jM0RFSTVXdzd0dDIwYndpaGpZcjQzb1l2dzJEcnlQTURzbWEzVGZYZS0tV29GR2tYVG9wWUgxX0ZmTkZpbmlKVHhNd3M1NWtjMXpsVGh2bjV5eWRJNy1RYmRpNlZSaHc?oc=5"
+    },
     {
       "amounts": [
         {
@@ -38,6 +45,19 @@
       "published": "2026-11-27T10:32:31Z",
       "title": "QuTech Secures €7.4M Dutch Funding For Citizen-led Quantum Computer Research - Quantum Zeitgeist",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lNEpIcjgzZkM3R3RmSWtpME51YVRfNXBhMGUzX1NieGZoR1B4MTR6UkNCSk5HaFhOMm44Z3luNFVLbjNSNW52aG1zaXZaQmo3blNLb3UwMlh1Y29aaHp4MTFSZzQxYXlqV3hDczNOSGZudlZsclFpTzNkY3k?oc=5"
+    },
+    {
+      "amounts": [
+        {
+          "amount": 38000000,
+          "currency": "USD",
+          "display": "$38M"
+        }
+      ],
+      "id": "41187d76a60b06dc",
+      "published": "2026-11-25T08:36:44Z",
+      "title": "Diraq Secures $38M US Chips Award For Silicon Quantum Computing - Quantum Zeitgeist",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yRTBYSnpXOWI2bnhVX1NBZmdqVnR6NzhGbFZDbElpSUJUYm5tc2kxLXlmdnRjS09iZXhsSHRuWUtJSkRlOUNORWgzeVZnYWR0MmRXal9xTDVjOUN2Sjl5N3FmRFk1RmVlWHZ5MmctbnlPR3dlbnNheUZGRQ?oc=5"
     },
     {
       "amounts": [
@@ -225,6 +245,19 @@
       "published": "2026-11-10T13:12:18Z",
       "title": "D-Wave Secures Up To $100M From US Chips Act For Quantum Build - Quantum Zeitgeist",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zQ0J2bTdMNzg0dEhhT1RHSHBhbGVxMkF5YVR3UmNyU2IzUVNIZFFSRVFUN0xDOTYtVjFJNkZheDNRVjhaUElEUzQzaENheVhyVXVWTmRUbzNiU1JNeHJNeVY0a1JuWXUyZ2RJ?oc=5"
+    },
+    {
+      "amounts": [
+        {
+          "amount": 3000000,
+          "currency": "USD",
+          "display": "$3M"
+        }
+      ],
+      "id": "eca274da11d67b04",
+      "published": "2026-11-10T08:00:00Z",
+      "title": "Florida Atlantic’s CA-AI Receives $3M to Build Florida’s Quantum-Ready Workforce - Florida Atlantic University",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hajJYX29LZ09xWTlzV3RRUmNabFg1TVlKUlBJWmhXYjNxbTNlVlJHWk9FbTVDMDl3ZWMzLWpUS1J2WFhaazVJcmNVa3l0NTZWSmp5cXhIMFdLLUdnVkZvMGMyMFpNejhlRnNkdC13?oc=5"
     },
     {
       "amounts": [],
@@ -464,6 +497,19 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRWVFV2ZNZjY0eFJDUG9OQThhcHIzSmZqMW9BS0x5bElUREstS2hlTUZuS2RYREt0UF9ydFdNeW9ZZ0d6eFBEckFzUjBybzNyQlpybklJN0ZWTjRrWE5ueUtsWkkxRnNlYVhWYl9LZ2lDemMwR0hwWVN6YWRoSUdhYUxralkyS0N3eVRLVEVrU1d3YWJsVTJ1eU1IRy02RkR1dnlTVU1McWh4eHN5bmtpMnU2ZEs5emZaRnpZYjNpdEVFc1ZDaHUwa1pMMUpfdDdVTGw5d3BR?oc=5"
     },
     {
+      "amounts": [
+        {
+          "amount": 400000,
+          "currency": "USD",
+          "display": "$400,000"
+        }
+      ],
+      "id": "1cb94dca2e39c05b",
+      "published": "2026-10-19T07:00:00Z",
+      "title": "FAU Receives $400,000 NSF Grant to Advance Post-Quantum Cryptography | Newswise - Newswise",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMnN1T2RublVQdjdOLUJkOEJZNkp1OC1wdEhkc1lwQ3RFYTg0WVRaTFNJUkRxd0M0OGdDVDB3M0JRdGVHbVlNY0V5Y09hVkctQVExZ0VnWVhLeTFLUTltaGdLcmk1T3NKOTh0TnRCejBkNEN4a2Z3YzZFQTUtTmVMZjJtbUN0SDRCNER3Tl8tY1NlWDlTT1p1eHd4ZzlhY1RmNlJj0gGjAUFVX3lxTE0yc3VPZG5uVVB2N04tQmQ4Qlk2SnU4LXB0SGRzWXBDdEVhODRZVFpMU0lSRHF3QzQ4Z0NUMHczQlF0ZUdtWU1jRXljT2FWRy1BUTFnRWdZWEt5MUtROW1oZ0tyaTVPc0o5OHROdEJ6MGQ0Q3hrZndjNkVBNS1OZUxmMm1tQ3RINEI0RHdOXy1jU2VYOVNPWnV4d3hnOWFjVGY2UmM?oc=5"
+    },
+    {
       "amounts": [],
       "id": "95ed46f0e666e160",
       "published": "2026-10-16T12:16:50Z",
@@ -680,6 +726,13 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NWXktSzRHSjFEb3RvZjRDdmpkVHdjcEEwVlNZdkQ2NWRrQWZULU9uQ2ZqSmFGeUoyYm9HUGxsbXZqZ3pMX2RHa3Y0R3o3aUlzTmEzZDFtNTVKMFdlQ0VSVWtkTkQxTzlhX0VVelh3N2I4dGNy?oc=5"
     },
     {
+      "amounts": [],
+      "id": "5c7d1a049c33a27e",
+      "published": "2026-10-06T07:00:00Z",
+      "title": "FAU Receives NIST Grant to Build Quantum Cybersecurity Workforce - Florida Atlantic University",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFcDA5YWhqNW5HcS1OUVZZQ3BDWW1ZTVlqeURJdnUtTldSMTB5MFVLYWk4QktTWWJucGdOMzdZdzlpLUxuWU1reVd6c2FVSzZJOU5BQU1Td3Rxc2xRZzJwMVRaR01walVkbTg1TTUxalFBbElyMGpR?oc=5"
+    },
+    {
       "amounts": [
         {
           "amount": 200000,
@@ -691,13 +744,6 @@
       "published": "2026-10-06T07:00:00Z",
       "title": "FAU Receives $200,000 NIST Award for Quantum Cybersecurity Workforce - The Quantum Insider",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQREhtYlI0RUFxeldvZjhWdjNfNWV4LWk5ZWVEaEhuLU9Qd2lyMnZjeEJPcWljSTlNa2l0NzNleGZDUXdvUlJpNGN4Y25zOUYzdm1JVjNCR090WkRVd1hucVlHc3REUjlfR2piRnVBWVJIaEx0VmxVb1pTa3lzQWdfa2hUOFo1RTN3enk5U3h2N0hJQQ?oc=5"
-    },
-    {
-      "amounts": [],
-      "id": "5c7d1a049c33a27e",
-      "published": "2026-10-06T07:00:00Z",
-      "title": "FAU Receives NIST Grant to Build Quantum Cybersecurity Workforce - Florida Atlantic University",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFcDA5YWhqNW5HcS1OUVZZQ3BDWW1ZTVlqeURJdnUtTldSMTB5MFVLYWk4QktTWWJucGdOMzdZdzlpLUxuWU1reVd6c2FVSzZJOU5BQU1Td3Rxc2xRZzJwMVRaR01walVkbTg1TTUxalFBbElyMGpR?oc=5"
     },
     {
       "amounts": [],
@@ -749,19 +795,6 @@
     {
       "amounts": [
         {
-          "amount": 500000000,
-          "currency": "GBP",
-          "display": "£500m"
-        }
-      ],
-      "id": "6c7fb7055b8ca593",
-      "published": "2026-10-02T07:00:00Z",
-      "title": "Quantum Development Finance secures £500m facility from Goldman Sachs - The Intermediary",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbDdDQ3Zud0UwUkxkeG9pQktXeTVSekcwcXBhdGUzTzJVSFRxbkl1U3ZMVjdteEVOS2VQTXhKMTYxNDBZUjF1dmtPMVlfZXk4Wkh5LWxwdlhxNVZrSzQ0bHQzb2JmQlFSTkRORUxQZm9SWi1ZdUpTdFI2T0lGSjlpVHhGMnFLd0cxWDJXUG9WcEVQS0owSXhsUTN4Y25jeVdxSjlpa3J0eURtaGc?oc=5"
-    },
-    {
-      "amounts": [
-        {
           "amount": 2200000,
           "currency": "USD",
           "display": "$2.2M"
@@ -771,6 +804,19 @@
       "published": "2026-10-02T07:00:00Z",
       "title": "Quantum sensing device secures $2.2M funding boost to improve iron diagnosis in First Nations communities - The University of Melbourne",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQLVVmUVg4TllfSGNJY3FMR0RJUmdHODdKMHVlMkV0dThvZ01zcmhieTlINURIWksxZHlsZGIzR3UyZlBNdnlhQ3RfZC1YNVpDX3FFMVhQbUhsRVctX2ZibUstdFVlUzlrbU5HZnRwZ2FpOFJFSjY5R0RzcU4tNFVucG8tNVdUdDRneDFaMG1TY2NZNVdGVWtPMmw0U2h5SDZGRmlLSEFhcEZTWVdfSlhUcGxSX18zN2p4NXR5SFJ2dzRqUEJRcVRWWW90NEtJcExtY2xCWW5CYl9CTWhYUmNWUmFXMzBUdmRUR0hTQmhiVjU?oc=5"
+    },
+    {
+      "amounts": [
+        {
+          "amount": 500000000,
+          "currency": "GBP",
+          "display": "£500m"
+        }
+      ],
+      "id": "6c7fb7055b8ca593",
+      "published": "2026-10-02T07:00:00Z",
+      "title": "Quantum Development Finance secures £500m facility from Goldman Sachs - The Intermediary",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbDdDQ3Zud0UwUkxkeG9pQktXeTVSekcwcXBhdGUzTzJVSFRxbkl1U3ZMVjdteEVOS2VQTXhKMTYxNDBZUjF1dmtPMVlfZXk4Wkh5LWxwdlhxNVZrSzQ0bHQzb2JmQlFSTkRORUxQZm9SWi1ZdUpTdFI2T0lGSjlpVHhGMnFLd0cxWDJXUG9WcEVQS0owSXhsUTN4Y25jeVdxSjlpa3J0eURtaGc?oc=5"
     },
     {
       "amounts": [
@@ -936,6 +982,13 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTm9MeGViV3N0a1JFYVhpUXpaRjlIb2p5OUlPdEFCcmo1RU1sRV9yam85Tnpqc0JnYVRtRVFZRVNfR0czdUtrMXlKQTd1S1hHcEFnMUl3akpFcnBrejJPcXhfVVlTeUU2VTRWMXBhUkJHS0k0WmZuejZmaEFvRmhsLTZzaEh4aXVqYTYycXZmZ1o4cWs?oc=5"
     },
     {
+      "amounts": [],
+      "id": "cd8daca15aa1a199",
+      "published": "2026-09-11T07:00:00Z",
+      "title": "WVU Physicist Receives NSF CAREER Award for Quantum Materials Research - The Quantum Insider",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVjh6QWFjVEhpTmJIN0VjN1JzYnhyOWEtbDQwSUg2eGpGVEs2aWRrdU9CTThUTl9IMEtMU2RsWDZEaEtPenBVX2pqVFlSUHNuNVhOZEhJemNlSEZKV0FLckhJV3pVSm1XQjUzVzVjaHR3ajhyRnZmMWhyNlJnMnN5QWdsQmY5RGpROE1vb2lHTlVpVDE3dFpoZnZnaXRscTFqeWN1SmhmRlNNQlVo?oc=5"
+    },
+    {
       "amounts": [
         {
           "amount": 575000000,
@@ -947,13 +1000,6 @@
       "published": "2026-09-11T07:00:00Z",
       "title": "Quantinuum, PsiQuantum, GlobalFoundries, Secure $575M in Funding: Week in Brief: 9/11/26 - Photonics Spectra",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb2hYYjFNalQwbzI4Sk9INnB5Xy1yMTRvU3RBMGEzTFZLRllKQzUtdkFWTGhvSC03Y2Q0bndxR2hyR0FpU2pVdUtSX2pSaHFjMTEweUwzY1BPSmZReUJNdUVZd3J5YkNKdnVIN1c2Z3FkaVlZQkhwQWZ0QjBtWER6eWtPZjFtamI2SDhOeWV5RQ?oc=5"
-    },
-    {
-      "amounts": [],
-      "id": "cd8daca15aa1a199",
-      "published": "2026-09-11T07:00:00Z",
-      "title": "WVU Physicist Receives NSF CAREER Award for Quantum Materials Research - The Quantum Insider",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVjh6QWFjVEhpTmJIN0VjN1JzYnhyOWEtbDQwSUg2eGpGVEs2aWRrdU9CTThUTl9IMEtMU2RsWDZEaEtPenBVX2pqVFlSUHNuNVhOZEhJemNlSEZKV0FLckhJV3pVSm1XQjUzVzVjaHR3ajhyRnZmMWhyNlJnMnN5QWdsQmY5RGpROE1vb2lHTlVpVDE3dFpoZnZnaXRscTFqeWN1SmhmRlNNQlVo?oc=5"
     },
     {
       "amounts": [],
@@ -1445,17 +1491,17 @@
     },
     {
       "amounts": [],
-      "id": "87ec2bb2dd22d23c",
-      "published": "2026-08-12T07:00:00Z",
-      "title": "D-Wave Awarded NRC Funding to Advance Commercial Annealing Algorithms and Software - Quantum Computing Report",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR1JtN3pORjBfaUpOdHJzMFFHY0NIdUp6d0pIOUJMdEt2UGlJZUxQMjlyRVgteEVFV2VGRFotSWFiaHlOWVdHSDBtSVVzV2VNcEVHR2N5Q2YyMFN2YU9MWHgxLWpEN0NSc3VBMHZ0N2dHTHU2QzFWNjRHQ20zTkk2bW1kanc2dDdVS3EtQWJRbGpPYkVZV1U5NVpqWkU1NW5xVW9DUzg3SXFtTXk1RkRfZTVXUjNGbUxsSmfSAb8BQVVfeXFMT3VES2FaV0kwQXp6eHNTRDBPNlFNZ3RmN3BGdVpXQV9KRUhRWndIREkwRFdDU2VIYThjZ3RTTlB3R09FV0ktSW9QNEtjTTlLMXRaYjdXb24zVTJsTXlIdVZOZXkwbEJESi1OcVRrckk2czE4NTR2NUNhSVE2dU1IUE9sUHZaU09fWGRoOFJSYzRUR19CUW9rRVFTNF9UZmxmeGV1WlZUT09Jbm5qOXdfS2k1cnIwelNSTGZ2bjdZS3M?oc=5"
-    },
-    {
-      "amounts": [],
       "id": "6083059e0086f13a",
       "published": "2026-08-12T07:00:00Z",
       "title": "D-Wave Quantum Inc. Receives Funding from National Research Council of Canada - www.marketscreener.com",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLXlJT3JVMnp2aG1KNXJPS29SNnBWVTU4aTdKZ2wxOW9zLVY5dFpSM1hHUDIyOEZGUVZNbi12OFJzMFVoTUtycjNLbldOb0FUNG13WXBiNzVadm9QR3lkQXN0ZkRRUkxTWjhHQnNVeUxzRm5oY2hhVmM2N1AxanlvcXNha3NaYzVyVWV6M2p4eXVQOVJkQ1JGU3VJOEdtWWgtQVUtU0c2ZnItaWtZUTRsRUF6eTMzampQa2pnYXVfNzJsaThZcDhDWg?oc=5"
+    },
+    {
+      "amounts": [],
+      "id": "87ec2bb2dd22d23c",
+      "published": "2026-08-12T07:00:00Z",
+      "title": "D-Wave Awarded NRC Funding to Advance Commercial Annealing Algorithms and Software - Quantum Computing Report",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR1JtN3pORjBfaUpOdHJzMFFHY0NIdUp6d0pIOUJMdEt2UGlJZUxQMjlyRVgteEVFV2VGRFotSWFiaHlOWVdHSDBtSVVzV2VNcEVHR2N5Q2YyMFN2YU9MWHgxLWpEN0NSc3VBMHZ0N2dHTHU2QzFWNjRHQ20zTkk2bW1kanc2dDdVS3EtQWJRbGpPYkVZV1U5NVpqWkU1NW5xVW9DUzg3SXFtTXk1RkRfZTVXUjNGbUxsSmfSAb8BQVVfeXFMT3VES2FaV0kwQXp6eHNTRDBPNlFNZ3RmN3BGdVpXQV9KRUhRWndIREkwRFdDU2VIYThjZ3RTTlB3R09FV0ktSW9QNEtjTTlLMXRaYjdXb24zVTJsTXlIdVZOZXkwbEJESi1OcVRrckk2czE4NTR2NUNhSVE2dU1IUE9sUHZaU09fWGRoOFJSYzRUR19CUW9rRVFTNF9UZmxmeGV1WlZUT09Jbm5qOXdfS2k1cnIwelNSTGZ2bjdZS3M?oc=5"
     },
     {
       "amounts": [],
@@ -1771,19 +1817,6 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbUd0SF8xd3NXZnVUczA1WER5T2Z2VEhBdVgzMG1kSGZGelpnV1BnX1JmbGc3bjZmeEQ0U2diWXVhbVJxY255ZndCZTNZUUg4VkFzUUwwUUlHRWtkdFk4OEJ2X25RTlVKcnRteGIxUUpvVEVJaUlfZldFeDhvV01mTGY0cFoyUjhrbTY0eFNVT3gxZGdUZ1NXckpURVR2eV9rMmNzWjZlc1JqMlhiTjBIOFAteGdZWXE5YjB5T2JfVzR1MGxmUmZGTjA3TjJFNFgx0gHWAUFVX3lxTE1JQkY5bTlxZ0VGNnlibnFrUl9lbDRwX1NOVmdkcEFFYUZraWdyeUFEVWU2V29rTnNDT3FhX1kzYU1KZFlBOXVxOXRwdVg4eEZnemVSUGpoT2NZWjVSTFdEXzNMdmhMYjZWMmVaWVFnMzlGbGFlUDhfZXZuWGw5X19fQnpjc2FhQ2c1OW1aa0NXUnNoYktrV0N5TmhYSlNZLXViQ21KbDh5clRQdTFjY01zQWx6S1RmUkFyN2pZY1FjX0FVZWpsb25EbGF2T193UE1qNkR0YVE?oc=5"
     },
     {
-      "amounts": [
-        {
-          "amount": 15000000,
-          "currency": "USD",
-          "display": "$15M"
-        }
-      ],
-      "id": "23d4551939e8c603",
-      "published": "2026-07-17T07:00:00Z",
-      "title": "QuantumCT Wins $15M NSF Award - CBIA",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xbjIyRzdjby1fSEhmZ3JJczBBXzFEcnZKRU81TktGcVJaX1RFcnRXclRndXhxUk9vQWNnNmFnUEJZOGtqSHg1ZWYxYnZ3bHlJd3pSZ0VSNGZsdS1oZFJZUEJGbkN2TGkxblVVcndzSXM?oc=5"
-    },
-    {
       "amounts": [],
       "id": "6b839dabbda109d4",
       "published": "2026-07-17T07:00:00Z",
@@ -1802,6 +1835,19 @@
       "published": "2026-07-17T07:00:00Z",
       "title": "PQCee Secures $3.9M To Grow US, Europe, Middle East Reach - Quantum Zeitgeist",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53YzEyeXRKX2RQY2xRbEdiamFmaTMzZ0pKcWhYRndXTWo4TWFhc0NFMDdPVlJFOUotS1hrLWZ3Y3dxYnhnMkxiT1FXRmdYRkFqUVduNjJvc195X1N5UVIyTGRiTzJMMXFTUkE?oc=5"
+    },
+    {
+      "amounts": [
+        {
+          "amount": 15000000,
+          "currency": "USD",
+          "display": "$15M"
+        }
+      ],
+      "id": "23d4551939e8c603",
+      "published": "2026-07-17T07:00:00Z",
+      "title": "QuantumCT Wins $15M NSF Award - CBIA",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xbjIyRzdjby1fSEhmZ3JJczBBXzFEcnZKRU81TktGcVJaX1RFcnRXclRndXhxUk9vQWNnNmFnUEJZOGtqSHg1ZWYxYnZ3bHlJd3pSZ0VSNGZsdS1oZFJZUEJGbkN2TGkxblVVcndzSXM?oc=5"
     },
     {
       "amounts": [],
@@ -1878,6 +1924,13 @@
     },
     {
       "amounts": [],
+      "id": "c920bbdc9c104b6f",
+      "published": "2026-07-14T07:00:00Z",
+      "title": "Connecticut wins major federal grant for quantum computing effort - Hartford Business Journal",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb2NONE9neWV5a3plczdVdF9wVkRfdHVkZTVsVkRNeGhnZ1l5ajQ1QXBQN2FvWG1FMGVnSmlZOG56MXVNWWx5dFRuUTNDenplS2htM3JmbGVjZGtwRFJnRzhPZ0p0aHJWZ3YwMnRYTnpMSmlaMllxOTdVek5Mb0NmRk5LekZsUkhzdEZUa2JrUG5KNTJOcG9KSXZ2WXhYR1haRWhmRGxn?oc=5"
+    },
+    {
+      "amounts": [],
       "id": "bd426641b4f64c36",
       "published": "2026-07-14T07:00:00Z",
       "title": "CT quantum initiative wins NSF award, unlocking millions in federal funding - CT Mirror",
@@ -1885,10 +1938,10 @@
     },
     {
       "amounts": [],
-      "id": "c920bbdc9c104b6f",
+      "id": "08c52f1709d49017",
       "published": "2026-07-14T07:00:00Z",
-      "title": "Connecticut wins major federal grant for quantum computing effort - Hartford Business Journal",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb2NONE9neWV5a3plczdVdF9wVkRfdHVkZTVsVkRNeGhnZ1l5ajQ1QXBQN2FvWG1FMGVnSmlZOG56MXVNWWx5dFRuUTNDenplS2htM3JmbGVjZGtwRFJnRzhPZ0p0aHJWZ3YwMnRYTnpMSmlaMllxOTdVek5Mb0NmRk5LekZsUkhzdEZUa2JrUG5KNTJOcG9KSXZ2WXhYR1haRWhmRGxn?oc=5"
+      "title": "Quantum Secure Encryption Secures Major Financial Services Purchase Order in Malaysia - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0NpSDdYbm5SbUJSWm9SNHBtc3lTdmRiWXdQNGpPemNYeTB3Wnp6LVdTUjM0S0hrLTE2TV9yVHFycE5UdVFIc3RsbTI3YVZRVDlwdW1DSGZQenZaeTQ4aUhFYUd0OTNYcmpfaUVDc05KdXREZ1BmR1M1ZUZZREllV1NLU3FPTDJNZnV6SnhPVTRDTFQxeEZwVXpYXy0tYVJ5am9pWTVn?oc=5"
     },
     {
       "amounts": [
@@ -1915,13 +1968,6 @@
       "published": "2026-07-14T07:00:00Z",
       "title": "UConn-Led Program, Connecticut Win $15 Million NSF Award To Launch Quantum Technology Innovation Engine - Patch",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ1FVSWNnSTJ0ZmNKX01QSHZtMWdrMmhrTG41cE1TQUloNG9tSnVXSEZ5SENVcU5pUVc1WVJyMENjMVo0Y2pxWm1XeUVZTkJ5eEhRTWdGSVRXaXZSQ0Zyb2NhNzd0WjdJdlJQbnNMYW1ZLXNFM0Rxbng5MnhxenV0djlNNzA3ZHFkeFRvVTZMdVRheUt2RFpFNHRYUzBIWl9NZTJZRDVpcllFTlhmQ0E?oc=5"
-    },
-    {
-      "amounts": [],
-      "id": "08c52f1709d49017",
-      "published": "2026-07-14T07:00:00Z",
-      "title": "Quantum Secure Encryption Secures Major Financial Services Purchase Order in Malaysia - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0NpSDdYbm5SbUJSWm9SNHBtc3lTdmRiWXdQNGpPemNYeTB3Wnp6LVdTUjM0S0hrLTE2TV9yVHFycE5UdVFIc3RsbTI3YVZRVDlwdW1DSGZQenZaeTQ4aUhFYUd0OTNYcmpfaUVDc05KdXREZ1BmR1M1ZUZZREllV1NLU3FPTDJNZnV6SnhPVTRDTFQxeEZwVXpYXy0tYVJ5am9pWTVn?oc=5"
     },
     {
       "amounts": [],
@@ -2120,19 +2166,6 @@
     {
       "amounts": [
         {
-          "amount": 54200000,
-          "currency": "USD",
-          "display": "$54.2 Million"
-        }
-      ],
-      "id": "91ff8d9b2c08e2cd",
-      "published": "2026-07-02T07:00:00Z",
-      "title": "Qolab Secures $54.2 Million in Series B to Advance Superconducting Quantum Computing - The Quantum Insider",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRTdTSUJqMTFKN2VheTkwWlpZdVJMOVotZlNmOHhzbW1zYUdES3lWcUtndElWY2haTkowME16TFZ4TkJtTFJGVDI5UkxuMDg1eEM3eEd2RmI1VmRYRXRENV9JWWlVV2lvZEdSMmpLT0g5SzViQ1p3ZzZCWEtJcGVhbjhmNWc2dndYV2hIMW5GSGo2Z3JxOVJTbjBCX0NGVkJpNE9nUGhnRG5hN3BnN1lEU1gzbllfSDJNTnJwSFRRZGExeHV3YkE?oc=5"
-    },
-    {
-      "amounts": [
-        {
           "amount": 11300000,
           "currency": "USD",
           "display": "$11.3 Million"
@@ -2142,6 +2175,19 @@
       "published": "2026-07-02T07:00:00Z",
       "title": "CCRAFT Secures $11.3 Million and Expands Independent TFLN Photonic Chip Foundry - Quantum Computing Report",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVXVtdWx6azUwNU9kMHBGY0ZJTXdkYzFwYkNmbWdVUnU1NWg2VnFYNVFhYkNvM2t4eG9lYjI1em5yMVJPYkRrMTA4VTNwc2plOXh3REhKNGhRTEViYmlhRHpBcmxIeUwyczZWaFlMZFNCYXdMaGl2emtBVDlZTG5nSXJqbUpfX2lsMUdsT2RIc0VhWVZyWVBLeXhlZ2RtbnQ3eWpQSWhCZjVnbTBMM2xyMHBxci3SAboBQVVfeXFMT24wN0JlT0gxQzhIU0RYUktyMEtsclFhNjlmZzB1VnhpeFlIcEdwd3BldC1YeVpWSjVQUkZxWTRyRXg5VWdBemNRdXVBTVc0SUp6ckM0dGhhc3VVSy1GZGM0Y1pNckFsNkEyU0pZSXd1MU0xNEJFTmVoRnhNbkxXb0hoUUFROGs5VDlBbmczTnNXYk1oZFZNV2ZFXzBYZm9uT3RrWmtyMmR6aGppeTNXM0ZuMDBzQ3FZQmFR?oc=5"
+    },
+    {
+      "amounts": [
+        {
+          "amount": 54200000,
+          "currency": "USD",
+          "display": "$54.2 Million"
+        }
+      ],
+      "id": "91ff8d9b2c08e2cd",
+      "published": "2026-07-02T07:00:00Z",
+      "title": "Qolab Secures $54.2 Million in Series B to Advance Superconducting Quantum Computing - The Quantum Insider",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRTdTSUJqMTFKN2VheTkwWlpZdVJMOVotZlNmOHhzbW1zYUdES3lWcUtndElWY2haTkowME16TFZ4TkJtTFJGVDI5UkxuMDg1eEM3eEd2RmI1VmRYRXRENV9JWWlVV2lvZEdSMmpLT0g5SzViQ1p3ZzZCWEtJcGVhbjhmNWc2dndYV2hIMW5GSGo2Z3JxOVJTbjBCX0NGVkJpNE9nUGhnRG5hN3BnN1lEU1gzbllfSDJNTnJwSFRRZGExeHV3YkE?oc=5"
     },
     {
       "amounts": [
@@ -2328,17 +2374,17 @@
     },
     {
       "amounts": [],
-      "id": "9c8dee9f0e269f6c",
-      "published": "2026-06-24T07:00:00Z",
-      "title": "UA Little Rock-Led Quantum Computing Initiative Secures NSF Funding - University of Arkansas at Little Rock",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUNVSm15aGN6YnBFeVdsTDNEMnl3aTZBbDNIVWtsYlN4QnNHbHN6dGkxYUZ0SjE2cGVYUDhZZElvODVHQVdyOFpUNU5qV0ZnRi03blk5YXlsazZiVmZoQ29pc3VhZlVMOC03SlM2TXVBd0lkbkNUX2FWdUNtYWw1S0wzZTE2SnRxTDhhTExib0pXX0dWdVY1R01aRndhVi1EOG5J?oc=5"
-    },
-    {
-      "amounts": [],
       "id": "a6e74df704b2e992",
       "published": "2026-06-24T07:00:00Z",
       "title": "Markus Aspelmeyer receives the 2026 FWF Wittgenstein Award - Universität Wien",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOVAwTW1jNWFHMFJBb1R5aFE2S0tSaEhsQ1p4Si0yZF9pa19MUGZkRGQ0dExtRWdWTkxtbFl3RVE1RnliUXBLWjVSbHI3LS1WSXQ3V3Z4ejBXbGJMa3dHMGszYW4xcXcycXAwVVZpMmVKY00wRVBITTVtUF9DaUlRRG9teUl6Mm1tcG1IbFB4VUlfNVlKZDBJaVRMdjNnTGs?oc=5"
+    },
+    {
+      "amounts": [],
+      "id": "9c8dee9f0e269f6c",
+      "published": "2026-06-24T07:00:00Z",
+      "title": "UA Little Rock-Led Quantum Computing Initiative Secures NSF Funding - University of Arkansas at Little Rock",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUNVSm15aGN6YnBFeVdsTDNEMnl3aTZBbDNIVWtsYlN4QnNHbHN6dGkxYUZ0SjE2cGVYUDhZZElvODVHQVdyOFpUNU5qV0ZnRi03blk5YXlsazZiVmZoQ29pc3VhZlVMOC03SlM2TXVBd0lkbkNUX2FWdUNtYWw1S0wzZTE2SnRxTDhhTExib0pXX0dWdVY1R01aRndhVi1EOG5J?oc=5"
     },
     {
       "amounts": [],
@@ -2408,13 +2454,6 @@
     },
     {
       "amounts": [],
-      "id": "c786745b5acc3416",
-      "published": "2026-06-18T07:00:00Z",
-      "title": "QTREX Awarded Government Grant to Advance RF Dielectric Material for Superconducting Quantum Systems - Quantum Computing Report",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdUl4Z3M1RlNTZmVRV2FBY0k4d3FtVXdqeHpraHQ4dzlsMV9Ua3ZOMEVhcGMxWnBEdzZGMEtNLS1odzNQRm5kTHJVWmdqTkF1TVZVLWliQURuUThvaXlFZWp5YS1ETDdrVm1sQmpHdExfMkM1Wm9kTTBtNV9mWHJFVUtXaXhWa2VyU2RyQTZQYmY4N3Z3MHFmTi1YbGhEZUxnYl9lS28xMExVRFk4b2xjRWRrLTRrQV9wNFQ5dEk0NWlmLUtjOGFmcW1VcDZQUUI4TVHSAdcBQVVfeXFMTVRmRG5wSURSNTNNanA2cDVLS2xLajhlU3o4aE9mQmxxMXdSMXlCejZSdUVjbW0zSVI1NXc0SG14UlhtYXo4SnFucnlZYXlYRkxjVWVuRllZU3BMWUxIcHByTFZ0UEdrLUhzM2hBczJlM001Ukd0OVZ3TEFGdFZvNVpKQkFJNldGQVI3azV0THFrUklOVnNJRGhLdGNMMEhLUU1GMnZmSzJZeU5SdktaN3cxRnZRX25FanBkSUNWWDRuOFVfSGpmWFdzNVpZcERubldzcGVWX28?oc=5"
-    },
-    {
-      "amounts": [],
       "id": "f7f5d821ded40ab0",
       "published": "2026-06-18T07:00:00Z",
       "title": "Colorado Quantum Incubator Receives Advanced Industries Collaborative Infrastructure Grant - Colorado Office of Economic Development and International Trade (.gov)",
@@ -2432,6 +2471,13 @@
       "published": "2026-06-18T07:00:00Z",
       "title": "D Wave Quantum (QBTS) Secures $100 Million And Sets 100 Logical Qubit Roadmap - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPak1EVklYWURvZEVJZ3RjQ1dPdkhEVFg2bmJPOFZkUEFpaUZDVzRvYjhkcy1XaThZa0piV0dwampQaFBDUXdQR203dHZ6aEVWX2RfTFkxbFNOT2VpMFVRNUtFVkFKc0Nvd1hGckppVk9aVG1kT2NDOHZ1TGZ3ZTZZNzE0MXd6Q0JJUk0wYkszTnlXbWxQMUJz?oc=5"
+    },
+    {
+      "amounts": [],
+      "id": "c786745b5acc3416",
+      "published": "2026-06-18T07:00:00Z",
+      "title": "QTREX Awarded Government Grant to Advance RF Dielectric Material for Superconducting Quantum Systems - Quantum Computing Report",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdUl4Z3M1RlNTZmVRV2FBY0k4d3FtVXdqeHpraHQ4dzlsMV9Ua3ZOMEVhcGMxWnBEdzZGMEtNLS1odzNQRm5kTHJVWmdqTkF1TVZVLWliQURuUThvaXlFZWp5YS1ETDdrVm1sQmpHdExfMkM1Wm9kTTBtNV9mWHJFVUtXaXhWa2VyU2RyQTZQYmY4N3Z3MHFmTi1YbGhEZUxnYl9lS28xMExVRFk4b2xjRWRrLTRrQV9wNFQ5dEk0NWlmLUtjOGFmcW1VcDZQUUI4TVHSAdcBQVVfeXFMTVRmRG5wSURSNTNNanA2cDVLS2xLajhlU3o4aE9mQmxxMXdSMXlCejZSdUVjbW0zSVI1NXc0SG14UlhtYXo4SnFucnlZYXlYRkxjVWVuRllZU3BMWUxIcHByTFZ0UEdrLUhzM2hBczJlM001Ukd0OVZ3TEFGdFZvNVpKQkFJNldGQVI3azV0THFrUklOVnNJRGhLdGNMMEhLUU1GMnZmSzJZeU5SdktaN3cxRnZRX25FanBkSUNWWDRuOFVfSGpmWFdzNVpZcERubldzcGVWX28?oc=5"
     },
     {
       "amounts": [
@@ -2768,17 +2814,17 @@
     },
     {
       "amounts": [],
-      "id": "7e9376539b592e96",
-      "published": "2026-05-26T07:00:00Z",
-      "title": "D-Wave secures second-year funding for superconducting quantum computing project (QBTS) - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUndZcTZNM3h3dE9nSDBwWW4yY0lmcmNxbW5FbXV4UWZ1QzZESHpiVnRNeUppYWJ1M0NaMkpVVzUwZjctVjB5Y1pNTFg1RENUNjZ6RTUxZEhJQUxkZFFtZHhyYnduQXk5eDBmdW1Td3ZRUGtMWnY4emQzYjJGdndSQ0RSSjV0R082X3VuTElYWFQtX0lHbHNtN3ItcGUwVzg?oc=5"
-    },
-    {
-      "amounts": [],
       "id": "9c0bca9e9c2f0cf1",
       "published": "2026-05-26T07:00:00Z",
       "title": "D-Wave Secures Year 2 Microelectronics Commons Funding for Scalable Superconducting Qubit Fabrication - Quantum Computing Report",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTF85MnhTVFRZaDVtM3BDZ1lUblA2bHhTVllxV3N2bTBwOUdEY2VjNFpsXzZONzNQb0FBQlhxZnExZEcxV0lVRlQ1eXFlSXBKVHhVVUZQQW5JMXNUaXB4Q3BxRnpma2ZFQW1JUFE2RDI0NXZYSHJrbXJGTnFIUEJ0V3NlUVFDckNjUWVKUFJ3YlVRNHFfXzJMUGdzMXZad1dkTmd6RDlBYnhhZmFWZnlCc2VRd3otSWRHemJvNFNCOW1ocDZ6QU1XNHNiSktKbzVpTjZR0gHYAUFVX3lxTE5oZ1hGbUF6OVhmaXdYM2NqdGc3MzY0YlpMaTRadHA4V0gxaVRWczZ0WnQ2MnF1QVM0cTNkeGVoZmNLZllsd0kydEN4YVA3RlZUVzMzRFo1dUxvcUdMSkZKTVB3NmpuZ2FDSlpiZ0ZyUDY0ZzhQamN1a0ZrbV9rSGhITnl3bDJmNHVNenRmdVBYWFM4ZmRyU2s0c3JWcEQxbzltVklhaTQtTi1HeTBoR2RkVXJ6dDdzNF9qdGJTWktIY0ZCRWpRQTFjc1pySTFuYjkxVHJxNDJoSw?oc=5"
+    },
+    {
+      "amounts": [],
+      "id": "7e9376539b592e96",
+      "published": "2026-05-26T07:00:00Z",
+      "title": "D-Wave secures second-year funding for superconducting quantum computing project (QBTS) - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUndZcTZNM3h3dE9nSDBwWW4yY0lmcmNxbW5FbXV4UWZ1QzZESHpiVnRNeUppYWJ1M0NaMkpVVzUwZjctVjB5Y1pNTFg1RENUNjZ6RTUxZEhJQUxkZFFtZHhyYnduQXk5eDBmdW1Td3ZRUGtMWnY4emQzYjJGdndSQ0RSSjV0R082X3VuTElYWFQtX0lHbHNtN3ItcGUwVzg?oc=5"
     },
     {
       "amounts": [],
@@ -2820,6 +2866,19 @@
       "published": "2026-05-22T07:00:00Z",
       "title": "Four URI students awarded mini-grants for quantum computing research – Rhody Today - The University of Rhode Island",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcVltVC1BWnoyMGhTdE43WEdlUGlsRkhRZEJlMlJTUU1ISVZRb1ljUU9hTERIazM4c24wNWFWMTFUNXVkVnozdWxhOHBOTy1YYVl3VEdDM3VwM0VQUUtha1AzeTM0WnNpbHNTYjZpSlJzOTg5LWw1TXQ5N2tVdENSaXhrc0N2TmVGVXZHN2FxYjdubDZOTV9aTDJBM2Zzako3bzcxZQ?oc=5"
+    },
+    {
+      "amounts": [
+        {
+          "amount": 1000000000,
+          "currency": "EUR",
+          "display": "€1 Billion"
+        }
+      ],
+      "id": "73356d26e63d9450",
+      "published": "2026-05-22T07:00:00Z",
+      "title": "Alice & Bob Secures NVentures Backing and Backs Expanded €1 Billion French Plan Quantique - Quantum Computing Report",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUV8wMjhFal95OWQ1WjRCY1IzdndMVmNxMTNCNXcyMk1WRUV1cWN2Mld1dXdrdGd0c2k5bGxlNzU3UU5pLUJXYzZ6MTgzUHItYUdQYkQ4d1Q0S05ST3EycFVQYjgwcHdib3dtTkxfZWp0eG53eFhXUjk2RElQU0ljMldnOTlBSHljeGhlNUlxblVtdDRDRUh2bVhfUjU4aVBtc2hZenZfQkpVQjVmZ3hEVkh1NGY2TXRjSmxyWmcyczHSAcYBQVVfeXFMUDNJSi1uVnFmYlhXTEZTWHJiSlpCWDhraXlGbDBlazZVS2dIbmR3QmxTeng4TGdfNFI1Ti04OTJOY2llelQ2cEt4TGVQdHE0UEdmb1dQZlI4akZzNG1pajRLRDRCemQ2c3UwUUdxVzFFY1M1VVF2blNTMnliNUxuZzVvbGMxa2JFQzVtdmt6bElYenBNQ1YtWXd1WGZMS1lxbmxTVTdRSzFqc2YzTm5KX0FxZ3pkQmU5T29tdmpTb09VUkN2N21n?oc=5"
     },
     {
       "amounts": [],
@@ -3174,17 +3233,17 @@
     },
     {
       "amounts": [],
-      "id": "e24d4ca8fad3b905",
-      "published": "2026-04-30T07:00:00Z",
-      "title": "QuBriC Doctoral Network awarded with 4.7M grant by EU to eradicate errors in quantum computers - Eindhoven University of Technology",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNVp3TjZZZlBPMTZhN0VhTDZfcXpOUVJDVmhEblFfYURROFNGZ3NkWC1LWnhjcV9MVVQxT3M3Wmh2QkxDMmh4a0wtVkdQQW9BdEMzZWRrN0RBVTdiQzhJUjUzaDVTYnVfcm05MFVUQ253eXV1Y1l4Q3hwU0Jocm9VV2FyaFBKNWFlWTBaaGh4TWw3YzFFTk11ZDVORW1fS0dXaWRxeERQUGRyQ0lFVUlWeEltMjF2c2g1QzdwYTJTM2ZwNk1yOWcwaDcweFVFNW1RU19GbjZEbWt3SmtRcktTaEJXc3M3VnlzeWJKNA?oc=5"
-    },
-    {
-      "amounts": [],
       "id": "4e594b876ad3199c",
       "published": "2026-04-30T07:00:00Z",
       "title": "Math researchers receive NSERC G7 Countries Alliance International Catalyst Quantum grants | Mathematics - University of Waterloo",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWHFQYmw0WS1ITFlsSE9rWUdNRlRiUnhUY1dXaDFKbUJCaXdrVC1hOVoweDRlU21Fc3ZEMEtoMWRnNXB3dlZ2YXh0VkVFdEIzOXJpT3VQN3EtOVlaY0VfMW9IMThLZjRCS2g4QmltMXZlTkVFS2pqaUd3SmZIQlRuamJySEV4QUpzR2Vr?oc=5"
+    },
+    {
+      "amounts": [],
+      "id": "7a82167d526893b9",
+      "published": "2026-04-30T07:00:00Z",
+      "title": "Fabian Haiden Receives Villum Grant for Quantum Geometry and Dynamical Systems Research - Syddansk Universitet - SDU",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYVdQcWd6T2hNYThWamFnVkx5TWVfNUMtSjZUZjRSMXVnSk9pT1EySzdvVVB1UVVmT2ZVQmxzZU8yVWhidHZQNU9KVzFxUGg2V183SWtDNTdOY05uNkxpUXFwM3l2OElJYm1EajRCUGo5Q25IUFZjUEVqdmFrdUthaFRXTDlrb2s?oc=5"
     },
     {
       "amounts": [],
@@ -3205,6 +3264,13 @@
       "published": "2026-04-30T07:00:00Z",
       "title": "Groove Quantum Secures €16M Seed Round To Scale Germanium Qubit Systems - Quantum Zeitgeist",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16QzAtRlJxUU9ycnFJWkNMbEtEX2RteFFhVnVLbUNvaHZSSmVjWk1sTzVuZUZjWVVKUldWUmRmVm9pdzQ4N1Z5dC1lNmFyeTdsUmFILXI2NE15UlM3M0txcFA5dkpJQkpnbjlSN2JYZm5CSEp2bHlj?oc=5"
+    },
+    {
+      "amounts": [],
+      "id": "e24d4ca8fad3b905",
+      "published": "2026-04-30T07:00:00Z",
+      "title": "QuBriC Doctoral Network awarded with 4.7M grant by EU to eradicate errors in quantum computers - Eindhoven University of Technology",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNVp3TjZZZlBPMTZhN0VhTDZfcXpOUVJDVmhEblFfYURROFNGZ3NkWC1LWnhjcV9MVVQxT3M3Wmh2QkxDMmh4a0wtVkdQQW9BdEMzZWRrN0RBVTdiQzhJUjUzaDVTYnVfcm05MFVUQ253eXV1Y1l4Q3hwU0Jocm9VV2FyaFBKNWFlWTBaaGh4TWw3YzFFTk11ZDVORW1fS0dXaWRxeERQUGRyQ0lFVUlWeEltMjF2c2g1QzdwYTJTM2ZwNk1yOWcwaDcweFVFNW1RU19GbjZEbWt3SmtRcktTaEJXc3M3VnlzeWJKNA?oc=5"
     },
     {
       "amounts": [],
@@ -3320,6 +3386,13 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX1RNVjlXbXJ5MkxiV0Itb3pMZ09IbVF5LVFuZEdYeG1VSE1HanJIdnFtN2FvUG1KS3BkZTVodFVzd2pxNjBHVUtLVWt3UXBIQ3pjMG9XWER5STVNbWRkck9xOFlpOGpyUXZNVzdLVjZkSlRPamlqcnkwWkQ3X25vdFdleEZleHU1R0hJdFNPSlhtQ3VfR3NNcW0wUF9CNzU2aW5HMnVzTGhpci1kS1A1WUpad2w?oc=5"
     },
     {
+      "amounts": [],
+      "id": "7650e5a721a9c316",
+      "published": "2026-04-21T07:00:00Z",
+      "title": "Xanadu Goes Public, Secures Funding for Photonic Quantum Computing - ET Datacenters",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTG05Y3NteTB1d2UtWmZyd2ZRTWxiNi1DSVdRZDA4RmRLaXVDRzN3RzRPTnBIcEJRcE9wbWxaUl9ZdEtEWTF3UEw2V3dNemo0bkJwVkpteXpuWDByU2tTcTdxOUZ2SFRaTXFna194Z3ljaUNMWkg3MzRITFpKSGhDeUtBbDFBYUw4Uzg0YmlYN2dvWE5iOWZWZlJ4VmpJbUNHemxfUGpia3lHYmZ2ZWFxTnVRRFU0ZVlRZEdxMzA1YlNvNDgyNlNaeXdrOHJfR0t1QlFrR0JJb3FzMHZZcEw00gHkAUFVX3lxTE4yMm9WaFBCd1dxamlxWFRGMmZyMldCRkt3RmtSTXNZdG1CMGhDQjFhbHcxMjNZd3lWQ2NBZUJwMUF0R1M2OHBtSUNLWlhRRl9hQkU2bGFlb2FvbEVEd3JkRUhQdzRPeGtsZzJrU1FsOFV4MlpDbm0tQVR4MUlzQ1JuSjA1YnhySFloYmJKeHg3TkdhTERmX2kyWFBNQi0zV0xVM050ZFNzMHBtNXdyOUdleHFyNXNGWWMwTEpHMUhWWUI4dDZlUm1FWmE0Q19JTXFlUWdsSkdUR0oxMFdQRHkzTjVNSA?oc=5"
+    },
+    {
       "amounts": [
         {
           "amount": 15000000,
@@ -3354,17 +3427,17 @@
     },
     {
       "amounts": [],
-      "id": "7650e5a721a9c316",
-      "published": "2026-04-21T07:00:00Z",
-      "title": "Xanadu Goes Public, Secures Funding for Photonic Quantum Computing - ET Datacenters",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTG05Y3NteTB1d2UtWmZyd2ZRTWxiNi1DSVdRZDA4RmRLaXVDRzN3RzRPTnBIcEJRcE9wbWxaUl9ZdEtEWTF3UEw2V3dNemo0bkJwVkpteXpuWDByU2tTcTdxOUZ2SFRaTXFna194Z3ljaUNMWkg3MzRITFpKSGhDeUtBbDFBYUw4Uzg0YmlYN2dvWE5iOWZWZlJ4VmpJbUNHemxfUGpia3lHYmZ2ZWFxTnVRRFU0ZVlRZEdxMzA1YlNvNDgyNlNaeXdrOHJfR0t1QlFrR0JJb3FzMHZZcEw00gHkAUFVX3lxTE4yMm9WaFBCd1dxamlxWFRGMmZyMldCRkt3RmtSTXNZdG1CMGhDQjFhbHcxMjNZd3lWQ2NBZUJwMUF0R1M2OHBtSUNLWlhRRl9hQkU2bGFlb2FvbEVEd3JkRUhQdzRPeGtsZzJrU1FsOFV4MlpDbm0tQVR4MUlzQ1JuSjA1YnhySFloYmJKeHg3TkdhTERmX2kyWFBNQi0zV0xVM050ZFNzMHBtNXdyOUdleHFyNXNGWWMwTEpHMUhWWUI4dDZlUm1FWmE0Q19JTXFlUWdsSkdUR0oxMFdQRHkzTjVNSA?oc=5"
-    },
-    {
-      "amounts": [],
       "id": "8200ebb3e51ee9c2",
       "published": "2026-04-20T07:00:00Z",
       "title": "GNDU Secures National Quantum Mission Grant to Set Up Advanced Quantum Technology Lab - Khalsa Vox",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUUlhZEpzd20tT2k4SE0zbEJKZDVHbjRBTEROUDQ2VGdtM0ZwZXMtOVRMWGhzT0hDWXpQTndhandsMUhicHZwNDJLN1JYS04yV3o2Q0t5SzVCWXBISDRvN0JHUUZoaVZmZGhsWWpMMmtfRV9lUjl2dEduUW1NeGZsNFRsX2hsbGFFSHJhZURGUm9VdHVXR3V3R1NCUVhHWmtBQmQ3WjRMQjJqZFNZdUR3Nl9Sdw?oc=5"
+    },
+    {
+      "amounts": [],
+      "id": "de30e9f8136c6c24",
+      "published": "2026-04-16T07:00:00Z",
+      "title": "U of G Profs. Receive Funding to Advance Quantum Science - University of Guelph",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcWFYdDVpZWt4SDF5WEpManBSMkRWWWZvTjV1Qm1MXzZwMHlYZnRLWDJrZkNtMWZOV25zZVFzcnd0cDRTWU9aV2VfQXBSdm93YzVmTk1iSzYzMmNmSnJDUlMxekp6Qm9qSnEzb2hwSWtkS0FaUEQ3NTRUeDU1dFNYNl90OGNjVFgwdThqaF9NOTJGMWlGdEtv?oc=5"
     },
     {
       "amounts": [
@@ -4100,6 +4173,19 @@
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSC1EMjB0NjJFRTNVUzdLQmdvNk5FWEJRTXRmUnVxRjdkNkxXb3dDbDB5WXQ0Z0ZmejBMdVo2Q3R1bFIwcnhDekN4NTVQUlZMeGFzdkg5eEo1Ql8xM1ZDN2pJNE5xZ1R4WDZCbGEzbVN3d1NNS2pqTWwyVm5IbFBRNFlkQ3kydzFrRWU5bXZLZF81aGtQcWdabEdNV1lIVTRVSHo0clFSWFpHTFBuUXBYN3p6TUFCbV9oUzdSaGpueFNaTWFqMWVMb3d5eTNzcl9ybHdxUjVHTE9tMWZIT0tNTllPa0pvZ0Y2cUE?oc=5"
     },
     {
+      "amounts": [
+        {
+          "amount": 2000000,
+          "currency": "USD",
+          "display": "$2 million"
+        }
+      ],
+      "id": "41a622d5dc1981f2",
+      "published": "2026-02-12T08:00:00Z",
+      "title": "RIT, URochester to receive $2 million to advance quantum communication network - Rochester Institute of Technology",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQzZDUjd6Tk5oWUx0NkN5cGMwSGJkYUl2cnpxSXgzSnk0WDRwMTA1dkZKQTZlSjJFMV9UZS01SU5NMC1SeXloSFNqR2NrRTNnY3VJY3lBaHZfTktrTGdQSEJnOFV1a1lXZWZPNVRhazJIa180U2tmcHFUUTViYV9CUWFEOUJ6Ym5QcHZMR3V1ZllmUkwxckJNUFdYRQ?oc=5"
+    },
+    {
       "amounts": [],
       "id": "6fe188aaad1447ab",
       "published": "2026-02-12T08:00:00Z",
@@ -4601,6 +4687,13 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oZXBjLWdGSnZMbGpBNnRRaEQ3eTBQZDdiRUVncHZlWmJBZDFjdXV1dUV3RWhFdVBHRzhFMDlUNWNtZnVfUFJOalhWVDB3eEtBRzUtOVZteGk4SWNl?oc=5"
     },
     {
+      "amounts": [],
+      "id": "d4f514ab8f292fd6",
+      "published": "2025-12-10T08:00:00Z",
+      "title": "Abington professor receives DOE grant to engineer advanced quantum materials - The Pennsylvania State University",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTVVCSm1mSTVOVGR3aV92UU1RdWQtaTJuWGViLVctYTY3ZmJvdjdNZk9TbWtWVVpuSjNlN0JUZjJQbS0tbnA0YjRGN1F6aVU1eWpPaFVjOWVwMmFFZHVyVEl5d2xzd0NLMkxpVjhtcmxMUXh0Y3pEYnVMVU9qcUFQUnR4eWpiTGFYbEtPRG9ldG0xTXc1dE9oUllKTHoxdzU0aUJGdFpBTDVkcm14aldmNWtEaw?oc=5"
+    },
+    {
       "amounts": [
         {
           "amount": 100000000,
@@ -4612,13 +4705,6 @@
       "published": "2025-12-10T08:00:00Z",
       "title": "Quantum Art Secures $100M to Advance Its Trapped-Ion Quantum Systems - The Quantum Insider",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10T09ndTlTMDRXUGVsMzVBT2M1MlVQXzhGOHl1clJDZDRMODI4MHVUMV9pSTdTbGdKTUtDdTRrYkJKZlRkWndEbHZMWS05eTgyLXZ6Y2F6TUJEZ1Z2aUxEX0xnT3lxZXVVVVh5Y21xajZ0TWlpRXc?oc=5"
-    },
-    {
-      "amounts": [],
-      "id": "d4f514ab8f292fd6",
-      "published": "2025-12-10T08:00:00Z",
-      "title": "Abington professor receives DOE grant to engineer advanced quantum materials - The Pennsylvania State University",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTVVCSm1mSTVOVGR3aV92UU1RdWQtaTJuWGViLVctYTY3ZmJvdjdNZk9TbWtWVVpuSjNlN0JUZjJQbS0tbnA0YjRGN1F6aVU1eWpPaFVjOWVwMmFFZHVyVEl5d2xzd0NLMkxpVjhtcmxMUXh0Y3pEYnVMVU9qcUFQUnR4eWpiTGFYbEtPRG9ldG0xTXc1dE9oUllKTHoxdzU0aUJGdFpBTDVkcm14aldmNWtEaw?oc=5"
     },
     {
       "amounts": [
@@ -4669,6 +4755,13 @@
     },
     {
       "amounts": [],
+      "id": "032bbbfe7785749d",
+      "published": "2025-12-09T08:00:00Z",
+      "title": "Quantum Physicist at Freie Universität Berlin Receives ERC Consolidator Grant • Information for Media and Journalists - Freie Universität Berlin",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUlBTc25Lc0dJY3RGT01sT0NaaUpiRFV0ZTFESjZlSkRIYXJHY1ZpUDl3dXg5SWN6WVVhVWJrNzR3ZmZnSXpXanUxWXZ2c3ZweklRM1FtRUZiQkFMcVVyM2oyLTB3Q1B1SHZwRzEzZnFoWEIwME14RlE3eWN0am9WTU9CN3hGQk0xZHhyZmpWLVJjV05jSjl2U3lHMTNscnV6QlY5Tm0tbGY1M3JYcEY1VTEyRWxuR3FW?oc=5"
+    },
+    {
+      "amounts": [],
       "id": "fa19980ec9d8df25",
       "published": "2025-12-09T08:00:00Z",
       "title": "Quantum Motion Engineer Wins ERC Grant for Ultra-Low-Power Quantum Control Electronics - Quantum Computing Report",
@@ -4680,13 +4773,6 @@
       "published": "2025-12-09T08:00:00Z",
       "title": "Quantum Physicist at Freie Universität Berlin Receives ERC Consolidator Grant - Informationsdienst Wissenschaft",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTldnU241aDQyM2FpcWM2bUstY2pGUzNDcmx6VFRaVGZodERoSXhZNTdpeE9CX3ZEdDgtMkYxLVJsTlJDMVcwSVA1d19HTEhWR3FJN05LOTBHaUtUWGNPQTRXdm1qMXpMdFFpVVdJamF3UGdqalhMZlU3YkJEcU5VSHNVM29hSnd1SC15a0RKN1B3b2M5MmdnN3hCVmI0b1ZIV2pYLXJiRGdwMVd3Z1NwYUlYcjMzSFBQa2pxUkFReno?oc=5"
-    },
-    {
-      "amounts": [],
-      "id": "032bbbfe7785749d",
-      "published": "2025-12-09T08:00:00Z",
-      "title": "Quantum Physicist at Freie Universität Berlin Receives ERC Consolidator Grant • Information for Media and Journalists - Freie Universität Berlin",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUlBTc25Lc0dJY3RGT01sT0NaaUpiRFV0ZTFESjZlSkRIYXJHY1ZpUDl3dXg5SWN6WVVhVWJrNzR3ZmZnSXpXanUxWXZ2c3ZweklRM1FtRUZiQkFMcVVyM2oyLTB3Q1B1SHZwRzEzZnFoWEIwME14RlE3eWN0am9WTU9CN3hGQk0xZHhyZmpWLVJjV05jSjl2U3lHMTNscnV6QlY5Tm0tbGY1M3JYcEY1VTEyRWxuR3FW?oc=5"
     },
     {
       "amounts": [],
@@ -4789,17 +4875,17 @@
     },
     {
       "amounts": [],
-      "id": "b5dc5dad4e8558a9",
-      "published": "2025-11-13T08:00:00Z",
-      "title": "Classiq Secures Funding From AMD, Qualcomm, And IonQ - Quantum Zeitgeist",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSTUNoSXE1alVlYk0tTWRCWVY0T1gtM1F3RFNWOVg3MEhiWXZsX1NENHIxWUNsOHNCcGJBdXpMTGZTRG42bGh6c1ZSc2J4Z3ZudGtsU0s3SHdlNTlHQkRETXlUMFlaSnJucmxwTFdrc1dhZDEzcG5xUWZWZkZUQQ?oc=5"
-    },
-    {
-      "amounts": [],
       "id": "077d65799b23e87b",
       "published": "2025-11-13T08:00:00Z",
       "title": "Willamette receives grant for new physics course on cutting-edge quantum technologies - Willamette University",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90RUZhZWQ0eHlkYlZ0ZUJYdmd5U1c1cTBGTXRnNURrQWQtMGF1elByODMyNWVkWXhfRkF4RE1EY1hwN2JkeTVvcVluZDRLejUxQUJ4b2lRWEYwbnIwUVRXNWhSVGRhc3FrTnpndjV1UGUzMU9a?oc=5"
+    },
+    {
+      "amounts": [],
+      "id": "b5dc5dad4e8558a9",
+      "published": "2025-11-13T08:00:00Z",
+      "title": "Classiq Secures Funding From AMD, Qualcomm, And IonQ - Quantum Zeitgeist",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSTUNoSXE1alVlYk0tTWRCWVY0T1gtM1F3RFNWOVg3MEhiWXZsX1NENHIxWUNsOHNCcGJBdXpMTGZTRG42bGh6c1ZSc2J4Z3ZudGtsU0s3SHdlNTlHQkRETXlUMFlaSnJucmxwTFdrc1dhZDEzcG5xUWZWZkZUQQ?oc=5"
     },
     {
       "amounts": [],
@@ -4888,6 +4974,13 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRDFaaW9xUHY4dGZ5NU9HR2huX0R3d1R5bmJ0NVJsdlg2OFlEczI3R1dRdzJWMm4xSGhXNFZlWWtVazZpYzM0V3FJaXRuOGRCZHZ6UDJVWk9ra3lNaG9lQUZxQWdGRVBYYXNNSzAxZjctQks2cVVmdHZNN0VCcGpJWW55VUxudHpTT0RSR1dsM2wtZjJrRzU5c0gxTWc4MXBtNmVFbHowUFN6MHRPbjJF?oc=5"
     },
     {
+      "amounts": [],
+      "id": "970df0a5fc07c3c0",
+      "published": "2025-10-23T07:00:00Z",
+      "title": "Fourteen Leiden University researchers receive Vidi grant - Universiteit Leiden",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEFCVDdNYnh5RWp1LTFFTHE5RGdWMG9DMjMyQmFpdWkxazgwVGNWUWZKT3VHN0VNWkpocWNCN3R3ckh5azZJRnRRbzRZSVlmdHJVX3laU1JmU01xUWFad1BfbVdmOE1VQjl2ZnY1eFViRkF1QzY5Smd6M0JlTTR3cFlUT3R4ZGRNRGlMOVdMT0xfT2tLMFBFQ0cyVWlaSm8?oc=5"
+    },
+    {
       "amounts": [
         {
           "amount": 140000000,
@@ -4899,13 +4992,6 @@
       "published": "2025-10-23T07:00:00Z",
       "title": "Over €140 million awarded under EIC Pathfinder 2025 to turn visionary science into breakthrough innovation - European Innovation Council",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZjFvTjdTZUZadTdtOE5XeGYwcWJvYVl0Y3pKQlI1TXhsd3JXQ2NPb09LLWpNTWFUT0xZRUVUSVI3eFpnWUl1dkRtQTd0VUF6SmNMTGRaRTJJU2kycS1yX1Bla25teV96Z2I2WUQ1dTlyNnBCUm93M1UtWndDNm5Hdk9YTzRYb0hxYndIbDBoczM3ZlJ2R25yRmh3cFJPZF9NM00xWjZfU2RmNV9nVUhVRnVYdkU2bWI2YVl6YTFtaWVxaWVsZ3BwU3J3amZ3aWNFNWd4S3FaMjktWTJV?oc=5"
-    },
-    {
-      "amounts": [],
-      "id": "970df0a5fc07c3c0",
-      "published": "2025-10-23T07:00:00Z",
-      "title": "Fourteen Leiden University researchers receive Vidi grant - Universiteit Leiden",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEFCVDdNYnh5RWp1LTFFTHE5RGdWMG9DMjMyQmFpdWkxazgwVGNWUWZKT3VHN0VNWkpocWNCN3R3ckh5azZJRnRRbzRZSVlmdHJVX3laU1JmU01xUWFad1BfbVdmOE1VQjl2ZnY1eFViRkF1QzY5Smd6M0JlTTR3cFlUT3R4ZGRNRGlMOVdMT0xfT2tLMFBFQ0cyVWlaSm8?oc=5"
     },
     {
       "amounts": [
@@ -5119,19 +5205,6 @@
     {
       "amounts": [
         {
-          "amount": 300000000,
-          "currency": "USD",
-          "display": "$300M"
-        }
-      ],
-      "id": "c2a5a5cba358790b",
-      "published": "2025-09-17T07:00:00Z",
-      "title": "Governor Hochul Announces $300M Investment in SUNY at Stony Brook’s Quantum Research and Innovation Hub - SBU News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTERiMExQaTJ1QzBVWk9PeHVtdjNnVVZGUTJvZXYtSk1FMEFpWTV2cnhNTUdlclFkUDNCSmpOYzJXMEJDQjItQm1NMzhlYnZYZ0ZST1I3ZVZDd3cwVGJZVVdBa1hJTmFjOHkwOGpGaGVRWlViUk1mLVNCVWVFa3oyN3Z1V1JSOTNweWVPVXVTUjkwWGJIOXVuM1FOMkcyR0JnN2ZVb0xYQ01yYU9ha2MzU2RB?oc=5"
-    },
-    {
-      "amounts": [
-        {
           "amount": 1800000,
           "currency": "GBP",
           "display": "£1.8 million"
@@ -5141,6 +5214,19 @@
       "published": "2025-09-17T07:00:00Z",
       "title": "Two Strathclyde researchers receive Royal Society fellowships worth more than £1.8 million - University of Strathclyde",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMU9lTmVwNjI4blQ1VGptYlBvT2o1dXlGcXNYbXU5cWhveGpDWlN4WnhJLUNjMDNyaU9jbi0xZzIzeEF0enV2N2p3S2Z1c2NHMEFfUnM2MUF6a0Z2Z0xwMEF4WGotUTQyazhVQW4yQjRLeUxFZGhKRGNYYmEwdW1tOGpFeDhIUE1EblBINk1ydFBDLWUwUFBkZ0c2d3huaXRFU1ZQVUxBYldPVFE0ZV9GREZGMThWTHhpakZLeVRkenFQWUtSTlhB?oc=5"
+    },
+    {
+      "amounts": [
+        {
+          "amount": 300000000,
+          "currency": "USD",
+          "display": "$300M"
+        }
+      ],
+      "id": "c2a5a5cba358790b",
+      "published": "2025-09-17T07:00:00Z",
+      "title": "Governor Hochul Announces $300M Investment in SUNY at Stony Brook’s Quantum Research and Innovation Hub - SBU News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTERiMExQaTJ1QzBVWk9PeHVtdjNnVVZGUTJvZXYtSk1FMEFpWTV2cnhNTUdlclFkUDNCSmpOYzJXMEJDQjItQm1NMzhlYnZYZ0ZST1I3ZVZDd3cwVGJZVVdBa1hJTmFjOHkwOGpGaGVRWlViUk1mLVNCVWVFa3oyN3Z1V1JSOTNweWVPVXVTUjkwWGJIOXVuM1FOMkcyR0JnN2ZVb0xYQ01yYU9ha2MzU2RB?oc=5"
     },
     {
       "amounts": [
@@ -5247,6 +5333,19 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sTHBNMDREQ29XcUpvMkRsSE9xUUsyNkNXRmFnczNGdVFkOXpfRVl1OFhCSzlDZ3RmajVlTDlFTzJNZ3g4MHVwcVVScjA3N3ItNUJoNFNPZzFRa3czU3FxZ1lTQXRIUjFaeWw1ZVJjY3dpR2VfbE5SNmhn?oc=5"
     },
     {
+      "amounts": [
+        {
+          "amount": 4000000,
+          "currency": "USD",
+          "display": "$4M"
+        }
+      ],
+      "id": "ba8a74cb9308aed9",
+      "published": "2025-09-04T07:00:00Z",
+      "title": "Stony Brook University-Led Team Receives $4M NSF Grant to Develop 10-Node Quantum Network - SBU News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ1NqbkZ2Z21lTDJKODVldUlhRHpGTFVUUEt1ank3WnRsazlsay1uQjhla2llZ1ljdF9ULW16Q25MemNWNVF4YnBjdFRFTFZkT3pfMWNqUWVpcTBob2ZVQ0dXZzNhVXNUeEROcjd3S0VqWHZGYmMzZXhJRGdsUWRrZ0JEM0JOZXNwYUJudVVaVXNCN0tjYjZzQTdQS0RPTEpISFhFNXdZMHlyLWdzMWQ0ZV90dnREcGQ1X3o2YWZ3YVljWWdI?oc=5"
+    },
+    {
       "amounts": [],
       "id": "01fcc69daa86ab3e",
       "published": "2025-09-04T07:00:00Z",
@@ -5265,19 +5364,6 @@
       "published": "2025-09-04T07:00:00Z",
       "title": "SBU-Led Team Receives $4M NSF Grant to Develop 10-Node Quantum Network - Stony Brook Medicine",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ21CLXQyUHlvNE1COUdjZGVnckwwQmhMc1dNVWxTamRBcnRwOTVHQVZZYlNRYUp5aE1FckdTUzhVWkhpQ2ZNWEVxczl2NHNkNFRIeUhOeVVvYnVYZDQ5Ml9hdmctUHp1MkVNQS1ncGdpTExUdGpjSWVUZFJTNzZSZXJaRmp4MzJkNEM0TnhOMElfRjl2YXV6d0VKaEQ1anUtNTFkOThJTGpLNC1UN1EwTA?oc=5"
-    },
-    {
-      "amounts": [
-        {
-          "amount": 4000000,
-          "currency": "USD",
-          "display": "$4M"
-        }
-      ],
-      "id": "ba8a74cb9308aed9",
-      "published": "2025-09-04T07:00:00Z",
-      "title": "Stony Brook University-Led Team Receives $4M NSF Grant to Develop 10-Node Quantum Network - SBU News",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ1NqbkZ2Z21lTDJKODVldUlhRHpGTFVUUEt1ank3WnRsazlsay1uQjhla2llZ1ljdF9ULW16Q25MemNWNVF4YnBjdFRFTFZkT3pfMWNqUWVpcTBob2ZVQ0dXZzNhVXNUeEROcjd3S0VqWHZGYmMzZXhJRGdsUWRrZ0JEM0JOZXNwYUJudVVaVXNCN0tjYjZzQTdQS0RPTEpISFhFNXdZMHlyLWdzMWQ0ZV90dnREcGQ1X3o2YWZ3YVljWWdI?oc=5"
     },
     {
       "amounts": [],
@@ -5321,17 +5407,17 @@
     },
     {
       "amounts": [],
-      "id": "22c925a3956a0376",
-      "published": "2025-09-02T07:00:00Z",
-      "title": "Six research projects awarded funding within the Open Technology Program: from windturbines to advanced quantum materials - nwo.nl",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRVdYeVZ2S3JKc0paeG81cEdwLXIwckx3eEJIbHo5TlBvd1lPNFRmWXhHaWhWLVNjQWhacmdDVHQyVVMxbGdYNS1ZRmEtckVVZkRVR0NKXzBlVFpXWWpTVS05UnYtRmFxdk5vYmhZcEVIRUdOTm1IMWE2YUVtemZ5Vk9CQS1Fd3Rma0VaVE1pOU5RUkVwYXNsODdVMWZxWXZCeU9GOFliVVM5cExyUEM0NVNyLUhZdmdnSjdTbGxSamh3clp5eFNERFdoS0QzU01Lc3BMU3R3TEVPU0pYV042bw?oc=5"
-    },
-    {
-      "amounts": [],
       "id": "e9a7bee31bf95c9b",
       "published": "2025-09-02T07:00:00Z",
       "title": "Jom Luiten receives NWO grant to enhance electron microscope with microwave technology - Eindhoven University of Technology",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOa3BSRTFsS19XMjJrSXU5YVAyS091NzNxWG9mRmN6MF9ncG56UEItVVpxdWI1Sk16YV9nVE5ISHdUaUQ4OFBnOHZIalhpR192VDFBVXFRS2VfcmZ6cC15MDlhVGxxQkZsMldTTGktdDhmX2tyN2dPY3FnSUxrZUdLTl9rUEpVQjk1a2JBaDdTUnE0MnVRblhnNGV5VHJFS19iVm5vakhaQkJqNlZ4UndnQXl3TnZ3ZFpoZ1VuSjJGQ2hUOEdVMjBMTV9VbHM1NzFJTXJUdEE2bGVCYmVJODVLUFExTQ?oc=5"
+    },
+    {
+      "amounts": [],
+      "id": "22c925a3956a0376",
+      "published": "2025-09-02T07:00:00Z",
+      "title": "Six research projects awarded funding within the Open Technology Program: from windturbines to advanced quantum materials - nwo.nl",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRVdYeVZ2S3JKc0paeG81cEdwLXIwckx3eEJIbHo5TlBvd1lPNFRmWXhHaWhWLVNjQWhacmdDVHQyVVMxbGdYNS1ZRmEtckVVZkRVR0NKXzBlVFpXWWpTVS05UnYtRmFxdk5vYmhZcEVIRUdOTm1IMWE2YUVtemZ5Vk9CQS1Fd3Rma0VaVE1pOU5RUkVwYXNsODdVMWZxWXZCeU9GOFliVVM5cExyUEM0NVNyLUhZdmdnSjdTbGxSamh3clp5eFNERFdoS0QzU01Lc3BMU3R3TEVPU0pYV042bw?oc=5"
     },
     {
       "amounts": [],
@@ -5596,6 +5682,13 @@
       "published": "2025-05-19T07:00:00Z",
       "title": "Quantum Sensing Startup QSENSATO Secures €500,000 in Pre-Seed Funding to Advance Ultra-Precise Measurement Technology - The Quantum Insider",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUGpXTTVNdm1sMmlOc29NMTdGMzA2dGxxXzRZTDltM3lBeVBkOVZUM2FiZ05ZdnFVQ193M3UwbGVoUk5HTFJPeF9seUdKdE5aOWhTUko3YnpMUTdkUGtOQmhwaEVvOHROaGY2MFhKenR1MjM1VDBJN0RzcU4yOEVQSXRPUzEyUjJ5eTAtOTRiUFZHeUY5eEJBM0lBckpJMVhnVTREbTNvUGZxeHh1OFRrNWdlTUFVNXhxTHJIMy14UWR2ajYwd1JGRXVmbTRRc3ZpTlVqby1oTXdOZ0lpNVQxS2t4bFRaYXhCUHRtV1Zrcw?oc=5"
+    },
+    {
+      "amounts": [],
+      "id": "5657be72f4fea1e5",
+      "published": "2025-05-05T07:00:00Z",
+      "title": "Alex Burgers receives NSF CAREER Award to advance quantum communications - University of Michigan",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQndrX0t1Qm5GVGVvWWRTOVg3c3FFb3ZyaW5tcEd4UFhSWF9wb1VIOVhZdUIta19wZUxTVVE5UVQ4UWdLdUo3Wmd2WDBTbmZ6QmhVbmpBVG81TG5aYkcyOXRWdTdMX0JBVUVRbGZ2d3I0em5rN25oVWtTVXVpTU1oaUVuWHNIcWlZQUFERlIxZHc3NVRHWW8xTE4wM09qRmlWMEd5bUZic3NsYy1C?oc=5"
     },
     {
       "amounts": [
@@ -6198,6 +6291,13 @@
     },
     {
       "amounts": [],
+      "id": "4691e53bb0cf19f3",
+      "published": "2024-07-17T07:00:00Z",
+      "title": "Prof. Andrew Cleland receives Vannevar Bush Fellowship for innovative quantum computing research - University of Chicago News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEN6MWZRV1RSSEZ0ZDR1SU1acFZic09sR2d6WVllS0FucHEzVE14ZTczM1R1WWNLR0tzQVkzbXNzNXBjTE1GY1g5dGN3Qk9hUGZrU1VhdjB6TkZpWnZLbXJOVEppanE1TzBXMGNKaHN5aThwMnFTNkJkbmdoWXlyOTlqclJINURnRGdRODRyUENXcXlvaURJc1dsNGVEUjViNUtXcDIyZE8yQUx3dmQ0ZlF6X01VWS10V1NlT18wQ1Y?oc=5"
+    },
+    {
+      "amounts": [],
       "id": "a5381e0b4f4759f6",
       "published": "2024-07-17T07:00:00Z",
       "title": "Prof. Andrew Cleland receives Vannevar Bush Fellowship for innovative quantum computing research - The University of Chicago",
@@ -6208,13 +6308,6 @@
       "id": "0ee4d383f52e17f0",
       "published": "2024-07-17T07:00:00Z",
       "title": "Prof. Andrew Cleland receives Vannevar Bush Fellowship for innovative quantum computing research - UChicago News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEN6MWZRV1RSSEZ0ZDR1SU1acFZic09sR2d6WVllS0FucHEzVE14ZTczM1R1WWNLR0tzQVkzbXNzNXBjTE1GY1g5dGN3Qk9hUGZrU1VhdjB6TkZpWnZLbXJOVEppanE1TzBXMGNKaHN5aThwMnFTNkJkbmdoWXlyOTlqclJINURnRGdRODRyUENXcXlvaURJc1dsNGVEUjViNUtXcDIyZE8yQUx3dmQ0ZlF6X01VWS10V1NlT18wQ1Y?oc=5"
-    },
-    {
-      "amounts": [],
-      "id": "4691e53bb0cf19f3",
-      "published": "2024-07-17T07:00:00Z",
-      "title": "Prof. Andrew Cleland receives Vannevar Bush Fellowship for innovative quantum computing research - University of Chicago News",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEN6MWZRV1RSSEZ0ZDR1SU1acFZic09sR2d6WVllS0FucHEzVE14ZTczM1R1WWNLR0tzQVkzbXNzNXBjTE1GY1g5dGN3Qk9hUGZrU1VhdjB6TkZpWnZLbXJOVEppanE1TzBXMGNKaHN5aThwMnFTNkJkbmdoWXlyOTlqclJINURnRGdRODRyUENXcXlvaURJc1dsNGVEUjViNUtXcDIyZE8yQUx3dmQ0ZlF6X01VWS10V1NlT18wQ1Y?oc=5"
     },
     {
@@ -6392,16 +6485,16 @@
     },
     {
       "amounts": [],
-      "id": "a8cf731a474cd03c",
+      "id": "16156bddcff7505b",
       "published": "2024-01-19T08:00:00Z",
-      "title": "Finnish Quantum Flagship receives significant funding – Tampere University participates in quantum matter research - www.tuni.fi",
+      "title": "Finnish Quantum Flagship receives significant funding – Tampere University participates in quantum matter research - tuni.fi",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON1QxbVNQRko4bXJNTmVmNWdlcXBBTGwtN0ZOTktiUWdkZzZ2bTRCNTFrSmd2bUhtOEhnR0cxc0ZESnFIem0yX1VxcU0xOTc5cHpvWkdqbEV5VU1TVjVoLVl0SmJrdkE3RHdfUVBtSS1YVkhOa1FEY201bTdvT0lVTU5LWkVPc1pVT3RCUlR6Rkl2SWt6V2RQTDEzXzB1Qlg1ekxyV0lITEw5RUtvZVBodWJhT0lEUQ?oc=5"
     },
     {
       "amounts": [],
-      "id": "16156bddcff7505b",
+      "id": "a8cf731a474cd03c",
       "published": "2024-01-19T08:00:00Z",
-      "title": "Finnish Quantum Flagship receives significant funding – Tampere University participates in quantum matter research - tuni.fi",
+      "title": "Finnish Quantum Flagship receives significant funding – Tampere University participates in quantum matter research - www.tuni.fi",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON1QxbVNQRko4bXJNTmVmNWdlcXBBTGwtN0ZOTktiUWdkZzZ2bTRCNTFrSmd2bUhtOEhnR0cxc0ZESnFIem0yX1VxcU0xOTc5cHpvWkdqbEV5VU1TVjVoLVl0SmJrdkE3RHdfUVBtSS1YVkhOa1FEY201bTdvT0lVTU5LWkVPc1pVT3RCUlR6Rkl2SWt6V2RQTDEzXzB1Qlg1ekxyV0lITEw5RUtvZVBodWJhT0lEUQ?oc=5"
     },
     {
@@ -6619,16 +6712,16 @@
     },
     {
       "amounts": [],
-      "id": "72262671f56fd33a",
+      "id": "3c7bacfa9bd5ed58",
       "published": "2023-09-05T07:00:00Z",
-      "title": "Chalmers researchers receive prestigious ERC-grants - Chalmers",
+      "title": "Chalmers researchers receive prestigious ERC-grants - Chalmers tekniska högskola",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdENnMnlRc0FDUnR1TjJfZW1zU3FBMkt6Q0xQbW1FWXNvRWNFMGlkTEYwUGNtTDJjZzVNWHROeTh2dUp4WVlKRkhiZG85OENkZl9LX1lsdzdTQTZiVlgzdTYxVW40a0tSanNIcUs3QTF3cnJBeW5WZkI3TzdtaVBWVXhJX0FOME83anpFTW1OWTIxRGhlRjFR?oc=5"
     },
     {
       "amounts": [],
-      "id": "3c7bacfa9bd5ed58",
+      "id": "72262671f56fd33a",
       "published": "2023-09-05T07:00:00Z",
-      "title": "Chalmers researchers receive prestigious ERC-grants - Chalmers tekniska högskola",
+      "title": "Chalmers researchers receive prestigious ERC-grants - Chalmers",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdENnMnlRc0FDUnR1TjJfZW1zU3FBMkt6Q0xQbW1FWXNvRWNFMGlkTEYwUGNtTDJjZzVNWHROeTh2dUp4WVlKRkhiZG85OENkZl9LX1lsdzdTQTZiVlgzdTYxVW40a0tSanNIcUs3QTF3cnJBeW5WZkI3TzdtaVBWVXhJX0FOME83anpFTW1OWTIxRGhlRjFR?oc=5"
     },
     {
@@ -6851,6 +6944,13 @@
       "published": "2023-01-26T08:00:00Z",
       "title": "University of Waterloo receives Quantum Horizon funding award - University of Waterloo",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ2REc3UtdnR5MjlpeGN1bW5GRlljQVdtR0VvdXJiSEhLN19TZ2F4UHhweThySTJCWlJZaEFTZHJZd2U0ZXdfOUNpekhvNXlDYTRXY3JMaDctZ01ScmE1WlZKbXNmWjM4VTd6WDRGRDNKcnczZXlHTHIyNHp1dnZ1UTNfWDNfZndMVlphckdqZ3BFZkZn?oc=5"
+    },
+    {
+      "amounts": [],
+      "id": "db5a9ea96082cbb1",
+      "published": "2022-12-20T08:00:00Z",
+      "title": "Professor Caspar van der Wal receives grant within National Growth Fund program Quantum Technology - Rijksuniversiteit Groningen",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNkNZQ3JBSjJ4SGtaRVI5ekhNalJBZHZIRHBXU3Q0RHJEcjk2VDctWnI1QUpVUTh1MkthVVJLSUNfNnJuZC1SNG5TNkk2bnI1QWJENEstR2pTUzJpQThzdVl4RmNZQlBUXzJxQkdHQmZrN01CZ1htZ0Y3bVU5a1ZjVXo1Uk55dHhnd1FhUDcxM1JEN0trV3FQSF9GLUp1c1lyOFZwV2ZHSDdDVnJRUkJINlVVOFAyZWIzY2tsWjNfV3FsOUpGQmpsY1JhcEVFVnU5bWc?oc=5"
     },
     {
       "amounts": [],
@@ -7140,6 +7240,13 @@
       "published": "2021-06-23T07:00:00Z",
       "title": "Michael Zuerch receives award for quantum electronic and optics research - University of California, Berkeley",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUWlydTJNMGxaaWVra1o0YVZ0bFR3ZTFmQ1ZhYldjZ0ZVbU93ZmtTZm43WXNUeWVFbWtnX2tHaF9haTZuTmJ3UGJPSmJia1JzSm9ESm51cUktaWdoV09FTjNTX2ZXd3lHQ1liWUdDWXk3Rng5NVVJcDl3UzVIejVJZlNzcllpdnNvMTRTU3kyYnlWOVUtOXdPb3lsc1lzYjdxM2NUSnJUaw?oc=5"
+    },
+    {
+      "amounts": [],
+      "id": "583b26b0c068c300",
+      "published": "2021-06-15T07:00:00Z",
+      "title": "Jeremy Levy Awarded Grant to Develop New Type of Quantum Computer - University of Pittsburgh",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbDJ5VVRyNnQ4SHF0czVlNFhxS2VSTnctVUtSRXRPY29mSm8ydnUwSEdnR1JLZ3dRaGJEbk5sbjlDS1lxaS1GR2ZrMHhaRHVEZDRoekJ0WVVqWFFRTmo1RV9jaS1zazhWNk42b29xdERKTGJKSjJMUDlRdU1hT3BxcnNVamNJZlV1Z3g2QmlrOThfTi02c3lucWU4VTUyZ0l2Y05BVVdlR1dqZE1yZnA0UlZBd0JnZw?oc=5"
     },
     {
       "amounts": [
