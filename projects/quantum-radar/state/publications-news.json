@@ -1,399 +1,395 @@
 {
-  "generated_at": "2026-12-03T11:23:06Z",
+  "generated_at": "2026-12-05T11:17:40Z",
   "news": [
     {
-      "id": "d6d5265ddd921ed8",
+      "id": "8ff658039ba4e968",
+      "matched_keywords": [
+        "error correction",
+        "logical qubit",
+        "quantum network"
+      ],
+      "published": "2026-12-04T19:18:24Z",
+      "query": "quantum error correction",
+      "score": 9,
+      "source": "News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFAzWC1FWjBUWTZWd0RBVlhJM0ZNdTU3d3NwajVndUt3MW40Zzd4cXUxS2lhNEZMX1RlNnFxRU1sRktmdXhEOG1WM2lnRGEzQUxsZTJPa0pKbzloYnFiWmROSERLSlVvamY5MHpURnhtc1NRRHhSUnBZLVBEeE8wZw?oc=5\" target=\"_blank\">Logical Qubits Routed In Batches Boost Quantum Network Capacity Tenfold</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
+      "title": "Logical Qubits Routed In Batches Boost Quantum Network Capacity Tenfold - Quantum Zeitgeist",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzWC1FWjBUWTZWd0RBVlhJM0ZNdTU3d3NwajVndUt3MW40Zzd4cXUxS2lhNEZMX1RlNnFxRU1sRktmdXhEOG1WM2lnRGEzQUxsZTJPa0pKbzloYnFiWmROSERLSlVvamY5MHpURnhtc1NRRHhSUnBZLVBEeE8wZw?oc=5"
+    },
+    {
+      "id": "e8788521a9602a63",
       "matched_keywords": [
         "quantum computing",
         "neutral atom",
-        "quantum compiler"
+        "superconducting qubit"
       ],
-      "published": "2026-12-03T10:18:48Z",
+      "published": "2026-12-02T09:59:26Z",
       "query": "neutral atom quantum computing",
       "score": 9,
       "source": "News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOa0dtZ3NKYUQ5YWZFOEV4OUdwR3QwZ2tfUnlVVldyRmRIdjVnQVpLM0hSZ0E4eTR5UzUwaTB0RXVPbmY1TkRVbjNSWFpXQUdjT3RFVElydnB2TXJmTkV1bkpEQXJ0X3pHdW5HcXFIeGVSNHRlOVZGTUo3QmNfbnV6WFhXUE9IVlB3Y2tackl3?oc=5\" target=\"_blank\">Quantum Compiler Could Cut Native Gate Count To One Seventh Of Rivals</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
-      "title": "Quantum Compiler Could Cut Native Gate Count To One Seventh Of Rivals - Quantum Zeitgeist",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa0dtZ3NKYUQ5YWZFOEV4OUdwR3QwZ2tfUnlVVldyRmRIdjVnQVpLM0hSZ0E4eTR5UzUwaTB0RXVPbmY1TkRVbjNSWFpXQUdjT3RFVElydnB2TXJmTkV1bkpEQXJ0X3pHdW5HcXFIeGVSNHRlOVZGTUo3QmNfbnV6WFhXUE9IVlB3Y2tackl3?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPNThIdXdrb1V5SC1hWGRwZDRFVVhuUnlOWWpaTFdZRTU5d3ZhOEM5RHlZS2tVVEtjVGRjSGUzRXBzZE53eEpJY1NnSzZtNUpDWjc2VDFqQXhUVUdUOHRmSVdaV01GZEpUczkzaDhlY1ROc3VqbzByZDZ6RndqbnkwV0czQQ?oc=5\" target=\"_blank\">Quantum Annealing Shows Superconducting Qubits Beat Neutral Atom Devices</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
+      "title": "Quantum Annealing Shows Superconducting Qubits Beat Neutral Atom Devices - Quantum Zeitgeist",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNThIdXdrb1V5SC1hWGRwZDRFVVhuUnlOWWpaTFdZRTU5d3ZhOEM5RHlZS2tVVEtjVGRjSGUzRXBzZE53eEpJY1NnSzZtNUpDWjc2VDFqQXhUVUdUOHRmSVdaV01GZEpUczkzaDhlY1ROc3VqbzByZDZ6RndqbnkwV0czQQ?oc=5"
     },
     {
-      "id": "8027fe9b8030b61e",
+      "id": "43bb1c8ef97d8d57",
       "matched_keywords": [
-        "quantum computing",
         "error correction",
-        "quantum algorithm"
+        "logical qubit"
       ],
-      "published": "2026-12-02T18:54:36Z",
-      "query": "fault tolerant quantum computing",
-      "score": 9,
-      "source": "News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxONHpvZmpZYkV2VUd5YS1aYlN2eV93QVZMNkhXQUZVZVhHeTBxRWJrdjBFSUcwTWVzQjR6MnE5N1VNRXI2UDdRdlc2RDBRbTBuYVdEZzVmblJfVzlCbXBYZGo1aGdZZU5zN0FxTDNmY2xvSXRYVkxKd2FVZkNMYzZDT3BtQm14dUNYRjM4UlduVVJORl9Ld2hjRWc5M1hWMVZxRktHN3VCRk9jdw?oc=5\" target=\"_blank\">Haiqu Releases Orqid to Test Error Correction for Quantum Algorithms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">HPCwire</font>",
-      "title": "Haiqu Releases Orqid to Test Error Correction for Quantum Algorithms - HPCwire",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONHpvZmpZYkV2VUd5YS1aYlN2eV93QVZMNkhXQUZVZVhHeTBxRWJrdjBFSUcwTWVzQjR6MnE5N1VNRXI2UDdRdlc2RDBRbTBuYVdEZzVmblJfVzlCbXBYZGo1aGdZZU5zN0FxTDNmY2xvSXRYVkxKd2FVZkNMYzZDT3BtQm14dUNYRjM4UlduVVJORl9Ld2hjRWc5M1hWMVZxRktHN3VCRk9jdw?oc=5"
-    },
-    {
-      "id": "188ce576dca6b967",
-      "matched_keywords": [
-        "quantum computing",
-        "fault tolerance",
-        "error correction"
-      ],
-      "published": "2026-11-27T09:09:42Z",
-      "query": "fault tolerant quantum computing",
-      "score": 9,
-      "source": "News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3MwQlRmNG80WXlCTjNDSG04SjFDTVQtalpXRVJFcktKR3llb28yR3F1S1p3dFViX2dWeGg5WjVBcUFIWXpIQ012VUlVYVJIamVhVUhGTjQtMFR2UXE5aUphazJaMks3WEpoOFV0SE9Na3NuUjM3MHhlajBpeHNrM3dmQQ?oc=5\" target=\"_blank\">Quantum Error Correction Takes Centre Stage At Leaning Into Fault Tolerance 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
-      "title": "Quantum Error Correction Takes Centre Stage At Leaning Into Fault Tolerance 2027 - Quantum Zeitgeist",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3MwQlRmNG80WXlCTjNDSG04SjFDTVQtalpXRVJFcktKR3llb28yR3F1S1p3dFViX2dWeGg5WjVBcUFIWXpIQ012VUlVYVJIamVhVUhGTjQtMFR2UXE5aUphazJaMks3WEpoOFV0SE9Na3NuUjM3MHhlajBpeHNrM3dmQQ?oc=5"
-    },
-    {
-      "id": "87815208828087b9",
-      "matched_keywords": [
-        "quantum computing",
-        "quantum algorithm"
-      ],
-      "published": "2026-12-03T11:21:04Z",
-      "query": "quantum computing",
+      "published": "2026-12-04T22:36:46Z",
+      "query": "quantum error correction",
       "score": 6,
       "source": "News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ2ZKeV9HdzJGQlp0WERHQ1daRzROM0FJMWthRkpYdmxiY1dTSXdwbGJHU3hlSXI1ajNsMUdHd2RGcjliRk9WaXMtYjBuamx6eW81V1YxX3p2Qms2cWJvSDV4cmkxQmJxTEpmZDRUWnJPeUs2MEFWUFNzYTV3eU55aG1n?oc=5\" target=\"_blank\">Anthropic's AI Found A Quantum Algorithm Unexpectedly</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
-      "title": "Anthropic's AI Found A Quantum Algorithm Unexpectedly - Quantum Zeitgeist",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ2ZKeV9HdzJGQlp0WERHQ1daRzROM0FJMWthRkpYdmxiY1dTSXdwbGJHU3hlSXI1ajNsMUdHd2RGcjliRk9WaXMtYjBuamx6eW81V1YxX3p2Qms2cWJvSDV4cmkxQmJxTEpmZDRUWnJPeUs2MEFWUFNzYTV3eU55aG1n?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBJSlFVZmRUSDM4NnFUVEoyOWhpMXNvdHpoM0RXTFRkMEpmOGVDNENob1dqVmdPaG9rTThJVWZfNGZIR0x4ZUxhWlZQMnZ4TWlLWlVIbkRlMEJaZktYUTYzcXJfWHJFcWU3b3FTZzVsalJXSVFYU0JkM0pTQ0l4dw?oc=5\" target=\"_blank\">New Codes Yield More Logical Qubits Without Clifford Corrections</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
+      "title": "New Codes Yield More Logical Qubits Without Clifford Corrections - Quantum Zeitgeist",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJSlFVZmRUSDM4NnFUVEoyOWhpMXNvdHpoM0RXTFRkMEpmOGVDNENob1dqVmdPaG9rTThJVWZfNGZIR0x4ZUxhWlZQMnZ4TWlLWlVIbkRlMEJaZktYUTYzcXJfWHJFcWU3b3FTZzVsalJXSVFYU0JkM0pTQ0l4dw?oc=5"
     },
     {
-      "id": "85e63ae8730c950e",
-      "matched_keywords": [
-        "quantum computing",
-        "quantum cryptography"
-      ],
-      "published": "2026-12-03T11:07:14Z",
-      "query": "quantum computing",
-      "score": 6,
-      "source": "News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlhlYWRXZFNqVFc3OTRsZ0dZN1dXN2w1TlNQYVFmaWpSVUk0T0tkcjJuVUlpN0I5YVRIMWY5OE9Vb0x0NTVDTkFRRjVFaEpCWlhGM3J6SDYyYmlVS3JaUlE3WGxEMWpBVjVrbXNMMXR5dGVQeFozTFhEQWRHTXVJVVNmM0hkb1pRNlJ4MWRPV29LNXg2TGtCbTFiUE9jVmRKSlRtaA?oc=5\" target=\"_blank\">What is post-quantum cryptography and why does it matter?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New Scientist</font>",
-      "title": "What is post-quantum cryptography and why does it matter? - New Scientist",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlhlYWRXZFNqVFc3OTRsZ0dZN1dXN2w1TlNQYVFmaWpSVUk0T0tkcjJuVUlpN0I5YVRIMWY5OE9Vb0x0NTVDTkFRRjVFaEpCWlhGM3J6SDYyYmlVS3JaUlE3WGxEMWpBVjVrbXNMMXR5dGVQeFozTFhEQWRHTXVJVVNmM0hkb1pRNlJ4MWRPV29LNXg2TGtCbTFiUE9jVmRKSlRtaA?oc=5"
-    },
-    {
-      "id": "00a5642dd8ca3aa2",
+      "id": "cd53c50161d3d64a",
       "matched_keywords": [
         "quantum computing",
         "neutral atom"
       ],
-      "published": "2026-12-03T10:35:46Z",
+      "published": "2026-12-04T15:55:00Z",
       "query": "neutral atom quantum computing",
       "score": 6,
       "source": "News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPYS1CNGFxcXc1dVRjZ2xPeHRmbC1aT0EyMnJKRTJpU3Z2Um9qM0lmMDZBN2pBMlgxSklQWDBKWnZlR0t5X1dtRHBFQlg1X09SOGhJY0ZOWUhXNU9XN0dWM3pRMlhHT1lXMDcyeVlIUld6UFBrMTRiWWU5WmNGb2NNVUtBdGRjNEJLZG1LZ1ZUOA?oc=5\" target=\"_blank\">planqc Closes First Stage of Its Series B Funding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FinSMEs</font>",
-      "title": "planqc Closes First Stage of Its Series B Funding - FinSMEs",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYS1CNGFxcXc1dVRjZ2xPeHRmbC1aT0EyMnJKRTJpU3Z2Um9qM0lmMDZBN2pBMlgxSklQWDBKWnZlR0t5X1dtRHBFQlg1X09SOGhJY0ZOWUhXNU9XN0dWM3pRMlhHT1lXMDcyeVlIUld6UFBrMTRiWWU5WmNGb2NNVUtBdGRjNEJLZG1LZ1ZUOA?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOa2xfWXgtNGw0dFpfa2FQMjZjdkdCandTUWItUmRtSEE3Y19Ta2x2RktlbWFRRE1fd1NHWGtGZVFjbkJpeVdpQ0FhdHhVRDBEZWN5SVQyMUxuZXV5TnF4NUpNbGwtalZtTnZ4NGQxN2dkcWZvTnlwZGluRFdsNkJVWWt1d0Q?oc=5\" target=\"_blank\">The Race to Build a Quantum Computer Has Become a Sprint</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+      "title": "The Race to Build a Quantum Computer Has Become a Sprint - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa2xfWXgtNGw0dFpfa2FQMjZjdkdCandTUWItUmRtSEE3Y19Ta2x2RktlbWFRRE1fd1NHWGtGZVFjbkJpeVdpQ0FhdHhVRDBEZWN5SVQyMUxuZXV5TnF4NUpNbGwtalZtTnZ4NGQxN2dkcWZvTnlwZGluRFdsNkJVWWt1d0Q?oc=5"
     },
     {
-      "id": "fc8ed66b0fabd0ae",
+      "id": "60f41c4fd8f5a7e0",
       "matched_keywords": [
         "quantum computing",
         "neutral atom"
       ],
-      "published": "2026-12-03T09:55:08Z",
+      "published": "2026-12-04T08:43:51Z",
       "query": "neutral atom quantum computing",
       "score": 6,
       "source": "News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWF3V2dFOXNHNmh0bi1GSl8wZkI4YTJJbmNEVjdsaXUzQXlnUkpSSnVucExHWEpiMlJUZHF2NXh2SGpuVnZUY1RVaDVFaEt2WGl6RGpGZ0U0VE5KcWV6SWViTEZ4Z3BSYUlQd2JnakN1ZmJsRkFYb3FFR25vRWVZczB6NDczMUdoamxzQlFyaEtDdVlTa1dsckYxOE5iMEgtOHhua0pQSVVuQ3NrQjlMOFZjWnRtRVh5?oc=5\" target=\"_blank\">planqc raises Series B led by Scaleup Europe Fund to scale neutral-atom quantum computers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tech.eu</font>",
-      "title": "planqc raises Series B led by Scaleup Europe Fund to scale neutral-atom quantum computers - Tech.eu",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWF3V2dFOXNHNmh0bi1GSl8wZkI4YTJJbmNEVjdsaXUzQXlnUkpSSnVucExHWEpiMlJUZHF2NXh2SGpuVnZUY1RVaDVFaEt2WGl6RGpGZ0U0VE5KcWV6SWViTEZ4Z3BSYUlQd2JnakN1ZmJsRkFYb3FFR25vRWVZczB6NDczMUdoamxzQlFyaEtDdVlTa1dsckYxOE5iMEgtOHhua0pQSVVuQ3NrQjlMOFZjWnRtRVh5?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNSG1Cc2dqbXdlX3luczVFQ1ZtMXh0amJLN09OWjUtd18zVWZoMFZEb21QM2dxcjBVdHlkRzkyOGFCM3BMbDNoUW5Dc0YxUUlrU2h1aEplbkdZTkxRczNzWTlsN2xta0tZTXVZWkxRTERKMnVPLU15NlpQLXVmZkltdFB6ZDNjWjFOWGJVeWNkY0JLN3pVQjNET2FUMlEwUQ?oc=5\" target=\"_blank\">Atom Computing Expands Boulder Facilities with $200 Million Investment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Quantum Insider</font>",
+      "title": "Atom Computing Expands Boulder Facilities with $200 Million Investment - The Quantum Insider",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSG1Cc2dqbXdlX3luczVFQ1ZtMXh0amJLN09OWjUtd18zVWZoMFZEb21QM2dxcjBVdHlkRzkyOGFCM3BMbDNoUW5Dc0YxUUlrU2h1aEplbkdZTkxRczNzWTlsN2xta0tZTXVZWkxRTERKMnVPLU15NlpQLXVmZkltdFB6ZDNjWjFOWGJVeWNkY0JLN3pVQjNET2FUMlEwUQ?oc=5"
     },
     {
-      "id": "63304d1fce99722d",
-      "matched_keywords": [
-        "quantum computing",
-        "quantum cryptography"
-      ],
-      "published": "2026-12-03T09:50:01Z",
-      "query": "quantum computing",
-      "score": 6,
-      "source": "News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFg3TzZxb3BtS2FhcURWWTZCd1JPRUZralZwN3NNQUhISkZZQ1NHWXJmMDhaUGl6Z1dzUkUwZ3BKSnlXVzdTQzlTcHpwTjZNOGg3WnNlWFI3SGNwQXFkUUVRWG5jZDV5ZVVhZ09OaU1pZ3R1M2lRMEp3bnZ4T0RCeVVRWllmMzBKNVpQc3VzNDFPcTM5ZzZDN2RBcW9fdUZkUGdxVlZJSFRoSXI4WE5VSw?oc=5\" target=\"_blank\">Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Quantum Insider</font>",
-      "title": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography - The Quantum Insider",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFg3TzZxb3BtS2FhcURWWTZCd1JPRUZralZwN3NNQUhISkZZQ1NHWXJmMDhaUGl6Z1dzUkUwZ3BKSnlXVzdTQzlTcHpwTjZNOGg3WnNlWFI3SGNwQXFkUUVRWG5jZDV5ZVVhZ09OaU1pZ3R1M2lRMEp3bnZ4T0RCeVVRWllmMzBKNVpQc3VzNDFPcTM5ZzZDN2RBcW9fdUZkUGdxVlZJSFRoSXI4WE5VSw?oc=5"
-    },
-    {
-      "id": "2637c8d5c973f229",
+      "id": "abcefe8e9adeea38",
       "matched_keywords": [
         "quantum computing",
         "neutral atom"
       ],
-      "published": "2026-12-03T09:42:43Z",
+      "published": "2026-12-04T07:58:30Z",
       "query": "neutral atom quantum computing",
       "score": 6,
       "source": "News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE45QkMwSHMzYUctb2dEb21LcG9XYzVlU1dUbTQyMmZxbWJxN1htc0xjS3M2OV9kS0hDQTltMU5lSVQzVE84OVgxbHQ1a3VtUEhXak9iUTFWWmtRYW1lX2daeEY3c0E4U0lKRFE0UEEzRWJBMGM4ZWd3?oc=5\" target=\"_blank\">Scaleup Europe Fund & Artal Group Back Planqc’s Quantum Computer Manufacturing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
-      "title": "Scaleup Europe Fund & Artal Group Back Planqc’s Quantum Computer Manufacturing - Quantum Zeitgeist",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45QkMwSHMzYUctb2dEb21LcG9XYzVlU1dUbTQyMmZxbWJxN1htc0xjS3M2OV9kS0hDQTltMU5lSVQzVE84OVgxbHQ1a3VtUEhXak9iUTFWWmtRYW1lX2daeEY3c0E4U0lKRFE0UEEzRWJBMGM4ZWd3?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNWDliajZZREtCYWJXazRiWDJZWHNadjlSck1IaFpyYmZZVjJ5X2tOQ2tNMG8taFhEMmJ6dmhvTWpSRlk4Y2hmU19hcTNfNlQ2RDh6OFlxMjBXbUV4RFhZak1fVlY2cXAyNjdobVIwNnFHeWZON2kyNnIta2tvMV9STV9aVEpsWE5IVnAtUWNZWE5UYndJVkRaaDNHTVNXaDFMNDJiRm5BalNDa0h1OW1lQ3k1WHNJOWVCY2RCVzlB?oc=5\" target=\"_blank\">Germany’s planqc Secures Initial Series B Funding for Neutral-Atom Quantum Computers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">HPCwire</font>",
+      "title": "Germany’s planqc Secures Initial Series B Funding for Neutral-Atom Quantum Computers - HPCwire",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWDliajZZREtCYWJXazRiWDJZWHNadjlSck1IaFpyYmZZVjJ5X2tOQ2tNMG8taFhEMmJ6dmhvTWpSRlk4Y2hmU19hcTNfNlQ2RDh6OFlxMjBXbUV4RFhZak1fVlY2cXAyNjdobVIwNnFHeWZON2kyNnIta2tvMV9STV9aVEpsWE5IVnAtUWNZWE5UYndJVkRaaDNHTVNXaDFMNDJiRm5BalNDa0h1OW1lQ3k1WHNJOWVCY2RCVzlB?oc=5"
     },
     {
-      "id": "6491b91ca5f05f41",
+      "id": "1b67723ce99633d6",
       "matched_keywords": [
         "quantum computing",
         "neutral atom"
       ],
-      "published": "2026-12-03T09:34:32Z",
+      "published": "2026-12-04T03:09:45Z",
       "query": "neutral atom quantum computing",
       "score": 6,
       "source": "News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1feTctVVZzVkhJU3B6eDBRRm9tVWlXYzBNdkV5ekJhV1U0NXFjaEVJREdvX1FPTklYa2k4VGJZWTJCSHdYSEd1ZHBwRmFXWUFVT1BhcS04T1pqbHVLb3ozTUpCUWpHcy1TdnpsUVhORE82MHh6eGc?oc=5\" target=\"_blank\">Physics Lectures Led To A Quantum Career For Shachar Baransky</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
-      "title": "Physics Lectures Led To A Quantum Career For Shachar Baransky - Quantum Zeitgeist",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1feTctVVZzVkhJU3B6eDBRRm9tVWlXYzBNdkV5ekJhV1U0NXFjaEVJREdvX1FPTklYa2k4VGJZWTJCSHdYSEd1ZHBwRmFXWUFVT1BhcS04T1pqbHVLb3ozTUpCUWpHcy1TdnpsUVhORE82MHh6eGc?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNX0JZemlxdEJMSEtSVVR3QVVBdXdVWXVDNlkxUWNBVGtEWHFMc0t0WWI1Rk1rX0dzWDhjWWU1Q1JpZEFKQy1LaUNjZjN2TWd1czZsckh0b2JrTUplM3RlUm8zcllVZnNOMmxxaFlPWHdaTDlNTU5xLU5oZ2RKZzBfVmFsVDNUTVZBVHRJZ2syQ20xWGVlTzI2LXJ2YXBtNkxTd3Utenc2dUVtdnA2cDBoZkRiVEpoT0xuSUJrbzhTMDN3YTM3VEFpWmxvUl9BdWtKZUdrakR3dXlzcVhhZjAwd1pzSVJxU1pnVnfSAe8BQVVfeXFMT21tV1VLTjJwbjFXVlhPZDVZbUlySHJaSTBKTl9tS1phMDE2VnFWSEdHdjIyME9ESXZjbFRiQ29QTHloa2dPWGhDZk96MFdFYXluWXJfejUycDBPdzlTTWhpMkhQUVotaGo0bmpWcnhXOHpJdEtSb0lBYzZQSE5ncFJvUExhc1pwNm5uRmI0b1ItYmFENVo5b1Z0WUYzaE1DbUgxVWo2NTZ5cHNVR3Q1clNyMGhsQ2lwaDRyNFdEeEFna01GWkxibjlUdDduNDVKTExvR3VycjZLWXRXdXVXcnYxMTRmb1M0X0xlVDZ5eE0?oc=5\" target=\"_blank\">ParityQC Adapts Parity Twine Compilation to Co-Optimize Atom Transport, Gate Count, and Depth on Neutral-Atom Processors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Computing Report</font>",
+      "title": "ParityQC Adapts Parity Twine Compilation to Co-Optimize Atom Transport, Gate Count, and Depth on Neutral-Atom Processors - Quantum Computing Report",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNX0JZemlxdEJMSEtSVVR3QVVBdXdVWXVDNlkxUWNBVGtEWHFMc0t0WWI1Rk1rX0dzWDhjWWU1Q1JpZEFKQy1LaUNjZjN2TWd1czZsckh0b2JrTUplM3RlUm8zcllVZnNOMmxxaFlPWHdaTDlNTU5xLU5oZ2RKZzBfVmFsVDNUTVZBVHRJZ2syQ20xWGVlTzI2LXJ2YXBtNkxTd3Utenc2dUVtdnA2cDBoZkRiVEpoT0xuSUJrbzhTMDN3YTM3VEFpWmxvUl9BdWtKZUdrakR3dXlzcVhhZjAwd1pzSVJxU1pnVnfSAe8BQVVfeXFMT21tV1VLTjJwbjFXVlhPZDVZbUlySHJaSTBKTl9tS1phMDE2VnFWSEdHdjIyME9ESXZjbFRiQ29QTHloa2dPWGhDZk96MFdFYXluWXJfejUycDBPdzlTTWhpMkhQUVotaGo0bmpWcnhXOHpJdEtSb0lBYzZQSE5ncFJvUExhc1pwNm5uRmI0b1ItYmFENVo5b1Z0WUYzaE1DbUgxVWo2NTZ5cHNVR3Q1clNyMGhsQ2lwaDRyNFdEeEFna01GWkxibjlUdDduNDVKTExvR3VycjZLWXRXdXVXcnYxMTRmb1M0X0xlVDZ5eE0?oc=5"
     },
     {
-      "id": "628bb71a2efb0465",
+      "id": "c2b029f7d767cab1",
       "matched_keywords": [
         "quantum computing",
-        "quantum cryptography"
+        "neutral atom"
       ],
-      "published": "2026-12-03T09:33:38Z",
-      "query": "fault tolerant quantum computing",
+      "published": "2026-12-04T02:37:30Z",
+      "query": "neutral atom quantum computing",
       "score": 6,
       "source": "News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0JuOGdjYXNRcDVYbW11eVlBMVlldzRIdXRLNjMyTHVEaGxTYUpFSTRwUjhJWlNvOFBwWHg5ZGJTbVRRUFZ2elh4clBXTFhRek1jRjJ1aU9sYnV5VlVJUlBOQTlZUjlRdWVKb0dvZWxycnN0YVlSYl9BVnAzWTMtQTAxYTcxNDE3TnBzQkpmU3FJWGNMQUlrOFBxcTIxRTBBblkwelBfVWxZNTc4cDEwNC1rZDFLN0NWTU1rbkdoUXRDS3ZlcjJ0UUFsZmdKdkpPbnZYanRR?oc=5\" target=\"_blank\">Post-Quantum Cryptography and Bitcoin: What Does the 500,000-Qubit Estimate Mean?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WEEX</font>",
-      "title": "Post-Quantum Cryptography and Bitcoin: What Does the 500,000-Qubit Estimate Mean? - WEEX",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0JuOGdjYXNRcDVYbW11eVlBMVlldzRIdXRLNjMyTHVEaGxTYUpFSTRwUjhJWlNvOFBwWHg5ZGJTbVRRUFZ2elh4clBXTFhRek1jRjJ1aU9sYnV5VlVJUlBOQTlZUjlRdWVKb0dvZWxycnN0YVlSYl9BVnAzWTMtQTAxYTcxNDE3TnBzQkpmU3FJWGNMQUlrOFBxcTIxRTBBblkwelBfVWxZNTc4cDEwNC1rZDFLN0NWTU1rbkdoUXRDS3ZlcjJ0UUFsZmdKdkpPbnZYanRR?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbnFlbFlxQUhoQTY4Wm9SbVd1cEc5a0dnMkhDLWo2bmhHZENVUnRvV0VKcWpzNXBHbkwzX2g4Q0tIaWsyM2IzWmY4NnZ5cVQzd20xN3BIUGRvZEZGMTFpMDZTYl9ta0tjczJ5RkhxOVQ4NTF3Z19kbXdVWExfQjdPNWtTUEtabHIybzlLOF85Znpnb1F2N3N5OGpOZVlKM3ZPdndGNnA2eHpTWnJmSTU2Qm1kRzJDbUk3ZDRFQWRlT3lVcUxuNWpDaFpKZ0RqNEVQc0V1TnBMMHhGMjRHQzdUaUl2czHSAeoBQVVfeXFMTy0tb05PZU10LW11UTlMeWY2c1MwWVNGUV9GbUlJWTBQckJBWElJb2J2bkhsbDgxeElOekVFUU43dThGajJWbTJ3amM2a18zbnMzWHd6aXZzV0duVjhHT3ZScktualo3cUdZbzcydkVrb2hnc3o4bmp4VXNyWnRhRGhxT3J1OFlmdFFfNTNYWUNYWlNRVzRscHJuVGduZnM2UjdtS2gyeTR6ZERaTXoxSno0bE82dlRDXzlrVEZBSkhZN0RYSHVvd2g5UEpCTG1DZ3JmeHhsSDN4dXpDcEptOEZzcXNUaWJIakFn?oc=5\" target=\"_blank\">ParityQC and University of Innsbruck Design 99.9%-Fidelity Native Neutral-Atom iSWAP Gates via Dipolar Interactions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Computing Report</font>",
+      "title": "ParityQC and University of Innsbruck Design 99.9%-Fidelity Native Neutral-Atom iSWAP Gates via Dipolar Interactions - Quantum Computing Report",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbnFlbFlxQUhoQTY4Wm9SbVd1cEc5a0dnMkhDLWo2bmhHZENVUnRvV0VKcWpzNXBHbkwzX2g4Q0tIaWsyM2IzWmY4NnZ5cVQzd20xN3BIUGRvZEZGMTFpMDZTYl9ta0tjczJ5RkhxOVQ4NTF3Z19kbXdVWExfQjdPNWtTUEtabHIybzlLOF85Znpnb1F2N3N5OGpOZVlKM3ZPdndGNnA2eHpTWnJmSTU2Qm1kRzJDbUk3ZDRFQWRlT3lVcUxuNWpDaFpKZ0RqNEVQc0V1TnBMMHhGMjRHQzdUaUl2czHSAeoBQVVfeXFMTy0tb05PZU10LW11UTlMeWY2c1MwWVNGUV9GbUlJWTBQckJBWElJb2J2bkhsbDgxeElOekVFUU43dThGajJWbTJ3amM2a18zbnMzWHd6aXZzV0duVjhHT3ZScktualo3cUdZbzcydkVrb2hnc3o4bmp4VXNyWnRhRGhxT3J1OFlmdFFfNTNYWUNYWlNRVzRscHJuVGduZnM2UjdtS2gyeTR6ZERaTXoxSno0bE82dlRDXzlrVEZBSkhZN0RYSHVvd2g5UEpCTG1DZ3JmeHhsSDN4dXpDcEptOEZzcXNUaWJIakFn?oc=5"
     },
     {
-      "id": "a8d31bd01287a803",
+      "id": "a8b1043d73cc13bd",
       "matched_keywords": [
         "quantum computing",
-        "quantum cryptography"
+        "neutral atom"
       ],
-      "published": "2026-12-03T09:24:53Z",
-      "query": "quantum computing",
+      "published": "2026-12-04T02:08:08Z",
+      "query": "neutral atom quantum computing",
       "score": 6,
       "source": "News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQZUozZVhWWlpwZDU4LXA1M25TUEtHa0tYSkdfRG9lSDd0OXJ3TzNDWDBleW9jWWVQZDI5dHpEVUNwdlRHelhnamFfMUhOSlZGaGlTOVo3YV9XZjVsQmpkYmt5VVF3eVhJMjdXblpIaV9NeERRWHJqcGZuNERJa2FKeEVhMEcwdDRJbUl5a05tVkNWTHh4ZEhraE1lQ042NS1TOU9zYVFDeC1WNnJqa2FCbk5IZkV0dnV5MFYzLWdXdV9aaUhYWFFV?oc=5\" target=\"_blank\">What Are RSA and Elliptic Curve Cryptography, and Why Moving to Post-Quantum Cryptography Matters Now</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Startup Fortune</font>",
-      "title": "What Are RSA and Elliptic Curve Cryptography, and Why Moving to Post-Quantum Cryptography Matters Now - Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZUozZVhWWlpwZDU4LXA1M25TUEtHa0tYSkdfRG9lSDd0OXJ3TzNDWDBleW9jWWVQZDI5dHpEVUNwdlRHelhnamFfMUhOSlZGaGlTOVo3YV9XZjVsQmpkYmt5VVF3eVhJMjdXblpIaV9NeERRWHJqcGZuNERJa2FKeEVhMEcwdDRJbUl5a05tVkNWTHh4ZEhraE1lQ042NS1TOU9zYVFDeC1WNnJqa2FCbk5IZkV0dnV5MFYzLWdXdV9aaUhYWFFV?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS1VLNE5Sc0JyWHozRUZ1OWs4SmJGT3pPRmV5a0JpV3ZpVFdEcWRuSGY1T0xyUkZsbHBYWjJUam5zYmxIaEZpbTZ1ck9nYmtsbXJfVDFKSTdvNi13eFpKZm9lVG5EaXE4cFFRZEEyUldiYzRrNWdaaWxrSzhoUVZEVUlKbHVTUlUxSGlpWWY2UGhwZFJackFXNVRMd3g3Z3gzZUU2VFlPQ0Q0MkliYlVBdklCWU9JQjBoS3Bvc3Rkc0VqQ0N3U2FXenBmN1Z3Y2Jiby1jSG1sT3pFQmtPakE?oc=5\" target=\"_blank\">ParityQC and University of Innsbruck Demonstrate Globally Driven Neutral-Atom Optimization Using Anchor Atoms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Computing Report</font>",
+      "title": "ParityQC and University of Innsbruck Demonstrate Globally Driven Neutral-Atom Optimization Using Anchor Atoms - Quantum Computing Report",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS1VLNE5Sc0JyWHozRUZ1OWs4SmJGT3pPRmV5a0JpV3ZpVFdEcWRuSGY1T0xyUkZsbHBYWjJUam5zYmxIaEZpbTZ1ck9nYmtsbXJfVDFKSTdvNi13eFpKZm9lVG5EaXE4cFFRZEEyUldiYzRrNWdaaWxrSzhoUVZEVUlKbHVTUlUxSGlpWWY2UGhwZFJackFXNVRMd3g3Z3gzZUU2VFlPQ0Q0MkliYlVBdklCWU9JQjBoS3Bvc3Rkc0VqQ0N3U2FXenBmN1Z3Y2Jiby1jSG1sT3pFQmtPakE?oc=5"
+    },
+    {
+      "id": "11b22f0f3dc2f0ee",
+      "matched_keywords": [
+        "quantum computing",
+        "neutral atom"
+      ],
+      "published": "2026-12-04T01:52:37Z",
+      "query": "neutral atom quantum computing",
+      "score": 6,
+      "source": "News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa2Jrc3VUQ3ZGSks4NzJSWjlpYlZDYlpUUS1qcmIzaUpfeDNUazZRVUNzdzN5d2g3Q3pLd2NaUll6SmxPakIxLUc5NjFablNCNnhId3Q1LTZDbFFNajlfeXJxM1BURElENUhWQTMtNHA5RnN2ekhEeE9rNlhPTnByRnVEcXdsaUh2WTRweHFIN0hlQXlIekw0a2dIVm9Rdk8wNjBsa2FMTUtRTklsRUZYWFFtNFM3LXo3SlJXeXdReUV2YU5JS3VpR1BBZGZfMDhu0gHWAUFVX3lxTE9LOXExRmZhcWZQcVhRNXhqZ1BJSEVKOHVMN2VtNDJNbzlxRVlUcWlaMlRtekE1NGw4aWJCTWZzd0d4S1pFUEhndW5XSG1nUTdIMFpsaG5VdV9xblNjTTQxVG5sYURWaWZtN21UOS1jeFduakdmU1dOMjhZM2twaG1MQl9UWWxrSU5aZDFkdEtFUDNIak1HQWFEZXRJb3dJQnBCRFBzdTM4M0p6THNjYlFSRzJUdnZERGRjTVJQVW5lZHlIeHE0bE5KaGU4MkFCX0xqaXhsS3c?oc=5\" target=\"_blank\">Pasqal Validates Neutral-Atom Quantum Graph Features for Molecular Machine Learning at NeurIPS 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Computing Report</font>",
+      "title": "Pasqal Validates Neutral-Atom Quantum Graph Features for Molecular Machine Learning at NeurIPS 2026 - Quantum Computing Report",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa2Jrc3VUQ3ZGSks4NzJSWjlpYlZDYlpUUS1qcmIzaUpfeDNUazZRVUNzdzN5d2g3Q3pLd2NaUll6SmxPakIxLUc5NjFablNCNnhId3Q1LTZDbFFNajlfeXJxM1BURElENUhWQTMtNHA5RnN2ekhEeE9rNlhPTnByRnVEcXdsaUh2WTRweHFIN0hlQXlIekw0a2dIVm9Rdk8wNjBsa2FMTUtRTklsRUZYWFFtNFM3LXo3SlJXeXdReUV2YU5JS3VpR1BBZGZfMDhu0gHWAUFVX3lxTE9LOXExRmZhcWZQcVhRNXhqZ1BJSEVKOHVMN2VtNDJNbzlxRVlUcWlaMlRtekE1NGw4aWJCTWZzd0d4S1pFUEhndW5XSG1nUTdIMFpsaG5VdV9xblNjTTQxVG5sYURWaWZtN21UOS1jeFduakdmU1dOMjhZM2twaG1MQl9UWWxrSU5aZDFkdEtFUDNIak1HQWFEZXRJb3dJQnBCRFBzdTM4M0p6THNjYlFSRzJUdnZERGRjTVJQVW5lZHlIeHE0bE5KaGU4MkFCX0xqaXhsS3c?oc=5"
+    },
+    {
+      "id": "b3b263a7a8668ecf",
+      "matched_keywords": [
+        "quantum computing",
+        "neutral atom"
+      ],
+      "published": "2026-12-04T01:37:49Z",
+      "query": "neutral atom quantum computing",
+      "score": 6,
+      "source": "News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUVJscEhLWVA1VHN5VFBScnBnSFZpRGdkVE5Hcnp1QVRjSmtIMUJHSkI5SnktY0FVM0xVdGJhSkc1VVpxRmxjU1RvbjNfa3FBQU1OY3JmTEh3eUxvaFRMMTl3Vlk4dHdOcDNMNnVKRW9uWEdrMmMxU3lWVmY3ZG9TY1AzZ1ZJWkdiSEhENWg5VWRzbGctOHc1TnVrUnRIZmlRVkhsNzhNVG5SMlJSUjVTa0xvZ29IZF9KbjB1MUxwcjhJR1oxLVo0Y1EyeTFIMGVraDY2aURraXpab0RGUDNfMHNGejM2TDJFb0JhQ1Q0WHNkZTBwWXVVQkltSdIBgAJBVV95cUxOdVFrV1YyQ2twbUNjc2d6N0g2RXNCS2hmSGV1aTcyc0dnVFVzZDAtd0JPSnFMQ2VUZ2RtZHU3SFh1VWQ4Nk9DMnJtdG1SLWV3b3lET18tZW1CM21oOUE2YUVIV1B4S0JhMzEzeXdLbTYwLW8wUXA3Zzd0eTkwZm9IeUFuZkJhNmNfWHB3Y3RORmwyMUViazJzTEpCOEE2RmwxLUpKc1ZKQzk5YTZjU2tyTVY5MEk2Y29uYm92T0lodDd2SFloTC1EcU01clpDODU2X3FWR3FZdDZZQjJPbVdEZU85X3E5cFhzQ1pMQ3RNdzZMRHlTUjI4WVFxYktFMk5P?oc=5\" target=\"_blank\">ParityQC, Pasqal, and Thales Launch €4 Million ($4.3 Million USD) CoPaNA Fault-Tolerant Neutral-Atom Project Under European Defence Fund</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Computing Report</font>",
+      "title": "ParityQC, Pasqal, and Thales Launch €4 Million ($4.3 Million USD) CoPaNA Fault-Tolerant Neutral-Atom Project Under European Defence Fund - Quantum Computing Report",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUVJscEhLWVA1VHN5VFBScnBnSFZpRGdkVE5Hcnp1QVRjSmtIMUJHSkI5SnktY0FVM0xVdGJhSkc1VVpxRmxjU1RvbjNfa3FBQU1OY3JmTEh3eUxvaFRMMTl3Vlk4dHdOcDNMNnVKRW9uWEdrMmMxU3lWVmY3ZG9TY1AzZ1ZJWkdiSEhENWg5VWRzbGctOHc1TnVrUnRIZmlRVkhsNzhNVG5SMlJSUjVTa0xvZ29IZF9KbjB1MUxwcjhJR1oxLVo0Y1EyeTFIMGVraDY2aURraXpab0RGUDNfMHNGejM2TDJFb0JhQ1Q0WHNkZTBwWXVVQkltSdIBgAJBVV95cUxOdVFrV1YyQ2twbUNjc2d6N0g2RXNCS2hmSGV1aTcyc0dnVFVzZDAtd0JPSnFMQ2VUZ2RtZHU3SFh1VWQ4Nk9DMnJtdG1SLWV3b3lET18tZW1CM21oOUE2YUVIV1B4S0JhMzEzeXdLbTYwLW8wUXA3Zzd0eTkwZm9IeUFuZkJhNmNfWHB3Y3RORmwyMUViazJzTEpCOEE2RmwxLUpKc1ZKQzk5YTZjU2tyTVY5MEk2Y29uYm92T0lodDd2SFloTC1EcU01clpDODU2X3FWR3FZdDZZQjJPbVdEZU85X3E5cFhzQ1pMQ3RNdzZMRHlTUjI4WVFxYktFMk5P?oc=5"
+    },
+    {
+      "id": "a50d73616bcfe6d0",
+      "matched_keywords": [
+        "quantum computing",
+        "neutral atom"
+      ],
+      "published": "2026-12-04T01:16:00Z",
+      "query": "neutral atom quantum computing",
+      "score": 6,
+      "source": "News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOa1RUeHQ1TmRYdHZNcjB3bTJ4VWtpOTBPWlk1dFpDVkJVSmZCb01qNnNtQ0liTEVTemdZRUVlTDJVN1VPUlJMY1dJU1Z3SHNDeTdTUkJzaEN2aUtBcmd5U2JiaE1Qd0VEWnRsRHZmai1ISHJITm5TUmhhVFN1Y3g3Vjk4aEFuUm1DSUlVZzluSmxXOUtJajVMaTMtbWlCTktBX25kT1doWEZuaGZWM1E3dGoxUXRtb3RJemZKWnNWR0RzMzlxRHZR0gHMAUFVX3lxTFBWT2k0cnNaWnlIWjgycUY4X2VfVEdIUG4xSVZNejdzRGE0djhKV255bXZOdkpIakR5X3VoTkJydEZmM0RaZFBCRjBkMDY2UEtHaVhzdUFjOVdWdnRXd1h4aUozU3gyMk9LdGxRVjhRbHJXRzQ5bDc4SmVKbmd3UURmd0VjdXZlNzJpUDdlaTRjVlRiNGwyaV9UZ0F4d0JucG9ONkgyeFgyS1pnWUFxU0YzMjBGVl9DZTFRWGVxWkx3ZVUwS09tRmVtcWxBNA?oc=5\" target=\"_blank\">Atom Computing Expands Boulder Operations with $200 Million Facility and Workforce Investment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Computing Report</font>",
+      "title": "Atom Computing Expands Boulder Operations with $200 Million Facility and Workforce Investment - Quantum Computing Report",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa1RUeHQ1TmRYdHZNcjB3bTJ4VWtpOTBPWlk1dFpDVkJVSmZCb01qNnNtQ0liTEVTemdZRUVlTDJVN1VPUlJMY1dJU1Z3SHNDeTdTUkJzaEN2aUtBcmd5U2JiaE1Qd0VEWnRsRHZmai1ISHJITm5TUmhhVFN1Y3g3Vjk4aEFuUm1DSUlVZzluSmxXOUtJajVMaTMtbWlCTktBX25kT1doWEZuaGZWM1E3dGoxUXRtb3RJemZKWnNWR0RzMzlxRHZR0gHMAUFVX3lxTFBWT2k0cnNaWnlIWjgycUY4X2VfVEdIUG4xSVZNejdzRGE0djhKV255bXZOdkpIakR5X3VoTkJydEZmM0RaZFBCRjBkMDY2UEtHaVhzdUFjOVdWdnRXd1h4aUozU3gyMk9LdGxRVjhRbHJXRzQ5bDc4SmVKbmd3UURmd0VjdXZlNzJpUDdlaTRjVlRiNGwyaV9UZ0F4d0JucG9ONkgyeFgyS1pnWUFxU0YzMjBGVl9DZTFRWGVxWkx3ZVUwS09tRmVtcWxBNA?oc=5"
     }
   ],
   "publications": [
     {
       "authors": [
-        "Tao Zhang",
-        "Linghui Chen",
-        "Hui Zhai"
+        "Priyanka Mukhopadhyay",
+        "Patrick Rall",
+        "Elisa B. Marty",
+        "Hari Krovi"
       ],
-      "id": "6c6b9794c49aeff2",
+      "id": "db0b23d0dd38568f",
       "matched_keywords": [
-        "quantum computing",
-        "quantum compiler",
-        "verification"
+        "logical qubit",
+        "quantum architecture",
+        "quantum algorithm"
       ],
-      "published": "2026-12-02T17:47:08Z",
-      "score": 8,
+      "published": "2026-12-03T16:44:22Z",
+      "score": 9,
       "source": "arXiv",
-      "summary": "Efficient quantum circuit compilation is essential for both near-term and fault-tolerant quantum computing. However, existing compilers struggle to simultaneously achieve universality, scalability, and high optimization performance. Here, we present a quantum compilation algorithm LuWu based on the ZX-calculus, discovered through a human-AI collaboration. By operating directly in the ZX-calculus, the compiler guarantees exact equivalence without requiring circuit verification and applies universally to arbitrary quantum circuits. Its runtime scales nearly linearly with the number of qubits, enabling scalability to large circuits. On benchmarks reaching 8,192 qubits, it achieves 7.3x higher composite optimization performance than Qiskit O3 while running 7.1x faster. Moreover, optimization rules discovered on small circuits generalize directly to large-scale circuits. Our compiler further extends naturally to non-unitary and dynamic quantum circuits. The design principles underlying this compilation algorithm are also discussed.",
-      "title": "An Efficient, Universal and Scalable Quantum Compiler",
-      "url": "http://arxiv.org/abs/2612.04231v1"
+      "summary": "Integer factorization is a central example of the computational advantage offered by quantum algorithms. This motivates the study of opportunities for resource reduction in structured factoring problems that retain a demanding classical computational task. One such problem is the square-free decomposition of integers, which has received much attention in computational number theory and cryptography literature. Building on earlier works by Li et al. (2012) and Kahanamoku-Meyer et al. (2025) we have designed an improved factoring algorithm with half as many qubits and half as many Toffoli gates. Central to these factoring algorithms is a Jacobi symbol computation procedure. In order to reduce the qubit and gate-count of the Jacobi symbol computing algorithm we have developed a pre-processing procedure using the recently developed non-restoring division algorithm of Mukhopadhyay et al. (2026). For the classical post-processing in the factoring algorithm, we give an explicit reconstruction algorithm using LLL lattice reduction based simultaneous Diophantine approximation, followed by gcd normalization. This reduces the qubit and gate-count per iteration of the quantum circuit. Based on a simple analysis of fault-tolerant superconducting architectures, we expect quantum advantage for factoring numbers with about 960 bits and a square-free part of up to 320 bits: existing classical methods may take several years while quantum architectures need under an hour to under a day and about 1900 logical qubits. We have also probed heuristics that reduce the Toffoli and qubit count by about 40% and 50%, respectively.",
+      "title": "Improved quantum algorithm for factoring integers with Jacobi symbol",
+      "url": "http://arxiv.org/abs/2612.06046v1"
     },
     {
       "authors": [
-        "Grzegorz Lukasz Tatkowski",
-        "Matthew Dubiel",
-        "Matthew Ian Hollister",
-        "David Kendellen",
-        "Benjamin Alldritt",
-        "Yao Lu",
-        "Yannis Pandiscas",
-        "Benjamin Hansen",
-        "Akshay Murthy",
-        "Richard Stanek",
-        "Anna Grassellino",
-        "Sam Posen",
-        "Mark Fredric Rosa"
+        "Alexander Knapen",
+        "Yuewen Hou",
+        "Michael J. Keiser",
+        "Chad Rigetti",
+        "Gokul Subramanian Ravi"
       ],
-      "id": "7e0f787aad04e6d6",
+      "id": "8d053ef3fe135f9f",
       "matched_keywords": [
         "quantum computing",
-        "superconducting qubit"
+        "fault tolerance"
       ],
-      "published": "2026-12-02T17:30:54Z",
+      "published": "2026-12-03T15:40:43Z",
       "score": 6,
       "source": "arXiv",
-      "summary": "As efforts to realize large-scale fault-tolerant universal quantum computers continue, significant challenges are emerging pertaining to low temperature cryogenic infrastructure. In particular, the precooling of 3He/4He dilution refrigerators to liquid helium temperatures using present cryocooler technology appears increasingly unattractive at future superconducting qubit-based quantum data center scales. These limitations are examined here, and the use of widely demonstrated and commercially available helium cryogenic plant technology as an alternative to conventional cryocooler-based precooling is evaluated.",
-      "title": "Evaluation of Helium Cryogenic Plant Integration for Future Quantum Computing Data Centers: An Efficiency Analysis and Cost Assessment",
-      "url": "http://arxiv.org/abs/2612.04207v1"
+      "summary": "Fault-tolerant quantum computing (FTQC) requires fine-grained interaction between a classical host CPU and quantum controller to orchestrate real-time execution of complex programs over hundreds of thousands of qubits. In this regime, compilers and resource estimators have proven critical for uncovering optimizations and quantifying program execution costs. However, prior compilers focus on circuit optimization and scheduling, while it is unclear how best to lower circuits into an FTQC-tailored instruction set used by the classical host to drive execution on the quantum controller. Similarly, quantum resource estimation hinges on broad assumptions about logical cycle times without modeling the classical compute needed to meet these cycle times. To address these gaps, we introduce an open-source, end-to-end framework for compiling and simulating FTQC program execution. Our framework takes physical circuits describing fault-tolerant logical primitives and uses an LLVM-based compiler to lower them into executable RISC-V assembly with vector quantum instructions that directly encode the SIMD structure of FTQC primitives. Over several optimization passes, our compiler reduces program size up to 41$\\times$ relative to a scalar ISA encoding. Our simulator extends gem5's RISC-V CPU model and adds a parameterized quantum controller model to simulate the new quantum instructions and fine-grained host-controller interactions cycle by cycle. We perform extensive design space explorations (DSEs) over $>$30,000 simulations, reducing our vector architecture's execution time up to 5.47$\\times$ via iterative fine-tuning. The vector architecture speeds up execution by up to 128$\\times$ relative to a DSE-optimized scalar baseline. Overall, our framework enables low-cost DSE and compiler-architecture co-design, while our results position vectorization as a powerful enabler of scalable FTQC execution.",
+      "title": "Modeling the Classical Side of Fault Tolerance: Compilation and Cycle-Level Simulation for FTQC",
+      "url": "http://arxiv.org/abs/2612.05937v1"
     },
     {
       "authors": [
-        "Ximo Wang",
-        "Xi Zhao",
-        "Rui Li",
-        "Shikun Zhang",
-        "Zheng Qin",
-        "Kai Kang",
-        "Jianbo Sun",
-        "Yichi Zhang"
+        "Haoran Li",
+        "Chen Wang",
+        "Xuchuang Wang"
       ],
-      "id": "dd2f014e86012e45",
+      "id": "6ff009e4e7ced65f",
       "matched_keywords": [
         "quantum computing",
-        "quantum compiler"
+        "quantum algorithm"
       ],
-      "published": "2026-12-02T09:03:48Z",
+      "published": "2026-12-03T07:44:01Z",
       "score": 6,
       "source": "arXiv",
-      "summary": "Realizing large-scale fault-tolerant quantum computing hinges on quantum compilers to map abstract algorithms onto native physical hardware, yet existing compilation pipelines suffer from prohibitive compilation overheads, intricate hardware operations and degraded output fidelity, severely limiting their scalability. Choices made during gate decomposition and placement determine the routes and schedules available downstream. We represent a compiled program as a composition of maps between typed quantum-classical interfaces. Our categorical harness optimizes the composition against the task requirements and the physical cost of the complete program. Given a task specification and a realizable hardware platform, the harness rewrites the diagram, verifies the observables specified by the task and uses physical cost bounds to certify optimal end-to-end strategies. Across eleven neutral-atom pipelines, encoded quantum-memory and Steane benchmarks, nine variational applications and superconducting hardware, the harness improves on the corresponding host workflows, reducing native operation counts, depth, physical qubit occupancy and execution time while improving fidelity, logical readout accuracy and task acceptance. In four paired blocks on Haituo, the gate-minimum strategy used one-seventh as many native gates per shot as LightCone and reduced mean absolute energy error by 75.1%. Together, these results establish categorical diagram rewriting as a rigorous foundation for scalable, resource-efficient quantum compilation across near-term and fault-tolerant architectures.",
-      "title": "A categorical harness for simultaneous end-to-end compilation of variational quantum programs",
-      "url": "http://arxiv.org/abs/2612.03441v1"
+      "summary": "Best arm identification, also known as pure exploration, is a fundamental problem in the multi-armed bandit (MAB) model. The problem has received attention from the quantum computing perspective, and recent quantum algorithms have achieved $O(n/Δ_{[2]})$ query complexity for identifying the best arm with high constant probability. Here, and throughout, we use $Δ_{[2]}$ to denote the mean reward gap between the best and second-best arms. Despite the quadratic speed-up in query complexity, all of these algorithms require $Ω(\\log(1/Δ_{[2]}))$ or $Ω(\\log n)$ adaptive rounds that switch between quantum and classical computation. Motivated by the practical cost of adaptivity on quantum hardware, where each round incurs substantial resource overhead, we study quantum best arm identification with no or very limited adaptivity. On the lower bound side, we prove that any non-adaptive quantum algorithm must make $Ω(n\\log n)$ queries when $Δ_{[2]}=O(1)$, establishing a separation between adaptive and non-adaptive algorithms. To complement this lower bound, we present an algorithm that identifies the best arm with high constant probability using $O(n/Δ_{[2]})$ queries and only $\\ceil{\\logstar(n)}+1$ adaptive rounds. En route to the lower bound, we show that the instances and techniques used to prove adaptivity lower bounds for classical bandits, such as those of Agarwal et al. [COLT'17], do not extend to the quantum setting. As such, we adopt the polynomial method to prove our adaptivity lower bounds. To the best of our knowledge, this represents the first application of the polynomial method in this context, which may be of independent interest.",
+      "title": "Quantum Best Arm Identification with Limited Round of Adaptivity: Lower Bounds and Algorithms",
+      "url": "http://arxiv.org/abs/2612.05168v1"
     },
     {
       "authors": [
-        "Soumyadip Das",
-        "Mehul Pandita",
-        "Ugo Varetto",
-        "Jingbo B. Wang"
+        "Bryan Clark",
+        "Lucas K. Wagner",
+        "Brenda M. Rubenstein"
       ],
-      "id": "d1edb5d5010975e4",
+      "id": "79d48ac017562d45",
       "matched_keywords": [
-        "quantum algorithm",
+        "quantum computing",
+        "quantum algorithm"
+      ],
+      "published": "2026-12-03T01:25:37Z",
+      "score": 6,
+      "source": "arXiv",
+      "summary": "Machine learned interatomic potentials (MLIPs) are now accurate enough that their errors are often smaller than those of the density functional theory data used to train them. Further progress requires more accurate reference data, and quantum computers have been proposed as a source. We frame this proposal as an error budget: quantum data offer advantage for generating potentials only if their total error, including basis set, statistical, and hardware errors, is smaller than that of the best classical method affordable for the same system, and only if enough data can be produced. We review the main quantum algorithms and recent demonstrations of potentials trained on quantum data in this light. The machine learning side of the workflow is ready: sparse, noisy data combined with transfer learning yield usable potentials. The electronic structure side - quantum data produced by quantum hardware - is not yet competitive, since current hardware demonstrations treat systems that classical methods already solve virtually exactly, in basis sets too small to be useful at this time. Nevertheless, we write this commentary so that researchers can evaluate the use of quantum data for MLIPs as quantum hardware continues to improve, hopefully to the point of advantage.",
+      "title": "The Promise and Challenges of Quantum Computing Potential Energy Surfaces",
+      "url": "http://arxiv.org/abs/2612.04798v1"
+    },
+    {
+      "authors": [
+        "Salvatore F. E. Oliviero",
+        "Silvia Onofri",
+        "Vittorio Giovannetti"
+      ],
+      "id": "fbeb46cebe5406cc",
+      "matched_keywords": [
+        "quantum network",
         "verification"
       ],
-      "published": "2026-12-02T13:48:22Z",
+      "published": "2026-12-03T11:44:17Z",
       "score": 5,
       "source": "arXiv",
-      "summary": "Carleman linearization turns a quadratic differential equation into a linear system on tensor powers of the state. An open problem is to simulate this lift with a cost that does not grow explicitly with the evolution time when the lifted generator is non-normal and need not be dissipative. We resolve it for unforced, time-independent systems by writing the lifted evolution as a contour integral of resolvents. The resolvent of the truncated lift terminates exactly, which bounds its norm without diagonalization, certifies the contour error of the non-normal lift, and writes the physical output as a finite sum over merge histories. From this we prove the end-to- end cost of the black-box route, which inverts the lift by quantum singular value transformation, including its regime without explicit time dependence. We show that Carleman truncation is the Taylor polynomial of the solution in its amplitude, and certify a truncation order valid for all times even when the lift is not dissipative and existing sufficient conditions fail; part of this certificate is a computer-assisted verification. A second, node-coherent construction never inverts the lift and so avoids its stiffness. Both constructions are compiled and verified by simulation. We make no claim of advantage over classical simulation.",
-      "title": "Contour-Integral Quantum Algorithm for Nonlinear Dynamics",
-      "url": "http://arxiv.org/abs/2612.03850v1"
+      "summary": "Quantum networks can connect users without direct links by distributing entanglement through intermediate nodes. These nodes, however, may learn the intended destination when a connection is requested. Here we introduce a quantum-private-query protocol that establishes Bell pairs with a chosen client through an untrusted router or repeater while making attempts to learn the destination detectable. The protocol uses two plain queries and one superposed query in a secret order, testing one plain reply and retaining the other as output. We show that, for each destination, the probability of accepting Bell pairs that fail an ideal-state test is at most three times the rejection probability. For a uniformly chosen destination, we also bound the acceptance-weighted trace distance between the accepted destination--node state and a destination-independent product state by $O(\\varepsilon^{1/4})$, where $\\varepsilon$ is the overall rejection probability. Both guarantees hold against arbitrary coherent attacks across the three calls with trusted endpoints and destination-private classical verification.",
+      "title": "Quantum Private Queries in Entanglement Routing Protocols",
+      "url": "http://arxiv.org/abs/2612.05522v1"
     },
     {
       "authors": [
-        "Yuya O. Nakagawa",
-        "Soichiro Nishio",
-        "Wataru Mizukami"
+        "Alper Cakan",
+        "Dakshita Khurana",
+        "Kabir Tomer"
       ],
-      "id": "726736b6e8e876ee",
-      "matched_keywords": [
-        "quantum computing"
-      ],
-      "published": "2026-12-02T13:16:18Z",
-      "score": 3,
-      "source": "arXiv",
-      "summary": "Quantum-selected configuration interaction (QSCI) is a promising method for applying noisy intermediate-scale quantum and early fault-tolerant quantum computing devices to quantum chemistry, but its accuracy on near-term hardware is often limited by noise, finite sampling, and the lack of clear guidelines for choosing effective input states. In this study, we propose QSCI-seeded DMRG, which uses a superposition of a random matrix product state and the QSCI wave function as the initial state of the density matrix renormalization group (DMRG), a powerful classical method for quantum chemistry. We evaluate the proposed method for polycyclic aromatic hydrocarbons and transition-metal complexes with 20 to 34 spatial orbitals, using classical selected configuration interaction wave functions and QSCI wave functions with classically simulated sampling. We show that the proposed method can improve convergence by avoiding spin contamination, which can occur with random initial states, and can also achieve slightly lower variational energies than with an initial state based only on orbital occupation numbers. We also demonstrate a workflow that applies $N$-electron valence state second-order perturbation theory to QSCI-seeded DMRG. Our results suggest a promising quantum-classical hybrid strategy that combines near-term quantum devices with established classical methods such as DMRG and subsequent perturbation theory.",
-      "title": "QSCI-Seeded DMRG: Initializing Density Matrix Renormalization Group Calculations with Quantum-Selected Configuration Interaction Wave Functions",
-      "url": "http://arxiv.org/abs/2612.03802v1"
-    },
-    {
-      "authors": [
-        "Yinjia Chen",
-        "Qiang Shi"
-      ],
-      "id": "19bf347a73f3f25f",
-      "matched_keywords": [
-        "superconducting qubit"
-      ],
-      "published": "2026-12-02T12:34:19Z",
-      "score": 3,
-      "source": "arXiv",
-      "summary": "Low-frequency longitudinal fluctuations in superconducting qubits often combine a broadband Gaussian 1/f background with strongly coupled discrete two-level fluctuators generating non-Gaussian random telegraph noise (RTN). We develop a deterministic, non-perturbative matrix product state framework coupling hierarchical equations of motion (HEOM) for the 1/f background to a configuration-resolved stochastic Liouville equation (SLE) for RTN (HEOM-SLE), and extend it to a deterministic randomized benchmarking protocol (RB-HEOM) that computes sequence-averaged Clifford fidelities directly. Comparing composite 1/f+RTN environments against spectrally matched Gaussian Ornstein-Uhlenbeck (1/f+OU) benchmarks reveals that two-point spectral matching and separate-channel approximations fail in a strongly protocol-dependent manner under finite-duration pulses. In single-axis CPMG dynamical decoupling, full-channel Pauli transfer matrix (PTM) diagnostics show that RTN enhances coherent axis-tilt errors whereas matched OU induces stronger residual infidelity, yielding a negative non-Gaussian infidelity shift that is strongly suppressed by XY4 and reverses sign in the diagonal PTM elements at strong coupling. Conversely, under identical noise parameters, PhasedXZ Clifford RB exhibits a positive non-Gaussian infidelity shift: RB-HEOM closely matches the analytical Gaussian determinant benchmark of Brillant et al. [Phys. Rev. Lett. 135, 070601 (2025)] for 1/f+OU while revealing clear non-Gaussian deviations for 1/f+RTN. Resetting auxiliary density operators at each layer boundary suppresses this non-Gaussian contrast and eliminates non-exponential decay curvature, showing that cross-gate bath memory governs non-Gaussian error accumulation in randomized circuits.",
-      "title": "Hierarchical Equations of Motion for Single-Qubit Fixed and Randomized Superconducting Circuits under Composite $1/f$ and Random Telegraph Noise",
-      "url": "http://arxiv.org/abs/2612.03743v1"
-    },
-    {
-      "authors": [
-        "Ryosuke Kimura",
-        "Kosuke Mitarai"
-      ],
-      "id": "165478eed74e3c33",
+      "id": "ae7f59853522c9b3",
       "matched_keywords": [
         "quantum algorithm"
       ],
-      "published": "2026-12-02T09:10:57Z",
+      "published": "2026-12-03T18:16:50Z",
       "score": 3,
       "source": "arXiv",
-      "summary": "Quantum phase estimation (QPE) is a cornerstone of quantum algorithms designed to estimate the eigenvalues of a unitary operator. Parallelization over entangled copies of the input state has attracted attention as a way to reduce the circuit depth without increasing the total number of queries; for QPE, however, such strategies have been known to work only when the input state is an eigenstate, and their applicability to general input states has remained unclear. In this work, we focus on ground-state energy estimation: we identify the conditions under which parallelization can reduce the circuit depth without increasing the total number of queries and propose a parallel QPE algorithm adapted to them. First, by analyzing the quantum Fisher information of a broad class of single-layer parallel circuits, we show that, when the occupied energies and overlaps are unknown, Heisenberg scaling with respect to the number of copies can be achieved only below a threshold set by the ground-state overlap of the input state; in contrast, when the relative energy gaps are known, it can be achieved without such a threshold. Second, motivated by this observation, we propose a parallel QPE algorithm for input states supported on two energy levels, for which the relative phase is determined by a single energy gap: it first estimates this gap and then probes the parallel copies at a time when the two components align in phase, so that the input state effectively behaves as an eigenstate. We prove that the algorithm achieves near-Heisenberg scaling in the total Hamiltonian-evolution time at fixed confidence, even when the input state is not close to the ground state, while the circuit depth remains on the order of the inverse energy gap, growing only logarithmically with the inverse target precision. We further show that these guarantees persist under a small residual overlap with additional eigenstates.",
-      "title": "Parallel quantum phase estimation for non-eigenstate input states",
-      "url": "http://arxiv.org/abs/2612.03449v1"
+      "summary": "We prove that public-key encryption (PKE) with classical keys cannot exist in the quantum-accessible random oracle model (QROM), even with imperfect correctness, even if all algorithms make quantum queries and ciphertexts are quantum. Prior barriers to PKE in the QROM either only applied to restricted settings where certain honest parties make classical queries, or only applied to schemes with perfect correctness, leaving open the possibility of realizing PKE with (even negligible) correctness errors in the QROM. We rule out this possibility. To prove this impossibility, we establish a stronger version of the Aaronson-Ambainis (AA) simulation conjecture. The AA conjecture, recently proved by Turturean (2026), implies that the acceptance probability of a $q$-query quantum algorithm can be estimated to within additive error $\\varepsilon$ on all but a $δ$ fraction of inputs, by a simulator that classically queries $\\mathsf{poly}(q,1/\\varepsilon,1/δ)$ bits of the input. We improve the simulator's query bound to $\\mathsf{poly}(q,1/\\varepsilon,\\log(1/δ))$ while preserving the same approximation guarantee. We obtain this improvement by proving the strong query-weight conjecture of Blanc, Docter, Strassle, and Tan (FOCS 2026), who showed that their conjecture implies this bound.",
+      "title": "Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem",
+      "url": "http://arxiv.org/abs/2612.06198v1"
     },
     {
       "authors": [
-        "Md. Osama Ali",
-        "Adithya A. Vasista",
-        "Krish Patel",
-        "Siddhant Kedia",
-        "Ritajit Majumdar",
-        "Joana Fraxanet Morales",
-        "Pedro Rivero",
-        "Gargi Alavani Prabhu",
-        "Enrique Rico",
-        "Rudranil Basu",
-        "Indrakshi Raychowdhury"
+        "Peixue Wu"
       ],
-      "id": "2040a0e09eec08fc",
+      "id": "87797a62bdc20b2d",
       "matched_keywords": [
-        "superconducting qubit"
+        "error correction"
       ],
-      "published": "2026-12-02T05:31:51Z",
+      "published": "2026-12-03T17:34:08Z",
       "score": 3,
       "source": "arXiv",
-      "summary": "We study the real-time dynamics of a pure $(2+1)$-dimensional $\\mathbb Z_2$ gauge theory on an 80-site square lattice using 63 superconducting qubits on an IBM quantum processing unit (QPU). The direct lattice contains 142 gauge links, while an exact solution of Gauss's law leaves 63 independent plaquette variables to be represented by the qubit register. Using the measured flux profiles, we demonstrate in our QPU experiment a finite-time crossover in string persistence between magnetic-to-electric coupling ratios $K/Γ=1$ and 2. Across this interval, the time-averaged loss of central flux overtakes the independent-spin value, while the contrast with the surrounding flux decreases. The scan over nine magnetic couplings connects the persistent string at weak coupling with its oscillatory relaxation at stronger coupling. The lower electric cost of bending a string helps explain its response relative to the surrounding bulk. In the loop quench, we find that the elementary-loop occupation reaches its first maximum before the total flux, revealing a change in the arrangement of flux as the electric energy continues to grow. We also study coupling ramps, for which the QPU measurements resolve the early central-link dynamics and matrix product states characterize the transverse broadening. To reconstruct these observables, we use depth-matched reference circuits and symmetry pooling to mitigate errors in two-spin and four-spin correlators. Comparisons with Pauli propagation and tensor networks connect the measurements to the dynamics of an extended gauge field.",
-      "title": "Observing Loop dynamics and a crossover in string persistence in $2+1$dimensional 80-site $\\mathbb Z_2$ gauge theory",
-      "url": "http://arxiv.org/abs/2612.03193v1"
+      "summary": "Entangled inputs can increase the rate of classical communication over a quantum channel, but the deterministic examples known so far require enormous systems. We propose a new construction based on quantum error correction codes. The input is tested via a quantum code, sent through a mixture of unitary errors, and replaced by the maximally mixed state if the test fails. The minimum output entropy of this channel is not additive when the errors are approximately distinguishable on every codeword and the rate of the code is far beyond the quantum Hamming bound, and we express this balance relation by an inequality involving code rate and correctability. As an example, we present a stabilizer code with five checks on 50 qubits and $2^{17}$ deterministic unitary errors that satisfy this inequality, thereby establishing a deterministic construction on a 50-qubit system, significantly improving the previously established system size.",
+      "title": "Constructive examples of superadditivity of classical communication via quantum error correcting codes",
+      "url": "http://arxiv.org/abs/2612.06131v1"
     },
     {
       "authors": [
-        "Sheng-Chieh Tseng",
-        "Samuel Yen-Chi Chen",
-        "Ying-Jer Kao"
+        "Agustin Valdes Martinez",
+        "Kyle DeBry",
+        "Alexandra Plocki",
+        "Robert McConnell",
+        "Colin D. Bruzewicz",
+        "John Chiaverini",
+        "Isaac L. Chuang"
       ],
-      "id": "fe9365b7e7ca4a64",
+      "id": "f8f0712f5a61c739",
       "matched_keywords": [
-        "quantum algorithm"
+        "trapped ion"
       ],
-      "published": "2026-12-02T02:02:24Z",
+      "published": "2026-12-03T16:41:42Z",
       "score": 3,
       "source": "arXiv",
-      "summary": "Variational quantum algorithms (VQAs) provide a promising route for leveraging noisy intermediate-scale quantum (NISQ) devices and quantum simulators in machine learning. In this work, we propose an end-to-end hybrid quantum--classical reinforcement learning (RL) architecture in which a variational quantum circuit (VQC) replaces the conventional deep neural network feature extractor. Using amplitude embedding, we encode a structured partial observation vector (151 features, zero-padded to 256 dimensions) into an 8-qubit quantum state and integrate the resulting quantum representation into the Proximal Policy Optimization (PPO) framework for stable policy updates. Experiments on MiniGrid demonstrate that the proposed hybrid PPO agent trains faster and more stably than hybrid baselines built on Advantage Actor--Critic (A2C) and Double Deep Q-Network (DDQN) under a shared 50{,}000-episode budget. On MiniGrid 5 by 5 Empty, PPO reaches the theoretical optimal-return level at approximately 20{,}000 episodes and surpasses the best performance of A2C and DDQN within fewer than 10{,}000 episodes, whereas A2C remains below the optimal level at 50{,}000 episodes and DDQN fails to reach the optimum and exhibits late-stage performance degradation within the same 50{,}000-episode budget. We further observe favorable trainable-parameter efficiency in noiseless simulation: the VQC-based agent, with 303 total trainable parameters (80 quantum; 223 classical), achieves performance comparable to classical baselines requiring on the order of 1000 parameters.",
-      "title": "Hybrid Quantum--Classical Proximal Policy Optimization with Variational Quantum Circuits",
-      "url": "http://arxiv.org/abs/2612.02991v1"
+      "summary": "Multi-level entangling gates, which entangle large manifolds of internal states of trapped ions, are an emerging tool for increasing the performance of a quantum system without increasing the number of ions. However, these gates are especially sensitive to breakdown of the Lamb-Dicke approximation, exhibiting large infidelities even in the absence of experimental noise. In this work, we present an efficient, fifth-order Magnus expansion scheme that finds pulse sequences minimizing this infidelity. We provide numerical results showing a two-order-of-magnitude infidelity reduction for certain multi-level gates. We also experimentally verify these pulse sequences in single-ion experiments, showing that the phase-space trajectories of three internal states can be made insensitive to out-of-Lamb-Dicke effects. These results establish our pulse shaping scheme as a practical route to suppressing these errors in multi-level trapped-ion gates.",
+      "title": "An Out-of-Lamb-Dicke Optimization Scheme for Multi-Level Trapped-Ion Gates",
+      "url": "http://arxiv.org/abs/2612.06039v1"
     },
     {
       "authors": [
-        "Christina Wicker",
-        "Nolan Bitner",
-        "Benedikt Tissot",
-        "Guodong Bian",
-        "Jonghoon Ahn",
-        "Benjamin Pingault",
-        "Adam Gali",
-        "Guido Burkard",
-        "F. Joseph Heremans",
-        "David D. Awschalom"
+        "Cheng-Cheng Yu",
+        "Zi-Han Chen",
+        "Ming-Cheng Chen",
+        "Chen Zhao"
       ],
-      "id": "091aed2b3b869fc7",
+      "id": "6aa7769da41b336b",
       "matched_keywords": [
-        "quantum network"
+        "logical qubit"
       ],
-      "published": "2026-12-01T19:41:52Z",
+      "published": "2026-12-03T16:03:59Z",
       "score": 3,
       "source": "arXiv",
-      "summary": "The substitutional vanadium (V4+) defect in silicon carbide has recently attracted significant attention as a promising spin-photon interface for quantum networking due to its bright telecom wavelength emission and long-lived spin states. Understanding this defect's response to strain is crucial to enable effective use in quantum technologies, both to compensate for the effects of residual strain and as a mechanism to modify spin and optical properties. Here, we apply controlled, variable strain to V4+ defects in 4H and 6H silicon carbide and observe orbital energy shifts and modified selection rules in agreement with recent theoretical predictions. We quantify these effects and find that multiple inequivalent lattice sites of V4+:SiC possess large strain-orbit couplings in the range of 1-3 PHz/strain. Furthermore, analysis of the ground state Hamiltonian indicates these large strain-orbit couplings will likely produce spin-strain couplings on the order of 100 THz/strain, comparable with the highest previously known strain susceptibilities for any optically active spin defect, and 3-4 orders of magnitude stronger than previously studied defects in silicon carbide. Spin-strain couplings of this magnitude indicate that V4+:SiC is a strong candidate for implementing efficient, coherent coupling between optically active spin defects and microwave frequency phonons.",
-      "title": "Strain susceptibility of vanadium in silicon carbide",
-      "url": "http://arxiv.org/abs/2612.02669v1"
+      "summary": "High-rate quantum error-correcting codes offer a promising path to low-overhead fault-tolerant quantum computation. Logical memories and Clifford operations on such codes are now well developed, yet preparing magic states on them remains costly. In this work, we achieve resource-efficient magic state cultivation on bicycle chain codes, a family of high-rate self-dual quantum low-density parity-check codes with transversal global Clifford gates. We cultivate $|T\\rangle$ states on Steane codes and load them into a bicycle chain code via direct, measurement-based code switching. A global double check, followed by a second code switch into a higher-distance code, further boosts the fidelity. Under circuit-level depolarizing noise at $p = 0.1\\%$, a single switch with soft-output postselection on the $[[42,6,6]]$ code achieves a per-$T$-state error rate of $4.3\\times10^{-7}$, supporting megaquop-scale computation. A two-switch route through the $[[70,10,6]]$ code into the $[[130,10,10]]$ code reaches $5.9\\times10^{-10}$, supporting gigaquop-scale computation. Our protocol reduces the space-time volume per magic state by factors of $3.0$ to $31$ (megaquop) and $1.7$ to $42$ (gigaquop) relative to previous cultivation protocols. Moreover, through selective loading or a batched code switch without extra data qubits, our protocol prepares resource states for addressable logical $T$ and $S$ gates on arbitrary subsets of logical qubits. Together, these results establish a new paradigm for low-overhead, addressable magic-state preparation on high-rate codes.",
+      "title": "Efficient and Addressable Magic State Cultivation on High-Rate Codes",
+      "url": "http://arxiv.org/abs/2612.05984v1"
     },
     {
       "authors": [
-        "Devroop Kar",
-        "Ryan Vogt",
-        "Travis Desell"
+        "Marco Mordacci",
+        "Michele Amoretti"
       ],
-      "id": "40933446784147e3",
+      "id": "d863305c8f1c32c5",
       "matched_keywords": [
         "quantum architecture"
       ],
-      "published": "2026-12-01T19:22:07Z",
+      "published": "2026-12-03T15:57:12Z",
       "score": 3,
       "source": "arXiv",
-      "summary": "Evolutionary quantum architecture search can discover compact variational circuits, but its performance depends on how circuits are trained and how crossover and mutation generate new candidates. We extend simplex hyperparameter optimization (SHO) in EXAQC to evolve the settings that govern quantum circuit search alongside the circuits and their training hyperparameters. In island populations, SHO uses settings from donor genomes to propose crossover rates, mutation counts, and selection weights for eight mutation operators. Each proposal governs how the next circuit is generated. Drawing donors from the target island allows different operator settings to be explored in parallel. We evaluate SHO on four UCI classification datasets and five reinforcement learning environments. In classification, after 2,000 genome evaluations, SHO reduces mean final loss by 20% on Iris and 48% on Wine relative to fixed island settings. In reinforcement learning, after 10,000 evaluations, CartPole reaches a return of 500 in every run, and Walker2d achieves a mean weighted return of $1069 \\pm 294$ across island topologies. Learning rates change most consistently across tasks, while crossover and mutation settings generally stay near their initial values. The results show which settings change when SHO uses fitness to guide updates and how islands can adapt the rules they use to generate new circuits.",
-      "title": "Self-tuning Evolutionary Search in Quantum Circuits for Classification and Continuous Control",
-      "url": "http://arxiv.org/abs/2612.02645v1"
+      "summary": "In this work, a quantum architecture search framework for approximate quantum state preparation (QSP) is proposed. QSP is a challenging task, since the search space grows exponentially with the number of qubits, making the identification of the optimal circuit non-trivial. To address this problem, curriculum learning and reinforcement learning are employed through an agent based on proximal policy optimization and an actor-critic architecture. The objective of the agent is to identify an approximation of $10^{-2}$ of the target state while simultaneously minimizing the number of gates used. At each step, the agent appends a new gate to the circuit and recomputes the fidelity between the approximated state and the target state. Various experiments were conducted on predefined quantum states, specifically W and Dicke$_2$ states, and on randomly generated states.",
+      "title": "Curriculum Learning-Based Agent for Approximate Quantum State Preparation",
+      "url": "http://arxiv.org/abs/2612.05973v1"
+    },
+    {
+      "authors": [
+        "Melvina Quartey",
+        "Oskari Kerppo",
+        "Ossi Niemimäki",
+        "William Steadman",
+        "Lucy T. Zhang",
+        "Valtteri Lahtinen"
+      ],
+      "id": "095f834ccd147bfb",
+      "matched_keywords": [
+        "quantum algorithm"
+      ],
+      "published": "2026-12-03T14:33:49Z",
+      "score": 3,
+      "source": "arXiv",
+      "summary": "Quantum algorithms for computational fluid dynamics can encode a lattice field in a number of qubits logarithmic in the number of sites, but reading out the full field requires a number of measurements that grows exponentially with the size of the register. We avoid this bottleneck by measuring a global observable, the acoustic energy, which in the quantum one-step simplified lattice Boltzmann method (QOSSLBM) is diagonal in the computational basis and can be estimated from post-selected shots. We derive the shot-noise variance of the estimator, implement multistep evolution with dynamic circuits, and run the pipeline on noiseless simulators and on IBM Heron processor, IQM Emerald, and Quantinuum System Model H2 hardware for two-dimensional lattices of up to $64\\times64$ sites. In the absence of hardware noise, the variance model predicts the spread of the estimate to $0.3\\%$. For a single-site initial pulse, the shot cost is independent of lattice size, while the two-qubit gate count grows only logarithmically with the number of sites. On hardware, every noisy backend underestimates the energy, in the direction of the fully depolarized state. The bias ranges from $-1.4\\%$ on the smallest lattice to $-33\\%$ at the larger lattices across trapped-ion and superconducting processors. Dynamic circuits advance the state, and we demonstrate this for up to three time steps, but post-selection significantly raises the shots needed for a fixed accuracy between one and three steps.",
+      "title": "Quantum Hardware Measurement Experiments for the Lattice Boltzmann Method",
+      "url": "http://arxiv.org/abs/2612.05814v1"
+    },
+    {
+      "authors": [
+        "Shuyuan Yang",
+        "Jinchuan Hou",
+        "Kan He"
+      ],
+      "id": "19591624d585a9f7",
+      "matched_keywords": [
+        "quantum network"
+      ],
+      "published": "2026-12-03T12:37:27Z",
+      "score": 3,
+      "source": "arXiv",
+      "summary": "We study a specified family of Bell functionals in quantum networks based on the commuting von Neumann algebra model. We establish three classes of algebra models for quantum networks by considering algebraic configurations, source supports, full complementary ports. For standard full-port two-source chains, maximal violation on every global normal state is equivalent to strong stability of both observable factors on extreme parties. For standard full-port star networks, maximal violation in the above equivalence is restricted on all normal source-product states. For general networks, we prove a blockwise equivalence for aggregate measurements and sufficient placement conditions for fully local measurements. We also quantify the effect of restricted hub access. We further describe the set of optimized values over normal states, obtain sharp bounds when selected parties are abelian or decoupled from the unselected parties, relate a constant optimized value to weakly or strongly convergent network correlation operators, and show that such a sequence above the threshold $2^{(h-1)/(2h)}$ excludes abelian and type~I factor blocks. In QFT, two independent massive free scalar fields in their vacuum representations provide a concrete realization using complementary wedge algebras.",
+      "title": "Bell inequalities in quantum networks for commuting von Neumann algebras: models, maximal violation, and applications into QFT",
+      "url": "http://arxiv.org/abs/2612.05592v1"
     }
   ]
 }
