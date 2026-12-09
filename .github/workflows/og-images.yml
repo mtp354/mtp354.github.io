@@ -13,12 +13,17 @@ on:
       - '.github/workflows/og-images.yml'
       - 'projects/og-images/**'
   workflow_dispatch:
+    inputs:
+      publish:
+        description: Commit and push generated changes
+        type: boolean
+        default: true
 
 permissions:
   contents: write
 
 concurrency:
-  group: generated-content-${{ github.ref }}
+  group: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish && github.workflow || 'generated-content' }}-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -26,13 +31,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           ref: ${{ github.ref_name }}
           fetch-depth: 0
+          persist-credentials: ${{ github.event_name != 'workflow_dispatch' || inputs.publish }}
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
@@ -43,6 +49,7 @@ jobs:
         run: python projects/og-images/generate.py
 
       - name: Commit changes
+        if: github.event_name != 'workflow_dispatch' || inputs.publish
         env:
           TARGET_BRANCH: ${{ github.ref_name }}
         run: |

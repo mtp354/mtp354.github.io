@@ -2,6 +2,14 @@ name: Personal Radar - Weekly Monday Digest
 
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: Verify GA4 and SMTP without sending, or send the digest
+        type: choice
+        options:
+          - verify
+          - send
+        default: verify
   schedule:
     # Dual UTC triggers with ET gate in script to remain DST-safe.
     - cron: "0 12 * * 1"
@@ -22,11 +30,12 @@ jobs:
         working-directory: projects/quantum-radar
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           ref: ${{ github.ref_name }}
+          persist-credentials: false
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: "pip"
@@ -39,9 +48,11 @@ jobs:
         run: python -m unittest discover -s tests -q
 
       - name: Privacy guardrail for Applicant directory
+        id: privacy
         run: python scripts/check_applicant_privacy.py
 
       - name: Select top opportunities
+        if: github.event_name != 'workflow_dispatch' || inputs.mode == 'send'
         id: select
         run: python scripts/personal_select_top2.py --enforce-time-gate --event-name "${{ github.event_name }}"
 
@@ -54,12 +65,21 @@ jobs:
         run: python scripts/personal_recommend_docs.py
 
       - name: Fetch website analytics
-        if: steps.select.outputs.run_pipeline == 'true'
+        if: steps.select.outputs.run_pipeline == 'true' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'verify')
         env:
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID || vars.GA4_PROPERTY_ID }}
           GA4_SERVICE_ACCOUNT_JSON: ${{ secrets.GA4_SERVICE_ACCOUNT_JSON }}
           GA4_ANALYTICS_DAYS: "7"
-        run: python scripts/personal_send_email.py --analytics-only
+        run: python scripts/personal_send_email.py "${{ inputs.mode == 'verify' && '--check-analytics' || '--analytics-only' }}"
+
+      - name: Check SMTP authentication without sending
+        if: ${{ !cancelled() && steps.privacy.outcome == 'success' && github.event_name == 'workflow_dispatch' && inputs.mode == 'verify' }}
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+        run: python scripts/personal_send_email.py --check-smtp
 
       - name: Email personal digest
         if: steps.select.outputs.run_pipeline == 'true'
@@ -73,15 +93,3 @@ jobs:
           PERSONAL_REPORT_REPLY_TO: ${{ secrets.PERSONAL_REPORT_REPLY_TO }}
           PERSONAL_REPORT_SUBJECT_PREFIX: Personal Radar Weekly
         run: python scripts/personal_send_email.py
-
-      - name: Upload digest artifacts
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: personal-radar-digest
-          path: |
-            projects/quantum-radar/state/personal_radar_selected.json
-            projects/quantum-radar/state/personal_radar_enriched.json
-            projects/quantum-radar/state/personal_radar_digest.json
-            projects/quantum-radar/reports/personal-radar
-          if-no-files-found: warn

@@ -156,28 +156,32 @@ def _run_ga4_report(session: Any, property_id: str, body: dict[str, Any]) -> dic
     return response.json()
 
 
-def _analytics_unavailable(reason: str) -> str:
-    warning = reason.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
-    print(f"::warning title=Website Analytics::{warning}")
+def _analytics_unavailable(reason: str, *, required: bool) -> str:
+    message = reason.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+    if required:
+        print(f"::error title=Website Analytics::{message}")
+        raise SystemExit(1)
+    print(f"::warning title=Website Analytics::{message}")
     return f"Website Analytics\n{reason}"
 
 
-def _build_analytics_section() -> str:
+def _build_analytics_section(*, required: bool = False) -> str:
     try:
         property_id = _ga4_property_id(os.getenv("GA4_PROPERTY_ID", ""))
         days = _analytics_days()
     except ValueError as exc:
-        return _analytics_unavailable(str(exc))
+        return _analytics_unavailable(str(exc), required=required)
     credentials_json = os.getenv("GA4_SERVICE_ACCOUNT_JSON", "").strip()
     if not property_id or not credentials_json:
         return _analytics_unavailable(
             "Not configured. Add GA4_PROPERTY_ID and GA4_SERVICE_ACCOUNT_JSON "
-            "repository secrets to include Google Analytics metrics."
+            "repository secrets to include Google Analytics metrics.",
+            required=required,
         )
 
     session, error = _ga4_session(credentials_json)
     if error:
-        return _analytics_unavailable(f"Could not fetch GA4 metrics: {error}")
+        return _analytics_unavailable(f"Could not fetch GA4 metrics: {error}", required=required)
 
     date_range = {"startDate": f"{days}daysAgo", "endDate": "yesterday"}
     try:
@@ -210,7 +214,8 @@ def _build_analytics_section() -> str:
         return _analytics_unavailable(
             f"Could not fetch GA4 metrics ({type(exc).__name__}). "
             "Check the numeric property ID, enable the Google Analytics Data API, "
-            "and grant the service account Viewer access to the GA4 property."
+            "and grant the service account Viewer access to the GA4 property.",
+            required=required,
         )
     finally:
         session.close()
@@ -255,12 +260,14 @@ def _connect_smtp(host: str, port: int, username: str, password: str) -> smtplib
     context = ssl.create_default_context()
     for attempt in range(1, 4):
         smtp = None
+        stage = "TLS setup"
         try:
             if port == 465:
                 smtp = smtplib.SMTP_SSL(host, port, timeout=30, context=context)
             else:
                 smtp = smtplib.SMTP(host, port, timeout=30)
                 smtp.starttls(context=context)
+            stage = "authentication"
             smtp.login(username, password)
             return smtp
         except (smtplib.SMTPException, OSError) as exc:
@@ -271,6 +278,10 @@ def _connect_smtp(host: str, port: int, username: str, password: str) -> smtplib
                 or not isinstance(exc, smtplib.SMTPException)
             )
             if not retryable or attempt == 3:
+                print(
+                    f"::error title=SMTP::SMTP {stage} failed ({type(exc).__name__}). "
+                    "Check the provider's SMTP settings and authentication logs."
+                )
                 raise
             print(f"::warning::SMTP connection interrupted before sending; retrying ({attempt}/3).")
             time.sleep(attempt * 2)
@@ -279,8 +290,15 @@ def _connect_smtp(host: str, port: int, username: str, password: str) -> smtplib
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--analytics-only", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--analytics-only", action="store_true")
+    mode.add_argument("--check-analytics", action="store_true")
+    mode.add_argument("--check-smtp", action="store_true")
     args = parser.parse_args()
+    if args.check_analytics:
+        _build_analytics_section(required=True)
+        print("Google Analytics Data API check passed.")
+        return 0
     if args.analytics_only:
         write_text(ANALYTICS_REPORT, _build_analytics_section() + "\n")
         print("Website analytics report saved for the digest.")
@@ -290,6 +308,11 @@ def main() -> int:
     smtp_port = _smtp_port()
     smtp_username = _required_env("SMTP_USERNAME")
     smtp_password = _required_env("SMTP_PASSWORD")
+    if args.check_smtp:
+        _connect_smtp(smtp_host, smtp_port, smtp_username, smtp_password).close()
+        print("SMTP authentication check passed; no email sent.")
+        return 0
+
     to_email = _required_env("PERSONAL_REPORT_TO_EMAIL")
     from_email = _required_env("PERSONAL_REPORT_FROM_EMAIL")
     reply_to = os.getenv("PERSONAL_REPORT_REPLY_TO", "").strip()

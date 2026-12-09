@@ -92,6 +92,18 @@ class AnalyticsTests(unittest.TestCase):
                         self.assertEqual(email.main(), 0)
             self.assertIn("Not configured", path.read_text())
 
+    @patch.dict(os.environ, {"GA4_PROPERTY_ID": "123", "GA4_SERVICE_ACCOUNT_JSON": "{}"}, clear=True)
+    def test_analytics_check_fails_on_api_error_without_writing_a_report(self) -> None:
+        with patch.object(sys, "argv", ["personal_send_email.py", "--check-analytics"]):
+            with patch.object(email, "_ga4_session", return_value=(MagicMock(), "")):
+                with patch.object(email, "_run_ga4_report", side_effect=HTTPError("forbidden")):
+                    with patch.object(email, "write_text") as write, redirect_stdout(StringIO()) as output:
+                        with self.assertRaises(SystemExit) as exc:
+                            email.main()
+        self.assertEqual(exc.exception.code, 1)
+        self.assertIn("::error title=Website Analytics", output.getvalue())
+        write.assert_not_called()
+
 
 class SMTPTests(unittest.TestCase):
     @patch.object(email.time, "sleep")
@@ -121,8 +133,9 @@ class SMTPTests(unittest.TestCase):
     @patch.object(email.smtplib, "SMTP")
     def test_authentication_errors_are_not_retried(self, factory: MagicMock, sleep: MagicMock) -> None:
         factory.return_value.login.side_effect = smtplib.SMTPAuthenticationError(535, b"invalid")
-        with self.assertRaises(smtplib.SMTPAuthenticationError):
+        with redirect_stdout(StringIO()) as output, self.assertRaises(smtplib.SMTPAuthenticationError):
             email._connect_smtp("smtp.example.com", 587, "user", "password")
+        self.assertIn("SMTP authentication failed", output.getvalue())
         self.assertEqual(factory.call_count, 1)
         factory.return_value.close.assert_called_once()
         sleep.assert_not_called()
@@ -142,6 +155,20 @@ class SMTPTests(unittest.TestCase):
             with self.subTest(raw=raw), patch.dict(os.environ, {"SMTP_PORT": raw}):
                 with self.assertRaises(SystemExit):
                     email._smtp_port()
+
+    @patch.dict(os.environ, {
+        "SMTP_HOST": "smtp.example.com", "SMTP_USERNAME": "user", "SMTP_PASSWORD": "password",
+    }, clear=True)
+    @patch.object(email.smtplib, "SMTP")
+    def test_smtp_check_authenticates_without_loading_or_sending_digest(self, factory: MagicMock) -> None:
+        with patch.object(sys, "argv", ["personal_send_email.py", "--check-smtp"]):
+            with patch.object(email, "_load_digest") as load_digest, redirect_stdout(StringIO()):
+                self.assertEqual(email.main(), 0)
+        smtp = factory.return_value
+        smtp.login.assert_called_once_with("user", "password")
+        smtp.close.assert_called_once()
+        load_digest.assert_not_called()
+        smtp.send_message.assert_not_called()
 
     def test_send_failure_is_not_retried_and_uses_saved_analytics(self) -> None:
         env = {name: "value" for name in (

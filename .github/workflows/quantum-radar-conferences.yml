@@ -2,6 +2,11 @@ name: Quantum Radar — Conferences
 
 on:
   workflow_dispatch:
+    inputs:
+      publish:
+        description: Commit and push generated changes
+        type: boolean
+        default: true
   schedule:
     - cron: "47 12 */3 * *"
 
@@ -9,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: generated-content-${{ github.ref }}
+  group: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish && github.workflow || 'generated-content' }}-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -19,12 +24,13 @@ jobs:
       run:
         working-directory: projects/quantum-radar
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           ref: ${{ github.ref_name }}
           fetch-depth: 0
+          persist-credentials: ${{ github.event_name != 'workflow_dispatch' || inputs.publish }}
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: "pip"
@@ -37,6 +43,7 @@ jobs:
         run: python scripts/fetch_conferences.py
 
       - name: Commit updates
+        if: github.event_name != 'workflow_dispatch' || inputs.publish
         working-directory: ${{ github.workspace }}
         env:
           TARGET_BRANCH: ${{ github.ref_name }}

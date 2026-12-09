@@ -128,6 +128,11 @@ Conflicting edits fail explicitly rather than overwriting remote changes.
 GitHub concurrency keeps one pending run per group; newer queued runs may replace
 older pending runs, but do not cancel the active writer.
 
+To test a public radar or OG-image workflow manually without committing or pushing,
+clear the `publish` checkbox in **Run workflow** (CLI: `-F publish=false`).
+The personal digest defaults to `verify` on manual runs: it checks GA4 and SMTP
+authentication without sending email. Select `send` to send the digest manually.
+
 ## Google Analytics
 
 Production Pages builds load GA4 once through `_includes/analytics.html`, using
@@ -139,7 +144,7 @@ In GA4 Realtime, visit the live site without a tracking blocker to confirm colle
 The weekly email uses the **numeric property ID**, not the measurement ID, to
 query the Google Analytics Data API. See
 `projects/quantum-radar/README.md` for service-account setup. Analytics is fetched
-before SMTP and included in the private digest artifact even if email delivery fails.
+before SMTP and included in the email, not uploaded as an Actions artifact.
 
 ---
 

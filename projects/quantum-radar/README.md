@@ -98,15 +98,21 @@ data may take 24–48 hours to appear.
 By default the email summarizes the last seven days ending yesterday.
 `python scripts/personal_send_email.py --analytics-only` writes
 `reports/personal-radar/analytics.txt` without SMTP. The workflow collects this
-before emailing and includes it in the private digest artifact. Missing
-configuration or API failures produce an Actions warning and an explicit
-unavailable message in the email, not misleading zero metrics.
+before emailing. Because this repository is public, personal reports and
+analytics are not uploaded as Actions artifacts. Missing configuration or API
+failures produce an Actions warning and an explicit unavailable message in the
+email, not misleading zero metrics.
 
 SMTP uses STARTTLS on port 587 by default, or implicit TLS on port 465 when
 `SMTP_PORT` is set to `465`. Connection interruptions during setup/login are
 retried up to three times. Authentication failures are not retried; verify the
 provider's SMTP credentials/app password if they occur. Sending is never retried
 automatically, to avoid duplicate messages after an ambiguous delivery failure.
+
+Manual runs default to `verify`, which fails if either the Google Analytics Data
+API or SMTP authentication cannot be reached with the configured credentials. It
+does not build or send a digest. Select `send` to run the email pipeline manually;
+the scheduled Monday email is unchanged.
 
 Before the workflow runs, `scripts/check_applicant_privacy.py` confirms that the
 top-level `Applicant/` directory is excluded from Jekyll output and that no
