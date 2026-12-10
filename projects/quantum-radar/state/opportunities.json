@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-07T13:34:24Z",
+  "generated_at": "2026-12-10T13:37:25Z",
   "items": [
     {
       "application_source": "Grants.gov",
       "deadline": "2027-04-30",
       "eligibility": [
-        "For profit organizations other than small businesses",
-        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
-        "Public and State controlled institutions of higher education",
         "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
-        "Private institutions of higher education",
+        "For profit organizations other than small businesses",
         "Independent school districts",
+        "Private institutions of higher education",
+        "Public and State controlled institutions of higher education",
+        "Individuals",
         "Small businesses",
-        "Individuals"
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
       ],
       "grant_disposition": "actionable",
       "id": "1a7530639af44b85",
@@ -41,8 +41,8 @@
       "application_source": "Grants.gov",
       "deadline": "2027-02-19",
       "eligibility": [
-        "Public and State controlled institutions of higher education",
-        "Private institutions of higher education"
+        "Private institutions of higher education",
+        "Public and State controlled institutions of higher education"
       ],
       "grant_disposition": "actionable",
       "id": "6e9991a9c7c3a870",
@@ -69,10 +69,10 @@
       "application_source": "Grants.gov",
       "deadline": "2026-12-11",
       "eligibility": [
-        "For profit organizations other than small businesses",
-        "Public and State controlled institutions of higher education",
-        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
         "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "For profit organizations other than small businesses",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Public and State controlled institutions of higher education",
         "Private institutions of higher education"
       ],
       "grant_disposition": "actionable",
@@ -138,23 +138,23 @@
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOFJvNHNOdUtfU2Vma1JRTkw5SHVVeVhGMU5ZYndZVTY3YTRyZUVqdjhnaVNvb2RscFJYMGFxRklCWGhOVklsMkpOMmZ2eERid0FaTEoxRnliRXZJb2V2dURPanI3dnFKYXRoRVZVTFZyTXhDc0FlSEdyV0cxQUpmenJPeWlhekVpTi1jYV9XQnFybHJxM2VXbnFEek5mWXpmUDhIMzdfMVUyY1RyTnkxZll1Uko1Y3U0aEN5X0E4eW51bER6ZDI0QTlfM1U4R3Zmc1dROGZmR1ZaRU9KbFhSVzVvMFVTT0pQTnc?oc=5"
     },
     {
-      "id": "cd3b440ad5de265f",
+      "id": "f17fb68574cf4a41",
       "matched_keywords": [
         "workshop",
         "quantum",
         "quantum computing",
         "quantum technology"
       ],
-      "published": "2026-11-17T09:11:08Z",
+      "published": "2026-11-18T08:00:00Z",
       "query": "quantum computing workshop students",
       "score": 10,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGtsb3BvVE1OSUxod3NIQUxwcHdYTFlFZXVaa0lYWmNxV2ZGeWNhQnRfVk4xMU14WnJSQ2FZLUpYLXBQUF9tcW5Na3ZMSkMxdWZxblFPb1RjUlNSMWJsazhZT1dzS3hIb0M5SGZlb09ERl9wZ0R3VXZQRDBwTW1IeGlUeFdGYlpnZlV2QWVoLXNaenVFVko0ZGNBc0ltNS0tTVBnZFpEekVlOVlYZWxz?oc=5\" target=\"_blank\">NIELIT Hyderabad and QClairvoyance Train Over 200 Students in Quantum Technology</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Quantum Insider</font>",
-      "title": "NIELIT Hyderabad and QClairvoyance Train Over 200 Students in Quantum Technology - The Quantum Insider",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOZUhzUFFnZjBBV2R0T3FOLWVkWWxJWF9oNVllbXVVWDRzUDBTZ0N0MHV3b1VNblZaM3QwczZ4QWItZGNPVWtEVkdhMXJ4dXdubEdSTGVTQUhHVVFzbTVobUhzQ2FXM1doQk9WVWVubGZSSkpxUFNkVjd1eUwzTnE5dkxYRnJLcFprT0ZDV19tRW9icWViUTZpNC01OFk3VXhtQVk0R0FBNHBvVzEyS3FrUTZrSW54OVNSNVRvc3kzQmpFYXhpTkhxRXNIRjRxbEXSAdQBQVVfeXFMUHJZSFhHMEowc2NQdE5lSllJUm1jZE53YVgwSVcta3FBX3ZQQ3F0a2FxMW5GcTB4ekVnOHlXZXROOWRSMnVmenlaMHFfdnJld0laTlphSzh5cmlSQjZ2VElTaXZ4REtFa0RJaDE2SnBzd25xQXFhMUlKd1hLNXRNQWxiLVdGVWFQVTFVS2x1eTJOQlVsN2JBeVRma04wRUY4T2FqR1hzU2J1TlR4b2xuRWZCOFdzdlBfOTZKa3NtSEVtUHg0a0JjX0dtOHlRQ2NyZlFvclk?oc=5\" target=\"_blank\">NIELIT Hyderabad trains over 200 students in quantum technology</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ET Education</font>",
+      "title": "NIELIT Hyderabad trains over 200 students in quantum technology - ET Education",
       "type": "other",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGtsb3BvVE1OSUxod3NIQUxwcHdYTFlFZXVaa0lYWmNxV2ZGeWNhQnRfVk4xMU14WnJSQ2FZLUpYLXBQUF9tcW5Na3ZMSkMxdWZxblFPb1RjUlNSMWJsazhZT1dzS3hIb0M5SGZlb09ERl9wZ0R3VXZQRDBwTW1IeGlUeFdGYlpnZlV2QWVoLXNaenVFVko0ZGNBc0ltNS0tTVBnZFpEekVlOVlYZWxz?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZUhzUFFnZjBBV2R0T3FOLWVkWWxJWF9oNVllbXVVWDRzUDBTZ0N0MHV3b1VNblZaM3QwczZ4QWItZGNPVWtEVkdhMXJ4dXdubEdSTGVTQUhHVVFzbTVobUhzQ2FXM1doQk9WVWVubGZSSkpxUFNkVjd1eUwzTnE5dkxYRnJLcFprT0ZDV19tRW9icWViUTZpNC01OFk3VXhtQVk0R0FBNHBvVzEyS3FrUTZrSW54OVNSNVRvc3kzQmpFYXhpTkhxRXNIRjRxbEXSAdQBQVVfeXFMUHJZSFhHMEowc2NQdE5lSllJUm1jZE53YVgwSVcta3FBX3ZQQ3F0a2FxMW5GcTB4ekVnOHlXZXROOWRSMnVmenlaMHFfdnJld0laTlphSzh5cmlSQjZ2VElTaXZ4REtFa0RJaDE2SnBzd25xQXFhMUlKd1hLNXRNQWxiLVdGVWFQVTFVS2x1eTJOQlVsN2JBeVRma04wRUY4T2FqR1hzU2J1TlR4b2xuRWZCOFdzdlBfOTZKa3NtSEVtUHg0a0JjX0dtOHlRQ2NyZlFvclk?oc=5"
     },
     {
-      "id": "f17fb68574cf4a41",
+      "id": "cd3b440ad5de265f",
       "matched_keywords": [
         "workshop",
         "quantum",
@@ -164,10 +164,10 @@
       "published": "2026-11-17T08:00:00Z",
       "query": "quantum computing workshop students",
       "score": 10,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOZUhzUFFnZjBBV2R0T3FOLWVkWWxJWF9oNVllbXVVWDRzUDBTZ0N0MHV3b1VNblZaM3QwczZ4QWItZGNPVWtEVkdhMXJ4dXdubEdSTGVTQUhHVVFzbTVobUhzQ2FXM1doQk9WVWVubGZSSkpxUFNkVjd1eUwzTnE5dkxYRnJLcFprT0ZDV19tRW9icWViUTZpNC01OFk3VXhtQVk0R0FBNHBvVzEyS3FrUTZrSW54OVNSNVRvc3kzQmpFYXhpTkhxRXNIRjRxbEXSAdQBQVVfeXFMUHJZSFhHMEowc2NQdE5lSllJUm1jZE53YVgwSVcta3FBX3ZQQ3F0a2FxMW5GcTB4ekVnOHlXZXROOWRSMnVmenlaMHFfdnJld0laTlphSzh5cmlSQjZ2VElTaXZ4REtFa0RJaDE2SnBzd25xQXFhMUlKd1hLNXRNQWxiLVdGVWFQVTFVS2x1eTJOQlVsN2JBeVRma04wRUY4T2FqR1hzU2J1TlR4b2xuRWZCOFdzdlBfOTZKa3NtSEVtUHg0a0JjX0dtOHlRQ2NyZlFvclk?oc=5\" target=\"_blank\">NIELIT Hyderabad trains over 200 students in quantum technology</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ET Education</font>",
-      "title": "NIELIT Hyderabad trains over 200 students in quantum technology - ET Education",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGtsb3BvVE1OSUxod3NIQUxwcHdYTFlFZXVaa0lYWmNxV2ZGeWNhQnRfVk4xMU14WnJSQ2FZLUpYLXBQUF9tcW5Na3ZMSkMxdWZxblFPb1RjUlNSMWJsazhZT1dzS3hIb0M5SGZlb09ERl9wZ0R3VXZQRDBwTW1IeGlUeFdGYlpnZlV2QWVoLXNaenVFVko0ZGNBc0ltNS0tTVBnZFpEekVlOVlYZWxz?oc=5\" target=\"_blank\">NIELIT Hyderabad and QClairvoyance Train Over 200 Students in Quantum Technology</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Quantum Insider</font>",
+      "title": "NIELIT Hyderabad and QClairvoyance Train Over 200 Students in Quantum Technology - The Quantum Insider",
       "type": "other",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZUhzUFFnZjBBV2R0T3FOLWVkWWxJWF9oNVllbXVVWDRzUDBTZ0N0MHV3b1VNblZaM3QwczZ4QWItZGNPVWtEVkdhMXJ4dXdubEdSTGVTQUhHVVFzbTVobUhzQ2FXM1doQk9WVWVubGZSSkpxUFNkVjd1eUwzTnE5dkxYRnJLcFprT0ZDV19tRW9icWViUTZpNC01OFk3VXhtQVk0R0FBNHBvVzEyS3FrUTZrSW54OVNSNVRvc3kzQmpFYXhpTkhxRXNIRjRxbEXSAdQBQVVfeXFMUHJZSFhHMEowc2NQdE5lSllJUm1jZE53YVgwSVcta3FBX3ZQQ3F0a2FxMW5GcTB4ekVnOHlXZXROOWRSMnVmenlaMHFfdnJld0laTlphSzh5cmlSQjZ2VElTaXZ4REtFa0RJaDE2SnBzd25xQXFhMUlKd1hLNXRNQWxiLVdGVWFQVTFVS2x1eTJOQlVsN2JBeVRma04wRUY4T2FqR1hzU2J1TlR4b2xuRWZCOFdzdlBfOTZKa3NtSEVtUHg0a0JjX0dtOHlRQ2NyZlFvclk?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGtsb3BvVE1OSUxod3NIQUxwcHdYTFlFZXVaa0lYWmNxV2ZGeWNhQnRfVk4xMU14WnJSQ2FZLUpYLXBQUF9tcW5Na3ZMSkMxdWZxblFPb1RjUlNSMWJsazhZT1dzS3hIb0M5SGZlb09ERl9wZ0R3VXZQRDBwTW1IeGlUeFdGYlpnZlV2QWVoLXNaenVFVko0ZGNBc0ltNS0tTVBnZFpEekVlOVlYZWxz?oc=5"
     },
     {
       "id": "9ed213e2bca1189e",
@@ -184,6 +184,22 @@
       "title": "NIELIT Hyderabad, QClairvoyance Train Over 200 Students in Quantum Technology - India Education Diary",
       "type": "other",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDg4V1lSdkd5VVFjNndpN21rYkZVUlJqSHFhVDh3alZGVjNCYVRoV3A3UFRBeFU0ZjFXZEdqX0NIdXJxSWg5Ul9FSEpvNUR6djdEZjFaX2lRVkFmRldyQWlPVHdNN1pTTkUyZDBmcEtNc1h6eFRHNDVWUVNBQmpiOHFSZTRWTTJBXzRxekM2dXJ3VkxKZXFJZ0M2NGJLUjVIX2N1cmcyTWxEMFgz?oc=5"
+    },
+    {
+      "id": "a341552e2c8adbd8",
+      "matched_keywords": [
+        "internship",
+        "intern",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-12-07T08:00:00Z",
+      "query": "quantum computing internship",
+      "score": 9,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPRC02NE00dm5LTmtSNkZRMkJWWjlEeE1Rb2lQYXBUbFRLcDVmNHVXU2NKVzRTUzBGQ0RwelEtU3Nxd2FjZEpZeHgxZW1vUmx2NDFCdkRwa1VNcjU0b2JHNjZtRkNJNVlleFdjZ09EYlkzelJZYkQ1RGZpZGNYZXlDeXR0OTZRQQ?oc=5\" target=\"_blank\">Illinois Edelheit Award Assists Students With Quantum Internships</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
+      "title": "Illinois Edelheit Award Assists Students With Quantum Internships - Quantum Zeitgeist",
+      "type": "internships",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRC02NE00dm5LTmtSNkZRMkJWWjlEeE1Rb2lQYXBUbFRLcDVmNHVXU2NKVzRTUzBGQ0RwelEtU3Nxd2FjZEpZeHgxZW1vUmx2NDFCdkRwa1VNcjU0b2JHNjZtRkNJNVlleFdjZ09EYlkzelJZYkQ1RGZpZGNYZXlDeXR0OTZRQQ?oc=5"
     },
     {
       "id": "87346be5e73da824",
@@ -346,6 +362,21 @@
       "url": "https://www.grants.gov/search-results-detail/363621"
     },
     {
+      "id": "427aa5547fb5a3ce",
+      "matched_keywords": [
+        "workshop",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-12-10T05:12:10Z",
+      "query": "quantum computing workshop students",
+      "score": 7,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9QV0JqdERDSGstMUswZlN1V2xIWkM3eDUtQmJpUEM2dDhRcjBGN1FTaFdjSHZrbGJLb3JCcGQtNzJwZEpzbkgyZ1VDdnhWUGs4OVVzUUNodEhQWUxmUERqMjJkMUxEdjhfSVE?oc=5\" target=\"_blank\">MITK Moodlakatte concludes Q-SFDP 2026, launches 'Karavali Karnataka Quantum Network'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daijiworld</font>",
+      "title": "MITK Moodlakatte concludes Q-SFDP 2026, launches 'Karavali Karnataka Quantum Network' - Daijiworld",
+      "type": "other",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QV0JqdERDSGstMUswZlN1V2xIWkM3eDUtQmJpUEM2dDhRcjBGN1FTaFdjSHZrbGJLb3JCcGQtNzJwZEpzbkgyZ1VDdnhWUGs4OVVzUUNodEhQWUxmUERqMjJkMUxEdjhfSVE?oc=5"
+    },
+    {
       "id": "8e8b24ce0977e4df",
       "matched_keywords": [
         "hackathon",
@@ -361,21 +392,6 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UNGVBWXktYVd1M0xmWWkxOHdxSlhwZ25iX0VWYWtnbWhJUm1uZ1ktRTZ4cW9NNWRjR0JrUC1nMHZrSFlvNlZRR2hfWFJsSE1qOHJDMXJsb012WW9EdXl3ckMwaTVpLTgzQnQtTlhiS29ZOU9vQUFLeWdR?oc=5"
     },
     {
-      "id": "e08fcce74deb56c2",
-      "matched_keywords": [
-        "hackathon",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-12-04T19:10:48Z",
-      "query": "quantum hackathon",
-      "score": 7,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeDZMTDAwdGptSmljZTdlbmRsTXV0bjNnU2d0cmtGOTc5THhFZ0pBU0R2MjRHc1JBVmRXa2o2dThMVEZ5bGlkdDZ3ZjRmN0N4NnZzdGp2a3VLRnBoLV9rNUNpbkIzZDA1SXF0UWZNaFNGRk50WjBzR2JrNTNqMFZXWU5iQVN2UzVhZWtZ0gGQAUFVX3lxTFBJRjJpNS1OdWdwbmItYklqRWlzODNxdjFUQWpFcDZkRlM1cHN0aC11Z0I5dHFtWU1mMmlMUTIwazJpb180SGNkN1IyY3lvRnZtTkpUWGxYWHYtaVg1WkNBUGZOX1B5U0JTaTZnQ05sTFlTd3BIc1I4X3hmaVV0TURhanNpa0JQZjZ3Z0JROHpqQw?oc=5\" target=\"_blank\">Satoshi’s Bitcoin Is Ultimate Quantum Computing Test, Tether CEO Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">U.Today</font>",
-      "title": "Satoshi’s Bitcoin Is Ultimate Quantum Computing Test, Tether CEO Says - U.Today",
-      "type": "other",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeDZMTDAwdGptSmljZTdlbmRsTXV0bjNnU2d0cmtGOTc5THhFZ0pBU0R2MjRHc1JBVmRXa2o2dThMVEZ5bGlkdDZ3ZjRmN0N4NnZzdGp2a3VLRnBoLV9rNUNpbkIzZDA1SXF0UWZNaFNGRk50WjBzR2JrNTNqMFZXWU5iQVN2UzVhZWtZ0gGQAUFVX3lxTFBJRjJpNS1OdWdwbmItYklqRWlzODNxdjFUQWpFcDZkRlM1cHN0aC11Z0I5dHFtWU1mMmlMUTIwazJpb180SGNkN1IyY3lvRnZtTkpUWGxYWHYtaVg1WkNBUGZOX1B5U0JTaTZnQ05sTFlTd3BIc1I4X3hmaVV0TURhanNpa0JQZjZ3Z0JROHpqQw?oc=5"
-    },
-    {
       "id": "27ce16b97945640b",
       "matched_keywords": [
         "hackathon",
@@ -389,21 +405,6 @@
       "title": "Satoshi’s Bitcoin Is Ultimate Quantum Computing Test, Tether CEO Says - TradingView",
       "type": "other",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdjYwUEJZSXBIaE5kMXhMcG53YjNVQzFPc2szTThScGliWERkY05xNXVPbE9Va1V4LWxPd1ZGa3psSHg5UzY1VVZVZ0tHR1hmLXE3LWNuRGFwUFpBV2FBcG8yOGI5TEo5LTA0dEZhTXE2amczZm5tSVoxYUpMd1FidDFFUWh3QTczSVNqVktlS0xxRUZBaU1HMzduRUNaUmpDelQtcHEydXRuNnZYbTVCek4xUnRMbDl5QnY3ejRGTjh0R0ht?oc=5"
-    },
-    {
-      "id": "e16b3af191a8caae",
-      "matched_keywords": [
-        "workshop",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-11-30T19:13:10Z",
-      "query": "quantum computing workshop students",
-      "score": 7,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTAySnlYLTM0Q3BOdnJ5eDBJSGNYN1o5MkhOX0E1Y0xiVVpJWnRULWViVEN6bnFpaDQxc3l5X3huM1hfWXc0VVpMSlljVUZzdUlNbU1wSHRkM0dIYXZ0ODZIQ1dIYnBlZmdpVEcwY3dSbGxqVjJjZDVTck5SVFhKNmFDZnVmN2c?oc=5\" target=\"_blank\">UA Little Rock to Host Arkansas Quantum Summit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">University of Arkansas at Little Rock</font>",
-      "title": "UA Little Rock to Host Arkansas Quantum Summit - University of Arkansas at Little Rock",
-      "type": "other",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTAySnlYLTM0Q3BOdnJ5eDBJSGNYN1o5MkhOX0E1Y0xiVVpJWnRULWViVEN6bnFpaDQxc3l5X3huM1hfWXc0VVpMSlljVUZzdUlNbU1wSHRkM0dIYXZ0ODZIQ1dIYnBlZmdpVEcwY3dSbGxqVjJjZDVTck5SVFhKNmFDZnVmN2c?oc=5"
     }
   ]
 }
