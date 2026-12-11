@@ -323,8 +323,15 @@ html[data-theme="dark"] {
   a { color: #7eb8ff; }
   a:hover { color: #a9d0ff; }
 
-  .masthead, .greedy-nav, .page__footer, .sidebar, .author__avatar, .author__content {
+  .masthead, .greedy-nav {
     background: #1f2128 !important;
+    color: #d8dde3 !important;
+    border-color: #2c2f38 !important;
+  }
+  /* The author sidebar sits on the page background, as in light mode. A panel colour of its own stops short
+     of the window's left edge, which shows as a dark bar beside it. */
+  .sidebar, .author__avatar, .author__content {
+    background: transparent !important;
     color: #d8dde3 !important;
     border-color: #2c2f38 !important;
   }
