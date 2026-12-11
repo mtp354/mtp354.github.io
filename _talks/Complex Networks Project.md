@@ -5,7 +5,7 @@ type: "Talk"
 permalink: /talks/Complex-Networks-Project
 venue: "CUNY Graduate Center"
 date: 2024-12-15
-location: "Bethesda, MD, USA"
+location: "New York, USA"
 slidesurl: '/files/Complex Networks Project.pdf'
 ---
 
