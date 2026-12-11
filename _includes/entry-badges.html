@@ -1,0 +1,26 @@
+{% comment %}
+  Type badges for a publication or talk: "Journal Article", "Conference
+  Paper", "Talk", "Poster". A publication with `presentations` in its front
+  matter is tagged with both its paper type and each presentation type.
+
+  Usage: {% include entry-badges.html entry=page %}
+{% endcomment %}
+{% assign _e = include.entry %}
+{% assign _badges = "" | split: "" %}
+{% if _e.collection == "publications" %}
+  {% if _e.category == "manuscripts" %}
+    {% assign _badges = _badges | push: "Journal Article" %}
+  {% elsif _e.category == "conferences" %}
+    {% assign _badges = _badges | push: "Conference Paper" %}
+  {% else %}
+    {% assign _badges = _badges | push: "Paper" %}
+  {% endif %}
+  {% for _p in _e.presentations %}
+    {% assign _ptype = _p.type | default: "Talk" %}
+    {% unless _badges contains _ptype %}{% assign _badges = _badges | push: _ptype %}{% endunless %}
+  {% endfor %}
+{% else %}
+  {% assign _ptype = _e.type | default: _e.talk_type | default: "Talk" %}
+  {% assign _badges = _badges | push: _ptype %}
+{% endif %}
+<p class="entry-badges">{% for _b in _badges %}<span class="entry-badge entry-badge--{{ _b | slugify }}">{{ _b }}</span>{% endfor %}</p>

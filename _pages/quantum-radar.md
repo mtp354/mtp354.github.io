@@ -4,6 +4,13 @@ permalink: /quantum-radar/
 author_profile: true
 ---
 
+{% assign report_types = "opportunities,conferences,publications-news,movers-shakers,quantum-industry" | split: "," %}
+{% assign type_labels = "Opportunities,Conferences,Publications & news,Movers & Shakers,Quantum Industry" | split: "," %}
+
+<nav class="jump-nav" aria-label="Jump to a report">
+{% for rt in report_types %}<a href="#{{ rt }}">{{ type_labels[forloop.index0] }}</a>
+{% endfor %}</nav>
+
 **Quantum Radar** is a small in-repo automation that I use to keep tabs on
 the quantum computing world while I work on other things. It runs as a set
 of GitHub Actions inside this website's repository and quietly publishes
@@ -33,9 +40,6 @@ and the workflows at
 in this same repo.
 
 {% include base_path %}
-
-{% assign report_types = "opportunities,conferences,publications-news,movers-shakers,quantum-industry" | split: "," %}
-{% assign type_labels = "Opportunities,Conferences,Publications & news,Movers & Shakers,Quantum Industry" | split: "," %}
 
 {% for rt in report_types %}
   {% assign idx = forloop.index0 %}

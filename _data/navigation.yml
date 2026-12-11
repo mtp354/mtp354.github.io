@@ -1,33 +1,27 @@
-# The following is the order of the links in the header of the website.
+# Order of the tabs in the site header. Every tab stays visible at every
+# screen width: on narrow screens the row scrolls sideways instead of
+# collapsing into a hidden menu (see _includes/masthead.html).
 #
-# Changing the order here will adjust the order and you can also add additional
-# links. Removing a link prevents it from showing in the header, but does not
-# prevent it from being included in the site.
-#
-# NOTE that only one of the CV options should be selected, the first is for the
-#      Markdown formatted page while the second is generated using JSON.
+# `match` lists extra URL prefixes that should highlight the tab as active,
+# e.g. an individual blog post highlights "My Blog".
 
 main:
-  - title: "Publications"
+  - title: "My Blog"
+    url: /blog/
+    match: [/posts/]
+
+  - title: "Publications & Talks"
     url: /publications/
-
-  - title: "Talks"
-    url: /talks/
-
-  - title: "Teaching & Tutoring"
-    url: /portfolio/
+    match: [/publication/, /talks/]
 
   - title: "Quantum Radar"
     url: /quantum-radar/
 
-  - title: "Quantum 101"
-    url: /quantum-101/
+  - title: "Teaching & Tutoring"
+    url: /portfolio/
 
-  - title: "Resources"
+  - title: "Resources & Tools"
     url: /resources/
-
-  - title: "Blog Posts"
-    url: /year-archive/
 
 # Sidebar nav for the Resources mini-wiki.
 # Referenced via `sidebar: { nav: "resources" }` on resource entries.

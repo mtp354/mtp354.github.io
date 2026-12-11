@@ -72,6 +72,20 @@ social:
     - "https://orcid.org/0000-0002-3956-516X"
 
 
+# Hidden Capture the Flag easter egg. The game runs on its own server, not on
+# GitHub Pages: it needs cross-origin-isolation headers that Pages cannot send.
+# This site holds only the hidden launch page (/ctf/) and the trigger script.
+# Keep `enabled: false` until that server is live; see
+# projects/ctf-easter-egg/README.md.
+ctf:
+  enabled       : false
+  server        : "https://ctf.mtprest.com"  # origin serving the game client and its WebSocket, no trailing slash
+  client_path   : "/game/index.html"
+  map           : "ctf"
+  socket_path   : "/ws"
+  health_path   : "/healthz"                 # any HTTP answer here counts as "online"
+
+
 # Analytics
 analytics:
   provider               : "google-analytics-4"
@@ -111,7 +125,7 @@ exclude:
   - package.json*
   - projects
   - Applicant
-  - capture-the-flag
+  - capture-the-flag   # a local checkout of the CTF game repo must never be published here
   - Rakefile
   - README
   - README.md

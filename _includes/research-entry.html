@@ -1,0 +1,58 @@
+{% comment %}
+  One row on the Publications & Talks page (_pages/publications.html).
+  `include.entry` is a publication or a talk. A publication that lists
+  `presentations` in its front matter is one entry tagged as both a paper
+  and a talk; `data-kinds` drives the filter buttons on that page.
+{% endcomment %}
+{% include base_path %}
+{% assign e = include.entry %}
+
+{% if e.collection == "publications" %}
+  {% assign kinds = "paper" %}
+  {% if e.presentations and e.presentations.size > 0 %}{% assign kinds = "paper talk" %}{% endif %}
+{% else %}
+  {% assign kinds = "talk" %}
+{% endif %}
+
+<article class="research-entry" data-kinds="{{ kinds }}">
+  {% include entry-badges.html entry=e %}
+
+  <h3 class="research-entry__title"><a href="{{ base_path }}{{ e.url }}">{{ e.title }}</a></h3>
+
+  <p class="research-entry__meta">
+    {% if e.collection == "publications" %}
+      <span><i class="fa fa-fw fa-book" aria-hidden="true"></i> <em>{{ e.venue }}</em>, {{ e.date | date: "%Y" }}</span>
+      {% for p in e.presentations %}
+        <span><i class="fa fa-fw fa-person-chalkboard" aria-hidden="true"></i> {{ p.type | default: "Talk" }} at <em>{{ p.venue }}</em>{% if p.location %}, {{ p.location }}{% endif %}, {{ p.date | date: "%B %Y" }}</span>
+      {% endfor %}
+    {% else %}
+      {% assign talk_kind = e.type | default: e.talk_type | default: "Talk" %}
+      <span><i class="fa fa-fw fa-person-chalkboard" aria-hidden="true"></i> {{ talk_kind }} at <em>{{ e.venue }}</em>{% if e.location %}, {{ e.location }}{% endif %}, {{ e.date | date: "%B %-d, %Y" }}</span>
+    {% endif %}
+  </p>
+
+  {% if e.collection == "publications" and e.plain_summary %}
+    <details class="research-entry__more" open>
+      <summary>In plain English</summary>
+      <div>{{ e.plain_summary | markdownify }}</div>
+    </details>
+  {% elsif e.excerpt %}
+    <details class="research-entry__more" open>
+      <summary>About</summary>
+      <div>{{ e.excerpt | markdownify }}</div>
+    </details>
+  {% endif %}
+
+  <p class="research-entry__links">
+    {% if e.paperurl %}<a href="{{ e.paperurl | relative_url | uri_escape }}">PDF</a>{% endif %}
+    {% if e.arxiv %}<a href="{{ e.arxiv }}">arXiv</a>{% endif %}
+    {% if e.doi %}<a href="https://doi.org/{{ e.doi | remove: 'https://doi.org/' }}">DOI</a>{% endif %}
+    {% if e.slidesurl %}<a href="{{ e.slidesurl | relative_url | uri_escape }}">Slides</a>{% endif %}
+    {% for p in e.presentations %}{% if p.slidesurl %}<a href="{{ p.slidesurl | relative_url | uri_escape }}">{{ p.type | default: "Talk" }} slides</a>{% endif %}{% endfor %}
+    {% if e.posterurl %}<a href="{{ e.posterurl | relative_url | uri_escape }}">Poster</a>{% endif %}
+    {% if e.reporturl %}<a href="{{ e.reporturl | relative_url | uri_escape }}">Report</a>{% endif %}
+    {% if e.code %}<a href="{{ e.code }}">Code</a>{% endif %}
+    {% if e.bibtexurl %}<a href="{{ e.bibtexurl | relative_url | uri_escape }}">BibTeX</a>{% endif %}
+    <a href="{{ base_path }}{{ e.url }}">Details &raquo;</a>
+  </p>
+</article>

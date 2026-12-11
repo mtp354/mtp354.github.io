@@ -1,0 +1,308 @@
+/* =========================================================================
+   Site header and small-screen layout
+   - Header (_includes/masthead.html): title, tabs, theme toggle. Tabs never
+     collapse into a hidden menu; when they don't fit, the row scrolls
+     sideways and an arrow marks each edge that has more tabs.
+   - Below 1100px the header has two rows: title and toggle, then tabs.
+   - Below 925px (the theme's $large) the title row tucks away while you
+     scroll down and returns when you scroll up; the tabs stay on screen.
+   - Compact author block, jump links, back-to-top button.
+   Behaviour lives in assets/js/site-ui.js.
+
+   Plain-CSS syntax on purpose: GitHub Pages compiles with Ruby Sass 3.7,
+   which mangles newer CSS functions such as min() and max().
+   ========================================================================= */
+
+html {
+  scroll-padding-top: 5rem;
+  scroll-padding-top: calc(var(--masthead-height, 70px) + 0.75rem);
+}
+
+.page__content {
+  overflow-wrap: break-word;
+}
+
+/* Header layout --------------------------------------------------------- */
+.masthead__menu {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas: "title nav toggle";
+  align-items: center;
+  column-gap: 1.5rem;
+}
+
+.masthead__title {
+  grid-area: title;
+  padding: 0.5rem 0;
+  color: var(--global-masthead-link-color);
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.masthead__title:hover,
+.masthead__title:focus-visible {
+  color: var(--global-masthead-link-color-hover);
+}
+
+#site-nav {
+  grid-area: nav;
+  min-width: 0;
+}
+
+#theme-toggle {
+  grid-area: toggle;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+}
+
+/* Tabs ------------------------------------------------------------------ */
+#site-nav .visible-links {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+#site-nav .visible-links::-webkit-scrollbar {
+  display: none;
+}
+
+#site-nav .visible-links li,
+#site-nav .visible-links li:first-child {
+  display: block;
+  flex: 0 0 auto;
+  font-weight: normal;
+}
+
+#site-nav .visible-links a {
+  margin: 0 0.85rem;
+  padding: 0.5rem 0;
+}
+#site-nav .visible-links li:first-child a {
+  margin-left: 0;
+}
+#site-nav .visible-links li:last-child a {
+  margin-right: 0;
+}
+
+#site-nav .visible-links a[aria-current="page"] {
+  color: var(--global-text-color);
+  font-weight: 600;
+}
+#site-nav .visible-links a[aria-current="page"]:before {
+  background: var(--global-link-color);
+  -webkit-transform: scaleX(1);
+          transform: scaleX(1);
+}
+
+/* Nothing is ever moved into the greedy-nav overflow list. */
+#site-nav .hidden-links {
+  display: none !important;
+}
+
+/* "More tabs" arrows at whichever edge has tabs off screen. site-ui.js adds
+   them and sets data-more-left / data-more-right on #site-nav. They are
+   decoration for touch and mouse users; keyboard focus scrolls the row on
+   its own. */
+.site-nav__more {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 2;
+  display: none;
+  align-items: center;
+  width: 2.25rem;
+  color: var(--global-text-color);
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  -webkit-user-select: none;
+          user-select: none;
+}
+.site-nav__more--left {
+  left: 0;
+  justify-content: flex-start;
+  padding-left: 0.35rem;
+  background: linear-gradient(to right, #fff 55%, rgba(255, 255, 255, 0));
+}
+.site-nav__more--right {
+  right: 0;
+  justify-content: flex-end;
+  padding-right: 0.35rem;
+  background: linear-gradient(to left, #fff 55%, rgba(255, 255, 255, 0));
+}
+#site-nav[data-more-left] .site-nav__more--left,
+#site-nav[data-more-right] .site-nav__more--right {
+  display: flex;
+}
+
+/* Two-row header --------------------------------------------------------- */
+@media (max-width: 1099px) {
+  .masthead__inner-wrap {
+    padding: 0.2rem 1rem 0;
+  }
+
+  .masthead__menu {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "title toggle"
+      "nav nav";
+  }
+
+  .masthead__title {
+    padding: 0.3rem 0;
+  }
+
+  /* Let the tab row run to the screen edges. */
+  #site-nav {
+    margin: 0 -1rem;
+  }
+  #site-nav .visible-links li:first-child {
+    padding-left: 1rem;
+  }
+  #site-nav .visible-links li:last-child {
+    padding-right: 1rem;
+  }
+  #site-nav .visible-links a {
+    margin: 0 0.75rem;
+    padding: 0.45rem 0 0.6rem;
+    font-size: 0.95em;
+  }
+}
+
+/* Phones and small tablets ---------------------------------------------- */
+@media (max-width: 924px) {
+  .masthead {
+    -webkit-transition: -webkit-transform 0.2s ease;
+            transition: transform 0.2s ease;
+  }
+  .masthead.masthead--compact {
+    -webkit-transform: translateY(calc(-1 * var(--masthead-collapse, 0px)));
+            transform: translateY(calc(-1 * var(--masthead-collapse, 0px)));
+  }
+
+  #main {
+    margin-top: 1em;
+  }
+
+  /* Author block: one short row (photo, name, Follow) instead of a card. */
+  .sidebar {
+    margin-top: 0;
+    margin-bottom: 0.75em;
+  }
+  .sidebar .author__bio {
+    display: none;
+  }
+
+  .page__footer-follow a {
+    display: inline-block;
+    padding: 0.35em 0.1em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .masthead {
+    -webkit-transition: none;
+            transition: none;
+  }
+}
+
+/* Jump links (long pages) ------------------------------------------------ */
+.jump-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.5rem;
+  margin: 0.5em 0 1.5em;
+  font-size: 0.85em;
+}
+.jump-nav a {
+  display: inline-block;
+  padding: 0.3em 0.85em;
+  border: 1px solid var(--global-border-color);
+  border-radius: 999px;
+  color: var(--global-text-color);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.jump-nav a:hover,
+.jump-nav a:focus-visible {
+  border-color: var(--global-link-color);
+  color: var(--global-link-color);
+  outline: none;
+}
+
+/* Back-to-top button (added by site-ui.js) ------------------------------- */
+.back-to-top {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 1px solid var(--global-border-color);
+  border-radius: 50%;
+  background: var(--global-bg-color);
+  color: var(--global-text-color);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  -webkit-transform: translateY(0.5rem);
+          transform: translateY(0.5rem);
+  -webkit-transition: opacity 0.2s, visibility 0.2s, -webkit-transform 0.2s;
+          transition: opacity 0.2s, visibility 0.2s, transform 0.2s;
+}
+.back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  -webkit-transform: none;
+          transform: none;
+}
+.back-to-top:hover,
+.back-to-top:focus-visible {
+  border-color: var(--global-link-color);
+  color: var(--global-link-color);
+  outline: none;
+}
+
+/* Dark mode ----------------------------------------------------------------- */
+html[data-theme="dark"] .masthead__title {
+  color: #e8ecf2;
+}
+html[data-theme="dark"] #site-nav .visible-links a[aria-current="page"] {
+  color: #fff;
+}
+html[data-theme="dark"] #site-nav .visible-links a[aria-current="page"]:before {
+  background: #7eb8ff;
+}
+html[data-theme="dark"] .site-nav__more {
+  color: #d8dde3;
+}
+html[data-theme="dark"] .site-nav__more--left {
+  background: linear-gradient(to right, #1f2128 55%, rgba(31, 33, 40, 0));
+}
+html[data-theme="dark"] .site-nav__more--right {
+  background: linear-gradient(to left, #1f2128 55%, rgba(31, 33, 40, 0));
+}
+html[data-theme="dark"] .jump-nav a {
+  border-color: #3a3e48;
+  color: #d8dde3;
+}
+html[data-theme="dark"] .jump-nav a:hover,
+html[data-theme="dark"] .jump-nav a:focus-visible {
+  border-color: #7eb8ff;
+  color: #a9d0ff;
+}
+html[data-theme="dark"] .back-to-top {
+  background: #23262e;
+  border-color: #3a3e48;
+  color: #d8dde3;
+}

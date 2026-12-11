@@ -50,7 +50,7 @@ $(document).ready(function () {
   // Enable the sticky footer
   var bumpIt = function () {
     $("body").css("margin-bottom", $(".page__footer").outerHeight(true));
-  }
+  };
   $(window).resize(function () {
     didResize = true;
   });

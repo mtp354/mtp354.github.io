@@ -1,0 +1,51 @@
+---
+title: "Capture the Flag"
+permalink: /ctf/
+layout: single
+author_profile: false
+share: false
+sitemap: false
+robots: "noindex, nofollow"
+---
+
+{% comment %}
+  Hidden easter-egg page: no links point here. Visitors reach it with the
+  Konami code (↑ ↑ ↓ ↓ ← → ← → B A) or five quick taps on the profile photo
+  (assets/js/ctf-easter-egg.js). The game itself runs on its own server
+  (site.ctf.server). Setup: projects/ctf-easter-egg/README.md.
+{% endcomment %}
+
+{% if site.ctf.enabled %}
+  {% assign ctf_server = site.ctf.server | remove: "https://" | remove: "http://" | split: "/" | first %}
+  {% capture ctf_socket %}wss://{{ ctf_server }}{{ site.ctf.socket_path }}{% endcapture %}
+  {% capture ctf_url %}https://{{ ctf_server }}{{ site.ctf.client_path }}?map={{ site.ctf.map | url_encode }}&server={{ ctf_socket | url_encode }}{% endcapture %}
+
+  <div class="ctf-launch" data-ctf-health="https://{{ ctf_server }}{{ site.ctf.health_path }}">
+    <p class="ctf-launch__flag" aria-hidden="true"><i class="fa fa-flag"></i></p>
+    <p class="ctf-launch__lede">You found the flag room.</p>
+    <p class="ctf-launch__status" data-ctf-status aria-live="polite">Checking the game server&hellip;</p>
+    <p><a class="btn btn--primary btn--large ctf-launch__play" href="{{ ctf_url | escape }}">Enter the arena</a></p>
+    <p class="ctf-launch__note">The game opens on its own server and runs best on a desktop browser with a keyboard and mouse.</p>
+  </div>
+
+  <script>
+    (function () {
+      var box = document.querySelector('[data-ctf-health]');
+      var status = document.querySelector('[data-ctf-status]');
+      if (!box || !status || !window.fetch) return;
+      var ctrl = window.AbortController ? new AbortController() : null;
+      var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 6000);
+      /* no-cors: any HTTP answer at all means the server is reachable. */
+      fetch(box.getAttribute('data-ctf-health'), { mode: 'no-cors', cache: 'no-store', signal: ctrl ? ctrl.signal : undefined })
+        .then(function () { status.textContent = 'The game server is up.'; box.setAttribute('data-state', 'online'); })
+        .catch(function () { status.textContent = 'The game server is asleep right now. Try again later.'; box.setAttribute('data-state', 'offline'); })
+        .then(function () { clearTimeout(timer); });
+    })();
+  </script>
+{% else %}
+  <div class="ctf-launch" data-state="offline">
+    <p class="ctf-launch__flag" aria-hidden="true"><i class="fa fa-flag"></i></p>
+    <p class="ctf-launch__lede">Nothing to see here&hellip; yet.</p>
+    <p><a href="{{ '/' | relative_url }}">Back to the site</a></p>
+  </div>
+{% endif %}

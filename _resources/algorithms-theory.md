@@ -10,6 +10,8 @@ tags:
   - grover
   - hhl
 date: 2026-05-06
+# Turns on MathJax with $...$ inline math for this page.
+math: true
 ---
 
 A friendly tour of the quantum algorithms I keep coming back to, organized

@@ -8,6 +8,23 @@ date: 2024-04-26
 venue: 'Gynecologic Oncology'
 paperurl: '/files/uterine_apc.pdf'
 bibtexurl: '/files/uterine_apc.bib'
+# Talks given on this paper. Each one shows on this page and tags the entry
+# as a talk on the Publications & Talks list.
+presentations:
+  - type: "Talk"
+    title: "Age-Period-Cohort Methods in Cancer Epidemiology"
+    venue: "CISNET Mid-Year Conference"
+    date: 2023-03-15
+    location: "Seattle, USA"
+    slidesurl: '/files/APC Methods.pdf'
+    summary: >-
+      This talk covers a new methodology we developed to assist model decision making
+      through visualization and information-theoretic metrics. Many microsimulation models
+      take into account multiple time based variables and choosing which approach best fits
+      the underlying data was largely a process of guesswork. We aimed to put this procedure
+      on more rigorous footing to better inform other CISNET groups.
+redirect_from:
+  - /talks/APC-Methods
 plain_summary: "Plain-language summary (draft — please review). Uterine cancer rates in the U.S. are rising, and not equally across groups. Using 28 years of registry data and an information-theory tool, we separated the trend into the contributions of age, calendar year, and birth-cohort. Age dominates, but a meaningful share comes from the birth cohort you happen to belong to — which points to long-acting risk factors changing across generations."
 ---
 Objective

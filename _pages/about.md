@@ -30,7 +30,7 @@ of building useful quantum systems as I am in the deeper theoretical questions a
 quantum information tells us about physics. The [Quantum Radar](/quantum-radar/) page 
 collects the hand-picked opportunities, news, and people I keep an eye on — it might 
 be a useful starting point if you are exploring the field too. If you are new to
-the area, the short [Quantum 101](/quantum-101/) glossary may help.
+the area, the short [Quantum 101](/posts/quantum-101/) glossary may help.
 
 The Rest
 ======

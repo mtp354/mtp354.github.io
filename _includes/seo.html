@@ -19,6 +19,7 @@
 {% endif %}
 
 <title>{{ seo_title | default: site.title }}</title>
+{% if page.robots %}<meta name="robots" content="{{ page.robots }}">{% endif %}
 
 {% assign seo_description = page.description | default: page.excerpt | default: site.description %}
 {% if seo_description %}

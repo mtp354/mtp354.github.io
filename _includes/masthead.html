@@ -1,18 +1,38 @@
 {% include base_path %}
 
+{% comment %}
+  Site header. Every tab carries `persist`, so the bundled greedy-navigation
+  script (assets/js/main.min.js) never moves tabs into its hidden overflow
+  list (this header has no button to open that list). Narrow screens get a
+  sideways-scrolling tab row instead; see _sass/_site-layout.scss and
+  assets/js/site-ui.js.
+{% endcomment %}
+
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
+      <a class="masthead__title" href="{{ base_path }}/">{{ site.title }}</a>
+      <nav id="site-nav" class="greedy-nav" aria-label="Main">
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg persist"><a href="{{ base_path }}/">{{ site.title }}</a></li>
           {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
+            {% if link.url contains '://' %}
               {% assign domain = '' %}
             {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+
+            {% assign is_active = false %}
+            {% capture prefix_list %}{{ link.url }}{% for m in link.match %},{{ m }}{% endfor %}{% endcapture %}
+            {% assign prefixes = prefix_list | split: ',' %}
+            {% for prefix in prefixes %}
+              {% assign prefix_len = prefix | size %}
+              {% assign url_head = page.url | slice: 0, prefix_len %}
+              {% if url_head == prefix %}{% assign is_active = true %}{% endif %}
+            {% endfor %}
+
+            <li class="masthead__menu-item persist">
+              <a href="{{ domain }}{{ link.url }}"{% if is_active %} aria-current="page"{% endif %}>{{ link.title }}</a>
+            </li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden"></ul>

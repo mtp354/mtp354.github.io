@@ -15,6 +15,7 @@ layout: default
 
     <div class="page__inner-wrap">
       <header>
+        {% include entry-badges.html entry=page %}
         <h1 class="page__title" itemprop="name">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</h1>
         {% if page.authors %}
           <p class="page__meta" itemprop="author"><i class="fa fa-users" aria-hidden="true"></i> {{ page.authors }}</p>
@@ -38,6 +39,8 @@ layout: default
       <section class="page__content" itemprop="articleBody">
         {{ content }}
       </section>
+
+      {% include presentations.html %}
 
       {% include cite-block.html %}
 

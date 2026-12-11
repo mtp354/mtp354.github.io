@@ -28,12 +28,15 @@ assets/css/                 Compiled CSS plus academicons
 assets/js/                  dark-mode.js, theme.js, copy-bibtex.js,
                             qr-sparklines.js, qr-collapse.js, plugins, …
 
-_pages/                     Top-level pages: about, publications, talks,
-                            portfolio, resources, quantum-radar,
-                            quantum-101, topics, now, 404, archives
-_posts/                     Blog posts (`YYYY-MM-DD-slug.md`)
-_publications/              Publication entries (one Markdown file per paper)
-_talks/                     Talk entries
+_pages/                     Top-level pages: about, blog, publications
+                            (Publications & Talks), portfolio, resources,
+                            quantum-radar, topics, ctf (hidden), now, 404,
+                            archives, plus redirect stubs such as /talks/
+_posts/                     Blog posts (`YYYY-MM-DD-slug.md`), including the
+                            pinned Quantum 101 glossary
+_publications/              Publication entries (one Markdown file per paper);
+                            talks given on a paper are listed on the paper
+_talks/                     Standalone talks and posters (not tied to a paper)
 _resources/                 Curated learning-resource entries (Quantum 101 hub)
 _quantum_radar/             Auto-generated Quantum Radar report entries
                             (opportunities with embedded jobs, conferences,
@@ -43,6 +46,8 @@ files/                      PDFs, BibTeX files, and class materials linked by th
 images/                     Profile image, favicons, and the web manifest
 projects/quantum-radar/     Python pipeline that produces the Quantum Radar reports
 projects/og-images/         Script that auto-generates Open Graph share images
+projects/ctf-easter-egg/     Notes for the hidden Capture the Flag easter egg
+                            and the dedicated game server it needs
 Applicant/                  CV and cover-letter sources used by private automation;
                             excluded from the published Jekyll site
 
@@ -116,7 +121,6 @@ Private personal-radar output is ignored by git.
 | `quantum-radar-stocks.yml` | daily, post US close | Pull yfinance closes → write publicly-traded report |
 | `personal-radar-weekly.yml` | weekly / manual | Build a private opportunity digest from tracked profile inputs and append website analytics |
 | `og-images.yml` | on push | Regenerate Open Graph share images |
-| `scrape_talks.yml` | manual / scheduled | Scrape new talks |
 
 GitHub Pages handles the actual site build/deploy.
 The radar and image workflows use Python and Git only; they do not build Jekyll
@@ -145,11 +149,12 @@ before SMTP and included in the private digest artifact even if email delivery f
 
 ## Authoring content
 
-- **Blog post** — add `_posts/YYYY-MM-DD-slug.md` with the `single` layout. `difficulty` front-matter (`beginner` / `intermediate` / `advanced`) renders a colored badge.
+- **Blog post** — add `_posts/YYYY-MM-DD-slug.md` with the `single` layout. `difficulty` front-matter (`beginner` / `intermediate` / `advanced`) renders a colored badge. `pinned: true` keeps a post at the top of the blog list. `math: true` loads MathJax with `$...$` inline math (MathJax loads only on pages that need it).
 - **Publication** — add `_publications/YYYY-MM-DD-slug.md`. Optional `plain_summary` is rendered as a callout, and a sibling `.bib` in `files/` enables the in-page BibTeX cite block.
-- **Talk** — add `_talks/YYYY-MM-DD-slug.md`.
+- **Talk on one of your papers** — add it to that paper's `presentations:` list (`type`, `venue`, `date`, `location`, optional `title`, `summary`, `slidesurl`, `posterurl`). The paper then shows once on Publications & Talks, tagged as both. If the talk once had its own page, add the old URL to the paper's `redirect_from:`.
+- **Standalone talk or poster** — add `_talks/<slug>.md` with `type: "Talk"` or `type: "Poster"`, `venue`, `date`, `location`.
 - **Resource entry** — add `_resources/<topic>.md` with the appropriate `category` front-matter; rendered through the Resources hub.
-- **Navigation** — edit `_data/navigation.yml`.
+- **Navigation** — edit `_data/navigation.yml`. Tabs never hide: on narrow screens the tab row scrolls sideways.
 - **Author/sidebar info** — edit `_data/authors.yml` and the `author:` block in `_config.yml`.
 - **Generated reports** — update the relevant config or script under `projects/quantum-radar/`, then rerun the workflow or script. Hand-edit `_quantum_radar/` only for curated pages such as Movers & Shakers.
 
@@ -160,6 +165,7 @@ before SMTP and included in the private digest artifact even if email delivery f
 - Light theme variables: `_sass/theme/_default.scss`
 - Dark theme variables: `_sass/theme/_dark.scss`
 - Personal extensions and dark-mode overrides: `_sass/_site-extras.scss`
+- Header, tab row and small-screen layout: `_sass/_site-layout.scss` with `assets/js/site-ui.js`
 - Toggle behaviour: `assets/js/dark-mode.js` (sets `data-theme` on `<html>`, persists to `localStorage`, respects `prefers-color-scheme`)
 
 ---

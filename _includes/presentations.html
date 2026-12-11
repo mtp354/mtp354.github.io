@@ -1,0 +1,30 @@
+{% comment %}
+  Talks and posters given on a publication, from its `presentations` front
+  matter. Each item takes: type (Talk/Poster), venue, date, location, and
+  optionally title, summary, slidesurl, posterurl, videourl.
+{% endcomment %}
+{% if page.presentations and page.presentations.size > 0 %}
+<section class="pub-talks" aria-labelledby="pub-talks-title">
+  <h2 id="pub-talks-title" class="pub-talks__title">
+    {% if page.presentations.size == 1 %}{{ page.presentations[0].type | default: "Talk" }}{% else %}Talks &amp; posters{% endif %}
+  </h2>
+  {% for p in page.presentations %}
+    <div class="pub-talk">
+      {% if p.title %}<p class="pub-talk__title">{{ p.title }}</p>{% endif %}
+      <p class="pub-talk__meta">
+        <i class="fa fa-fw fa-person-chalkboard" aria-hidden="true"></i>
+        <em>{{ p.venue }}</em>{% if p.location %}, {{ p.location }}{% endif %}
+        {% if p.date %}&middot; <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: "%B %-d, %Y" }}</time>{% endif %}
+      </p>
+      {% if p.summary %}<div class="pub-talk__summary">{{ p.summary | markdownify }}</div>{% endif %}
+      {% if p.slidesurl or p.posterurl or p.videourl %}
+        <nav class="pub-actions" aria-label="{{ p.type | default: 'Talk' }} links">
+          {% if p.slidesurl %}<a class="pub-actions__btn" href="{{ p.slidesurl | relative_url | uri_escape }}"><i class="fa fa-chalkboard" aria-hidden="true"></i> Slides</a>{% endif %}
+          {% if p.posterurl %}<a class="pub-actions__btn" href="{{ p.posterurl | relative_url | uri_escape }}"><i class="fa fa-file-pdf" aria-hidden="true"></i> Poster</a>{% endif %}
+          {% if p.videourl %}<a class="pub-actions__btn" href="{{ p.videourl }}"><i class="fa fa-video" aria-hidden="true"></i> Video</a>{% endif %}
+        </nav>
+      {% endif %}
+    </div>
+  {% endfor %}
+</section>
+{% endif %}
