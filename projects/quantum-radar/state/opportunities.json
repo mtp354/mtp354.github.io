@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-10T13:37:25Z",
+  "generated_at": "2026-12-13T13:34:27Z",
   "items": [
     {
       "application_source": "Grants.gov",
       "deadline": "2027-04-30",
       "eligibility": [
-        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
-        "For profit organizations other than small businesses",
-        "Independent school districts",
         "Private institutions of higher education",
-        "Public and State controlled institutions of higher education",
-        "Individuals",
         "Small businesses",
+        "Independent school districts",
+        "For profit organizations other than small businesses",
+        "Individuals",
+        "Public and State controlled institutions of higher education",
+        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
         "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
       ],
       "grant_disposition": "actionable",
@@ -64,37 +64,6 @@
       "title": "AFRL/AFOSR-Taiwan NSTC Frontiers in Materials and Nanostructures: AI-Driven Discovery, Quantum Geometry, and Energy-Efficient Information Technologies 2027-2030",
       "type": "grants",
       "url": "https://www.grants.gov/search-results-detail/364165"
-    },
-    {
-      "application_source": "Grants.gov",
-      "deadline": "2026-12-11",
-      "eligibility": [
-        "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
-        "For profit organizations other than small businesses",
-        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
-        "Public and State controlled institutions of higher education",
-        "Private institutions of higher education"
-      ],
-      "grant_disposition": "actionable",
-      "id": "c1c2bc0b077c471d",
-      "matched_keywords": [
-        "grant",
-        "funding",
-        "proposal",
-        "intern",
-        "challenge",
-        "competition",
-        "quantum"
-      ],
-      "opportunity_number": "FA955026S0003",
-      "organization": "Air Force Office of Scientific Research",
-      "published": "",
-      "query": "quantum information science",
-      "score": 14,
-      "summary": "<p>This is a special Notice of Funding Opportunity Announcement (NOFO) sponsored by the Air Force Office of Scientific Research (AFOSR), which will hereafter generally be referred to as “we”, “us”, “our”, or “AFOSR.” The Fiscal Year 2027 Air Force Young Investigator Research Program (YIP) intends to support individual early career scientists and engineers who have received their Ph.D. or equivalent degrees by 01 April 2019 or later showing exceptional ability and promise for conducting basic research. The program objective is to foster creative basic research in science and engineering; enhance early career development of outstanding young investigators; and increase opportunities for the young investigators to recognize the Air Force and Space Force mission and related challenges in science and engineering.</p>\n<p>Individual awards are made to U.S. institutions of higher education, industrial laboratories, for- profit, or non-profit research organizations where the principal investigator (PI) is employed on a full-time basis and holds a regular, non-contractor position. A YIP PI must be a U.S. citizen, national, or permanent resident. Researchers working at a Federally Funded Research and Development Center (FFRDC), or a Department of War (DoW) Laboratory are not eligible for this competition.</p>\n<p>YIP awards are funded up to $150,000 per year for three years, for a total of $450,000. No single year may exceed $150,000. Please review the remainder of this announcement for additional information.</p>\n<p>Under this competition, an anticipated thirty-seven (37) traditionally funded YIPs and three (3) YIPs funded in partnership with the Laboratory for Physical Sciences (LPS) in the Quantum Information Sciences research discipline may be awarded. There may be potential for an additional 37 YIPs funded from other AFOSR research funding.&nbsp;All actions are based on the availability of funds.</p>\n<p>Proposers are encouraged to confer with the designated AFOSR Program Officer(s) prior to submitting a full proposal. We will evaluate proposals using an internal review panel. AFOSR reserves the right to select and fund all, some, or none of the proposals from any of the topics below. AFOSR provides no funding for direct reimbursement of proposal development costs. Technical and budget proposals (or any other material) submitted in response to this NOFO will not be returned. It is the policy of AFOSR to treat all white papers and proposals submitted under this NOFO as sensitive competitive information and to disclose their contents only for the purposes of evaluation.</p>\n<p><strong>White papers briefly summarizing the proposed institution’s ideas are required</strong>. Submit white papers to our whitepaper portal, which is linked below. The topic points of contact (POCs) will coordinate to provide feedback on the white papers.</p>\n<p>The proposals will need to include a data management plan, outlining how samples and data collected in the program will be stored and managed. This includes but is not restricted to issues such as standards for data and metadata collection, content and format, data archiving, database management, and data sharing within, outside the awardee and beyond the lifetime of the grant. This precondition is modeled on the National Science Foundation Data Management Plan requirement (e.g., https://www.nsf.gov/eng/data-management-plans).</p>\n<p>IMPORTANT NOTE: Applicants should be alert for any amendments that may modify the announcement. Amendments to the original Notice of Funding Opportunity (NOFO) will be posted to the Grants.gov Webpage: https://www.grants.gov/.</p>\n<p>IMPORTANT DATES: Pre-proposal inquiries and questions, regarding white papers and the submission of those white papers, must be received in writing by electronic mail to the address(es) of this NOFO not later than <strong>17 September 2026</strong> at 11:59 PM Eastern Time to be considered. The Government will respond to any pre-proposal inquiries or questions via public posting, or individual responses, no later than COB on <strong>24 September 2026.</strong></p>\n<p>Whitepapers must be received by <strong>09 October 2026</strong> at 11:59 PM Eastern Time via submission to <a href=\"https://afosr.gov1.qualtrics.com/jfe/form/SV_eKuTqm9qezoDYep\" target=\"_blank\">https://afosr.gov1.qualtrics.com/jfe/form/SV_eKuTqm9qezoDYep</a> to be considered. White paper evaluation is meant to initially assess the capability of a proposed effort. White papers must be no more than five (5) pages in length. References and CV/bios will not count against the page limit. Please review this announcement in its entirety prior to submitting a white paper.</p>\n<p>The government will respond to the white paper determination before COB on <strong>06 November 2026</strong>.</p>\n<p>Proposals must be received electronically through Grants.gov by <strong>11 December 2026 </strong>at 11:59 PM Eastern Time to be considered.</p>\n<p>We anticipate that we will notify proposers of selection or non-selection for award no later than <strong>26 April 2027</strong>. We anticipate awards to be made by <strong>01 May 2027</strong>, barring delays.&nbsp;</p>\n<p><br></p>",
-      "title": "Air Force Fiscal Year 2027 Young Investigator Program (YIP)",
-      "type": "grants",
-      "url": "https://www.grants.gov/search-results-detail/363829"
     },
     {
       "application_source": "Grants.gov",
@@ -168,22 +137,6 @@
       "title": "NIELIT Hyderabad and QClairvoyance Train Over 200 Students in Quantum Technology - The Quantum Insider",
       "type": "other",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGtsb3BvVE1OSUxod3NIQUxwcHdYTFlFZXVaa0lYWmNxV2ZGeWNhQnRfVk4xMU14WnJSQ2FZLUpYLXBQUF9tcW5Na3ZMSkMxdWZxblFPb1RjUlNSMWJsazhZT1dzS3hIb0M5SGZlb09ERl9wZ0R3VXZQRDBwTW1IeGlUeFdGYlpnZlV2QWVoLXNaenVFVko0ZGNBc0ltNS0tTVBnZFpEekVlOVlYZWxz?oc=5"
-    },
-    {
-      "id": "9ed213e2bca1189e",
-      "matched_keywords": [
-        "workshop",
-        "quantum",
-        "quantum computing",
-        "quantum technology"
-      ],
-      "published": "2026-11-17T08:00:00Z",
-      "query": "quantum computing workshop students",
-      "score": 10,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDg4V1lSdkd5VVFjNndpN21rYkZVUlJqSHFhVDh3alZGVjNCYVRoV3A3UFRBeFU0ZjFXZEdqX0NIdXJxSWg5Ul9FSEpvNUR6djdEZjFaX2lRVkFmRldyQWlPVHdNN1pTTkUyZDBmcEtNc1h6eFRHNDVWUVNBQmpiOHFSZTRWTTJBXzRxekM2dXJ3VkxKZXFJZ0M2NGJLUjVIX2N1cmcyTWxEMFgz?oc=5\" target=\"_blank\">NIELIT Hyderabad, QClairvoyance Train Over 200 Students in Quantum Technology</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">India Education Diary</font>",
-      "title": "NIELIT Hyderabad, QClairvoyance Train Over 200 Students in Quantum Technology - India Education Diary",
-      "type": "other",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDg4V1lSdkd5VVFjNndpN21rYkZVUlJqSHFhVDh3alZGVjNCYVRoV3A3UFRBeFU0ZjFXZEdqX0NIdXJxSWg5Ul9FSEpvNUR6djdEZjFaX2lRVkFmRldyQWlPVHdNN1pTTkUyZDBmcEtNc1h6eFRHNDVWUVNBQmpiOHFSZTRWTTJBXzRxekM2dXJ3VkxKZXFJZ0M2NGJLUjVIX2N1cmcyTWxEMFgz?oc=5"
     },
     {
       "id": "a341552e2c8adbd8",
@@ -320,30 +273,6 @@
         "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
       ],
       "grant_disposition": "actionable",
-      "id": "5c63eba3c58e5813",
-      "matched_keywords": [
-        "proposal",
-        "intern",
-        "quantum",
-        "quantum computing"
-      ],
-      "opportunity_number": "PD-26-366Y",
-      "organization": "U.S. National Science Foundation",
-      "published": "",
-      "query": "quantum computing",
-      "score": 9,
-      "summary": "<p>The Transport Phenomena (TP) program supports fundamental research to understand, model, and control the transport of mass, momentum, energy, and species across multiple scales. Innovative TP research supports advances in artificial intelligence; manufacturing; biotechnology; microelectronics; energy generation, extraction, and utilization; nuclear energy; quantum science and engineering; and other national priorities.</p><p>TP projects involve experiments, theory, and/or computational modeling. They aim to improve understanding and to create novel analytical techniques. While projects focus on fundamental principles, they also have a clear vision of how research outcomes will benefit applications in engineering.</p><p>TP supports research on the dynamics of single- and multiphase systems. Special interests include flow separation, transition to turbulence, drag reduction, cavitation, instabilities, and reactive flows. The program encourages research on the connection between dynamics at the microscale and material and flow properties at the macroscale. Fluids of interest include liquids, gases, suspensions, emulsions, granular materials, active fluids, biological fluids, colloids, aerosols, bubbles and drops, and fluids with surfactants.</p><p>TP supports research on physicochemical phenomena at the interfaces between fluids and between fluids and solids. These phenomena include adsorption and desorption of nanoparticles and surfactants; bulk and interfacial rheology; wetting and capillarity phenomena; electrokinetics; flow in porous media; and directed and self-assembly of particles.</p><p>TP supports research on thermodynamics and thermal transport involving conduction, diffusion, convection, phase transition, and radiation. Research may be across scales, in complex structures and at interfaces, in microelectronic devices, and in biological systems. Projects involving phonon transport and quantum thermal phenomena are welcome.</p><p>TP encourages proposals focused on combustion of gas, liquid and solid fuels. Combustion topics of interest include chemical kinetic modeling, turbulence-chemistry interactions, detonations, plasma assisted reacting flows, sustainable fuels, mechanisms for pollutant control, and in-situ diagnostic methods. The program also supports research on wildland fire behavior that aims to prevent wildfire spread, inhibit its growth, and/or predict and mitigate fires at the wildland-urban interface.</p><p>Partnerships: To speed discovery and innovation, NSF partners with federal agencies, industry, international groups, and others. Current opportunities are at <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/eng/partnerships\">NSF ENG Partnerships. </a></p>",
-      "title": "Transport Phenomena (TP)",
-      "type": "grants",
-      "url": "https://www.grants.gov/search-results-detail/362063"
-    },
-    {
-      "application_source": "Grants.gov",
-      "deadline": null,
-      "eligibility": [
-        "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
-      ],
-      "grant_disposition": "actionable",
       "id": "adc65ef018dbe916",
       "matched_keywords": [
         "funding",
@@ -362,49 +291,103 @@
       "url": "https://www.grants.gov/search-results-detail/363621"
     },
     {
-      "id": "427aa5547fb5a3ce",
+      "application_source": "Grants.gov",
+      "deadline": null,
+      "eligibility": [
+        "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+      ],
+      "grant_disposition": "actionable",
+      "id": "5c63eba3c58e5813",
+      "matched_keywords": [
+        "proposal",
+        "intern",
+        "quantum",
+        "quantum computing"
+      ],
+      "opportunity_number": "PD-26-366Y",
+      "organization": "U.S. National Science Foundation",
+      "published": "",
+      "query": "quantum computing",
+      "score": 9,
+      "summary": "<p>The Transport Phenomena (TP) program supports fundamental research to understand, model, and control the transport of mass, momentum, energy, and species across multiple scales. Innovative TP research supports advances in artificial intelligence; manufacturing; biotechnology; microelectronics; energy generation, extraction, and utilization; nuclear energy; quantum science and engineering; and other national priorities.</p><p>TP projects involve experiments, theory, and/or computational modeling. They aim to improve understanding and to create novel analytical techniques. While projects focus on fundamental principles, they also have a clear vision of how research outcomes will benefit applications in engineering.</p><p>TP supports research on the dynamics of single- and multiphase systems. Special interests include flow separation, transition to turbulence, drag reduction, cavitation, instabilities, and reactive flows. The program encourages research on the connection between dynamics at the microscale and material and flow properties at the macroscale. Fluids of interest include liquids, gases, suspensions, emulsions, granular materials, active fluids, biological fluids, colloids, aerosols, bubbles and drops, and fluids with surfactants.</p><p>TP supports research on physicochemical phenomena at the interfaces between fluids and between fluids and solids. These phenomena include adsorption and desorption of nanoparticles and surfactants; bulk and interfacial rheology; wetting and capillarity phenomena; electrokinetics; flow in porous media; and directed and self-assembly of particles.</p><p>TP supports research on thermodynamics and thermal transport involving conduction, diffusion, convection, phase transition, and radiation. Research may be across scales, in complex structures and at interfaces, in microelectronic devices, and in biological systems. Projects involving phonon transport and quantum thermal phenomena are welcome.</p><p>TP encourages proposals focused on combustion of gas, liquid and solid fuels. Combustion topics of interest include chemical kinetic modeling, turbulence-chemistry interactions, detonations, plasma assisted reacting flows, sustainable fuels, mechanisms for pollutant control, and in-situ diagnostic methods. The program also supports research on wildland fire behavior that aims to prevent wildfire spread, inhibit its growth, and/or predict and mitigate fires at the wildland-urban interface.</p><p>Partnerships: To speed discovery and innovation, NSF partners with federal agencies, industry, international groups, and others. Current opportunities are at <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/eng/partnerships\">NSF ENG Partnerships. </a></p>",
+      "title": "Transport Phenomena (TP)",
+      "type": "grants",
+      "url": "https://www.grants.gov/search-results-detail/362063"
+    },
+    {
+      "id": "e16b3af191a8caae",
       "matched_keywords": [
         "workshop",
         "quantum",
         "quantum computing"
       ],
-      "published": "2026-12-10T05:12:10Z",
+      "published": "2026-11-30T19:13:10Z",
       "query": "quantum computing workshop students",
       "score": 7,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9QV0JqdERDSGstMUswZlN1V2xIWkM3eDUtQmJpUEM2dDhRcjBGN1FTaFdjSHZrbGJLb3JCcGQtNzJwZEpzbkgyZ1VDdnhWUGs4OVVzUUNodEhQWUxmUERqMjJkMUxEdjhfSVE?oc=5\" target=\"_blank\">MITK Moodlakatte concludes Q-SFDP 2026, launches 'Karavali Karnataka Quantum Network'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daijiworld</font>",
-      "title": "MITK Moodlakatte concludes Q-SFDP 2026, launches 'Karavali Karnataka Quantum Network' - Daijiworld",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTAySnlYLTM0Q3BOdnJ5eDBJSGNYN1o5MkhOX0E1Y0xiVVpJWnRULWViVEN6bnFpaDQxc3l5X3huM1hfWXc0VVpMSlljVUZzdUlNbU1wSHRkM0dIYXZ0ODZIQ1dIYnBlZmdpVEcwY3dSbGxqVjJjZDVTck5SVFhKNmFDZnVmN2c?oc=5\" target=\"_blank\">UA Little Rock to Host Arkansas Quantum Summit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">University of Arkansas at Little Rock</font>",
+      "title": "UA Little Rock to Host Arkansas Quantum Summit - University of Arkansas at Little Rock",
       "type": "other",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QV0JqdERDSGstMUswZlN1V2xIWkM3eDUtQmJpUEM2dDhRcjBGN1FTaFdjSHZrbGJLb3JCcGQtNzJwZEpzbkgyZ1VDdnhWUGs4OVVzUUNodEhQWUxmUERqMjJkMUxEdjhfSVE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTAySnlYLTM0Q3BOdnJ5eDBJSGNYN1o5MkhOX0E1Y0xiVVpJWnRULWViVEN6bnFpaDQxc3l5X3huM1hfWXc0VVpMSlljVUZzdUlNbU1wSHRkM0dIYXZ0ODZIQ1dIYnBlZmdpVEcwY3dSbGxqVjJjZDVTck5SVFhKNmFDZnVmN2c?oc=5"
     },
     {
-      "id": "8e8b24ce0977e4df",
+      "id": "cf68a5fa79fae0e8",
+      "matched_keywords": [
+        "workshop",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-11-18T07:30:00Z",
+      "query": "quantum computing workshop students",
+      "score": 7,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU2JmcU9KNUZHb0pCRElpdkFwczBBTmZlMlRYMkxmUWhaRlVEZm9Xc0ZqcEdEQk1PVzE5VkN4S05ER3Z0LURGQ1NubmFuV2kxSVFUQjhFTW5ORXkwUE9TZTQtaHJWZWNmV1lhY3BfcFZxcmZnYWQ0ZXJ2WlNVakhsNlVLM2VvSmdNMDNmUTlEZWNGUnZUcXFkQ2gxTnB5el9TRnRhUDdhTUPSAbYBQVVfeXFMUG1iVVRBcGMwQlRCOEp1ME9obmhaa0tiRHREV1J6eFVaSUNxaEF3Z2ZhdGNhTWt6dk5hNGtXTXZaeS1vZHpZSTVvRlpjcDAzTzB2Qk1HRXp0Vnk3TF9LZWNiOW03ZlJHOVBoT3Y4TkV5MmpYZmthNzBQQ3dhV215T0Y2VERWSUpRM1poaE1UNUhPOEtrbGdMdXoycjFhT21QLVVsR2hhUmpuNzVBUDg4ZS1FM29GN1E?oc=5\" target=\"_blank\">NIELIT Hyderabad trains over 200 students in quantum computing, cryptography</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EdexLive</font>",
+      "title": "NIELIT Hyderabad trains over 200 students in quantum computing, cryptography - EdexLive",
+      "type": "other",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU2JmcU9KNUZHb0pCRElpdkFwczBBTmZlMlRYMkxmUWhaRlVEZm9Xc0ZqcEdEQk1PVzE5VkN4S05ER3Z0LURGQ1NubmFuV2kxSVFUQjhFTW5ORXkwUE9TZTQtaHJWZWNmV1lhY3BfcFZxcmZnYWQ0ZXJ2WlNVakhsNlVLM2VvSmdNMDNmUTlEZWNGUnZUcXFkQ2gxTnB5el9TRnRhUDdhTUPSAbYBQVVfeXFMUG1iVVRBcGMwQlRCOEp1ME9obmhaa0tiRHREV1J6eFVaSUNxaEF3Z2ZhdGNhTWt6dk5hNGtXTXZaeS1vZHpZSTVvRlpjcDAzTzB2Qk1HRXp0Vnk3TF9LZWNiOW03ZlJHOVBoT3Y4TkV5MmpYZmthNzBQQ3dhV215T0Y2VERWSUpRM1poaE1UNUhPOEtrbGdMdXoycjFhT21QLVVsR2hhUmpuNzVBUDg4ZS1FM29GN1E?oc=5"
+    },
+    {
+      "id": "acc7cf07b1c42088",
+      "matched_keywords": [
+        "workshop",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-11-16T09:55:29Z",
+      "query": "quantum computing workshop students",
+      "score": 7,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE8zV1R3ckYxdEczWThTbkxIeWVrVHA4VjJleklMbF9EdlJBWVkyaVFVc1A0eHd5Y3d6c2Ywa0YwMDBWSFhRRFg5d293dGRWRVNEaTFQeW14bzY2TEVtc3FDMkZhZFFCUDItamVxMzJteDNRWldaSzhz?oc=5\" target=\"_blank\">St. John’s Students Study Quantum Physics Alongside The Great Books</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
+      "title": "St. John’s Students Study Quantum Physics Alongside The Great Books - Quantum Zeitgeist",
+      "type": "other",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zV1R3ckYxdEczWThTbkxIeWVrVHA4VjJleklMbF9EdlJBWVkyaVFVc1A0eHd5Y3d6c2Ywa0YwMDBWSFhRRFg5d293dGRWRVNEaTFQeW14bzY2TEVtc3FDMkZhZFFCUDItamVxMzJteDNRWldaSzhz?oc=5"
+    },
+    {
+      "id": "9b7c0499df8fd93e",
       "matched_keywords": [
         "hackathon",
         "quantum",
         "quantum computing"
       ],
-      "published": "2026-12-04T22:50:43Z",
+      "published": "2026-11-11T08:00:00Z",
       "query": "quantum hackathon",
       "score": 7,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1UNGVBWXktYVd1M0xmWWkxOHdxSlhwZ25iX0VWYWtnbWhJUm1uZ1ktRTZ4cW9NNWRjR0JrUC1nMHZrSFlvNlZRR2hfWFJsSE1qOHJDMXJsb012WW9EdXl3ckMwaTVpLTgzQnQtTlhiS29ZOU9vQUFLeWdR?oc=5\" target=\"_blank\">UIC hosts its first quantum computing hackathon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UIC today</font>",
-      "title": "UIC hosts its first quantum computing hackathon - UIC today",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBfZVJXWnltZFh6X1hwQVVCM2dpZ3dlT2FzVTd1NDRpdjZWcFVEWFp1Yy1IM0M3aUk5WmNkVC1Lc3ZWQTZfWm9mR2J3LUI0S055S2JoZUxpY2pONnBMdll3cmZZc21Qb0Z6ZDhkYnNJZl9iMXV1RHpTTHItMkdXYksxY0FjZUZFSUdXQmxKeU1MdWEwRzZkb1Z3?oc=5\" target=\"_blank\">IHRD and Bloq Quantum Partner to Expand Quantum Computing Education in Kerala</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Quantum Insider</font>",
+      "title": "IHRD and Bloq Quantum Partner to Expand Quantum Computing Education in Kerala - The Quantum Insider",
+      "type": "other",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBfZVJXWnltZFh6X1hwQVVCM2dpZ3dlT2FzVTd1NDRpdjZWcFVEWFp1Yy1IM0M3aUk5WmNkVC1Lc3ZWQTZfWm9mR2J3LUI0S055S2JoZUxpY2pONnBMdll3cmZZc21Qb0Z6ZDhkYnNJZl9iMXV1RHpTTHItMkdXYksxY0FjZUZFSUdXQmxKeU1MdWEwRzZkb1Z3?oc=5"
+    },
+    {
+      "id": "ed333427142e24bb",
+      "matched_keywords": [
+        "hackathon",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-11-05T08:00:00Z",
+      "query": "quantum hackathon",
+      "score": 7,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHNHalBWZjFmRDJ4d0xZOURTbGpad0FOZE1ZV1lLcjNoZGNLdnVCei1mQzdxVmJjZHFGN0RZeWhVODhydDczcy1WRlc1VklEM3VURk40Q2NZQWdGSUJFVHNQeFBPcEVzSlNVeHBoTzBBVXJESm1DbkEzaDVkQlpIaERvMDZiSzkyQy1NWkMyaHNyaEd5dHROdGJlRQ?oc=5\" target=\"_blank\">MTSU Hosts Interstate Hackathon to Expand Quantum Computing Education</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Quantum Insider</font>",
+      "title": "MTSU Hosts Interstate Hackathon to Expand Quantum Computing Education - The Quantum Insider",
       "type": "hackathons",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UNGVBWXktYVd1M0xmWWkxOHdxSlhwZ25iX0VWYWtnbWhJUm1uZ1ktRTZ4cW9NNWRjR0JrUC1nMHZrSFlvNlZRR2hfWFJsSE1qOHJDMXJsb012WW9EdXl3ckMwaTVpLTgzQnQtTlhiS29ZOU9vQUFLeWdR?oc=5"
-    },
-    {
-      "id": "27ce16b97945640b",
-      "matched_keywords": [
-        "hackathon",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-12-04T18:58:32Z",
-      "query": "quantum hackathon",
-      "score": 7,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQdjYwUEJZSXBIaE5kMXhMcG53YjNVQzFPc2szTThScGliWERkY05xNXVPbE9Va1V4LWxPd1ZGa3psSHg5UzY1VVZVZ0tHR1hmLXE3LWNuRGFwUFpBV2FBcG8yOGI5TEo5LTA0dEZhTXE2amczZm5tSVoxYUpMd1FidDFFUWh3QTczSVNqVktlS0xxRUZBaU1HMzduRUNaUmpDelQtcHEydXRuNnZYbTVCek4xUnRMbDl5QnY3ejRGTjh0R0ht?oc=5\" target=\"_blank\">Satoshi’s Bitcoin Is Ultimate Quantum Computing Test, Tether CEO Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
-      "title": "Satoshi’s Bitcoin Is Ultimate Quantum Computing Test, Tether CEO Says - TradingView",
-      "type": "other",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdjYwUEJZSXBIaE5kMXhMcG53YjNVQzFPc2szTThScGliWERkY05xNXVPbE9Va1V4LWxPd1ZGa3psSHg5UzY1VVZVZ0tHR1hmLXE3LWNuRGFwUFpBV2FBcG8yOGI5TEo5LTA0dEZhTXE2amczZm5tSVoxYUpMd1FidDFFUWh3QTczSVNqVktlS0xxRUZBaU1HMzduRUNaUmpDelQtcHEydXRuNnZYbTVCek4xUnRMbDl5QnY3ejRGTjh0R0ht?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHNHalBWZjFmRDJ4d0xZOURTbGpad0FOZE1ZV1lLcjNoZGNLdnVCei1mQzdxVmJjZHFGN0RZeWhVODhydDczcy1WRlc1VklEM3VURk40Q2NZQWdGSUJFVHNQeFBPcEVzSlNVeHBoTzBBVXJESm1DbkEzaDVkQlpIaERvMDZiSzkyQy1NWkMyaHNyaEd5dHROdGJlRQ?oc=5"
     }
   ]
 }
