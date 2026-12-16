@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-13T13:34:27Z",
+  "generated_at": "2026-12-16T13:34:08Z",
   "items": [
     {
       "application_source": "Grants.gov",
       "deadline": "2027-04-30",
       "eligibility": [
+        "Independent school districts",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
         "Private institutions of higher education",
         "Small businesses",
-        "Independent school districts",
-        "For profit organizations other than small businesses",
-        "Individuals",
         "Public and State controlled institutions of higher education",
+        "Individuals",
         "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
-        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        "For profit organizations other than small businesses"
       ],
       "grant_disposition": "actionable",
       "id": "1a7530639af44b85",
@@ -123,7 +123,7 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZUhzUFFnZjBBV2R0T3FOLWVkWWxJWF9oNVllbXVVWDRzUDBTZ0N0MHV3b1VNblZaM3QwczZ4QWItZGNPVWtEVkdhMXJ4dXdubEdSTGVTQUhHVVFzbTVobUhzQ2FXM1doQk9WVWVubGZSSkpxUFNkVjd1eUwzTnE5dkxYRnJLcFprT0ZDV19tRW9icWViUTZpNC01OFk3VXhtQVk0R0FBNHBvVzEyS3FrUTZrSW54OVNSNVRvc3kzQmpFYXhpTkhxRXNIRjRxbEXSAdQBQVVfeXFMUHJZSFhHMEowc2NQdE5lSllJUm1jZE53YVgwSVcta3FBX3ZQQ3F0a2FxMW5GcTB4ekVnOHlXZXROOWRSMnVmenlaMHFfdnJld0laTlphSzh5cmlSQjZ2VElTaXZ4REtFa0RJaDE2SnBzd25xQXFhMUlKd1hLNXRNQWxiLVdGVWFQVTFVS2x1eTJOQlVsN2JBeVRma04wRUY4T2FqR1hzU2J1TlR4b2xuRWZCOFdzdlBfOTZKa3NtSEVtUHg0a0JjX0dtOHlRQ2NyZlFvclk?oc=5"
     },
     {
-      "id": "cd3b440ad5de265f",
+      "id": "9ed213e2bca1189e",
       "matched_keywords": [
         "workshop",
         "quantum",
@@ -133,42 +133,10 @@
       "published": "2026-11-17T08:00:00Z",
       "query": "quantum computing workshop students",
       "score": 10,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGtsb3BvVE1OSUxod3NIQUxwcHdYTFlFZXVaa0lYWmNxV2ZGeWNhQnRfVk4xMU14WnJSQ2FZLUpYLXBQUF9tcW5Na3ZMSkMxdWZxblFPb1RjUlNSMWJsazhZT1dzS3hIb0M5SGZlb09ERl9wZ0R3VXZQRDBwTW1IeGlUeFdGYlpnZlV2QWVoLXNaenVFVko0ZGNBc0ltNS0tTVBnZFpEekVlOVlYZWxz?oc=5\" target=\"_blank\">NIELIT Hyderabad and QClairvoyance Train Over 200 Students in Quantum Technology</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Quantum Insider</font>",
-      "title": "NIELIT Hyderabad and QClairvoyance Train Over 200 Students in Quantum Technology - The Quantum Insider",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDg4V1lSdkd5VVFjNndpN21rYkZVUlJqSHFhVDh3alZGVjNCYVRoV3A3UFRBeFU0ZjFXZEdqX0NIdXJxSWg5Ul9FSEpvNUR6djdEZjFaX2lRVkFmRldyQWlPVHdNN1pTTkUyZDBmcEtNc1h6eFRHNDVWUVNBQmpiOHFSZTRWTTJBXzRxekM2dXJ3VkxKZXFJZ0M2NGJLUjVIX2N1cmcyTWxEMFgz?oc=5\" target=\"_blank\">NIELIT Hyderabad, QClairvoyance Train Over 200 Students in Quantum Technology</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">India Education Diary</font>",
+      "title": "NIELIT Hyderabad, QClairvoyance Train Over 200 Students in Quantum Technology - India Education Diary",
       "type": "other",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGtsb3BvVE1OSUxod3NIQUxwcHdYTFlFZXVaa0lYWmNxV2ZGeWNhQnRfVk4xMU14WnJSQ2FZLUpYLXBQUF9tcW5Na3ZMSkMxdWZxblFPb1RjUlNSMWJsazhZT1dzS3hIb0M5SGZlb09ERl9wZ0R3VXZQRDBwTW1IeGlUeFdGYlpnZlV2QWVoLXNaenVFVko0ZGNBc0ltNS0tTVBnZFpEekVlOVlYZWxz?oc=5"
-    },
-    {
-      "id": "a341552e2c8adbd8",
-      "matched_keywords": [
-        "internship",
-        "intern",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-12-07T08:00:00Z",
-      "query": "quantum computing internship",
-      "score": 9,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPRC02NE00dm5LTmtSNkZRMkJWWjlEeE1Rb2lQYXBUbFRLcDVmNHVXU2NKVzRTUzBGQ0RwelEtU3Nxd2FjZEpZeHgxZW1vUmx2NDFCdkRwa1VNcjU0b2JHNjZtRkNJNVlleFdjZ09EYlkzelJZYkQ1RGZpZGNYZXlDeXR0OTZRQQ?oc=5\" target=\"_blank\">Illinois Edelheit Award Assists Students With Quantum Internships</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
-      "title": "Illinois Edelheit Award Assists Students With Quantum Internships - Quantum Zeitgeist",
-      "type": "internships",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRC02NE00dm5LTmtSNkZRMkJWWjlEeE1Rb2lQYXBUbFRLcDVmNHVXU2NKVzRTUzBGQ0RwelEtU3Nxd2FjZEpZeHgxZW1vUmx2NDFCdkRwa1VNcjU0b2JHNjZtRkNJNVlleFdjZ09EYlkzelJZYkQ1RGZpZGNYZXlDeXR0OTZRQQ?oc=5"
-    },
-    {
-      "id": "87346be5e73da824",
-      "matched_keywords": [
-        "hackathon",
-        "challenge",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-11-19T08:00:00Z",
-      "query": "quantum hackathon",
-      "score": 9,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHNGaDJTQWU0MVZaTk5hTlJxUmF3UkdqaGdoZnlnSHJTd2dXMGdtWmZOelZBcnhkMUlCUHhzWng3NUttNFE2MTB0NW9ldjRfY2psanhkMGZ2SnNJTjFwTnRnVUNEeGlrcW0zblJxeXlMNlJOTWQzQ2RaaVRYR2pQWWpJaHFybGpYSVdNWlh2M2g4NGVOdGE5MkZ4QTZuWXI5RzdYU053N3p3TzJLYURpWl9R?oc=5\" target=\"_blank\">Students Use Quantum Computing to Address Electric Grid Challenges at Tennessee Hackathon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Quantum Insider</font>",
-      "title": "Students Use Quantum Computing to Address Electric Grid Challenges at Tennessee Hackathon - The Quantum Insider",
-      "type": "hackathons",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHNGaDJTQWU0MVZaTk5hTlJxUmF3UkdqaGdoZnlnSHJTd2dXMGdtWmZOelZBcnhkMUlCUHhzWng3NUttNFE2MTB0NW9ldjRfY2psanhkMGZ2SnNJTjFwTnRnVUNEeGlrcW0zblJxeXlMNlJOTWQzQ2RaaVRYR2pQWWpJaHFybGpYSVdNWlh2M2g4NGVOdGE5MkZ4QTZuWXI5RzdYU053N3p3TzJLYURpWl9R?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDg4V1lSdkd5VVFjNndpN21rYkZVUlJqSHFhVDh3alZGVjNCYVRoV3A3UFRBeFU0ZjFXZEdqX0NIdXJxSWg5Ul9FSEpvNUR6djdEZjFaX2lRVkFmRldyQWlPVHdNN1pTTkUyZDBmcEtNc1h6eFRHNDVWUVNBQmpiOHFSZTRWTTJBXzRxekM2dXJ3VkxKZXFJZ0M2NGJLUjVIX2N1cmcyTWxEMFgz?oc=5"
     },
     {
       "id": "63e01bd3270bd404",
@@ -201,22 +169,6 @@
       "title": "Florida Atlantic Hosts Inaugural Statewide Quantum Hackathon Championship - Florida Atlantic University",
       "type": "hackathons",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNDhlTjdzZkJxdm1PNW95ckZYYmJmN2pFWXk2aEx4SVBOYzIzajNMbzVXTm8zeWlOeERwY0FTTzI2Wk01VE1SNUc1Z3VfYVVhUEpjM0M0Rk1rcTNWNWJjU2RqS1pzUDVPQVhVNEljb2R3SDc3Zm54MjJwX0lXM2tBa0tWbEZYUTE4VGxWaU5WQ2JuVWR1RmFVMFNXdmQ3NlZuYkZCWE5UY1JxSDZVdG0yZWV3?oc=5"
-    },
-    {
-      "id": "f06ff5e0b8873bc5",
-      "matched_keywords": [
-        "internship",
-        "intern",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-10-28T17:58:11Z",
-      "query": "quantum computing internship",
-      "score": 9,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWHlQekVaWjlZemlNVERfTlBYWFdvT3VJanJCOXRYa1FYR1NENXRkdENDOTdOaUlnS3RpcldpZFkwelhzRW5BMVVRTUEzMGJwTk05U3VDRFlLX0Z1a0J2eEN1S2MyS2xTVTdrRURod1llX09mQ1N0VVM5OXROZC13MWNPMGg5MkpEMExhZGxySHYwY3BvY1l1WERNYkplQ3FtU2pmeHZqQ2JlalJzT0dnelkydmloekRoOEpQVHBjNS1tbTE2MXllYjhmOWZINWx1eU1uS3FLekJzcmlGSk9JcVVTUG9SLVRB?oc=5\" target=\"_blank\">A research intern’s journey from computer vision to physical intelligence at Microsoft Research Asia – Tokyo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Microsoft</font>",
-      "title": "A research intern’s journey from computer vision to physical intelligence at Microsoft Research Asia – Tokyo - Microsoft",
-      "type": "internships",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWHlQekVaWjlZemlNVERfTlBYWFdvT3VJanJCOXRYa1FYR1NENXRkdENDOTdOaUlnS3RpcldpZFkwelhzRW5BMVVRTUEzMGJwTk05U3VDRFlLX0Z1a0J2eEN1S2MyS2xTVTdrRURod1llX09mQ1N0VVM5OXROZC13MWNPMGg5MkpEMExhZGxySHYwY3BvY1l1WERNYkplQ3FtU2pmeHZqQ2JlalJzT0dnelkydmloekRoOEpQVHBjNS1tbTE2MXllYjhmOWZINWx1eU1uS3FLekJzcmlGSk9JcVVTUG9SLVRB?oc=5"
     },
     {
       "application_source": "Grants.gov",
@@ -345,21 +297,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU2JmcU9KNUZHb0pCRElpdkFwczBBTmZlMlRYMkxmUWhaRlVEZm9Xc0ZqcEdEQk1PVzE5VkN4S05ER3Z0LURGQ1NubmFuV2kxSVFUQjhFTW5ORXkwUE9TZTQtaHJWZWNmV1lhY3BfcFZxcmZnYWQ0ZXJ2WlNVakhsNlVLM2VvSmdNMDNmUTlEZWNGUnZUcXFkQ2gxTnB5el9TRnRhUDdhTUPSAbYBQVVfeXFMUG1iVVRBcGMwQlRCOEp1ME9obmhaa0tiRHREV1J6eFVaSUNxaEF3Z2ZhdGNhTWt6dk5hNGtXTXZaeS1vZHpZSTVvRlpjcDAzTzB2Qk1HRXp0Vnk3TF9LZWNiOW03ZlJHOVBoT3Y4TkV5MmpYZmthNzBQQ3dhV215T0Y2VERWSUpRM1poaE1UNUhPOEtrbGdMdXoycjFhT21QLVVsR2hhUmpuNzVBUDg4ZS1FM29GN1E?oc=5"
     },
     {
-      "id": "acc7cf07b1c42088",
-      "matched_keywords": [
-        "workshop",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-11-16T09:55:29Z",
-      "query": "quantum computing workshop students",
-      "score": 7,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE8zV1R3ckYxdEczWThTbkxIeWVrVHA4VjJleklMbF9EdlJBWVkyaVFVc1A0eHd5Y3d6c2Ywa0YwMDBWSFhRRFg5d293dGRWRVNEaTFQeW14bzY2TEVtc3FDMkZhZFFCUDItamVxMzJteDNRWldaSzhz?oc=5\" target=\"_blank\">St. John’s Students Study Quantum Physics Alongside The Great Books</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
-      "title": "St. John’s Students Study Quantum Physics Alongside The Great Books - Quantum Zeitgeist",
-      "type": "other",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zV1R3ckYxdEczWThTbkxIeWVrVHA4VjJleklMbF9EdlJBWVkyaVFVc1A0eHd5Y3d6c2Ywa0YwMDBWSFhRRFg5d293dGRWRVNEaTFQeW14bzY2TEVtc3FDMkZhZFFCUDItamVxMzJteDNRWldaSzhz?oc=5"
-    },
-    {
       "id": "9b7c0499df8fd93e",
       "matched_keywords": [
         "hackathon",
@@ -375,6 +312,21 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBfZVJXWnltZFh6X1hwQVVCM2dpZ3dlT2FzVTd1NDRpdjZWcFVEWFp1Yy1IM0M3aUk5WmNkVC1Lc3ZWQTZfWm9mR2J3LUI0S055S2JoZUxpY2pONnBMdll3cmZZc21Qb0Z6ZDhkYnNJZl9iMXV1RHpTTHItMkdXYksxY0FjZUZFSUdXQmxKeU1MdWEwRzZkb1Z3?oc=5"
     },
     {
+      "id": "f6697997dedc2b42",
+      "matched_keywords": [
+        "hackathon",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-11-10T08:00:00Z",
+      "query": "quantum hackathon",
+      "score": 7,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNc1JYRVhxNUhrWXJvRWljOFdJMUVCSE9sZjFBZkFWZEUyRW5JQXF4UkhzVEg2MGhldEFOTjRpU2Y1LTVlTEpKbU92ejU2b0dtVGtmYmd3dFVod0U5Z3UtcktPd2lEWFhzTGcyMmRUTDd3eV9ob1pvaGJtbXp5bG1TVGdYVWxEQTE0UkJ0Q2VPajlDUmpyZGVjdkxlWllWWUpH?oc=5\" target=\"_blank\">UCF Doctoral Student Wins 2nd Place in Global Quantum Computing Hackathon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">University of Central Florida</font>",
+      "title": "UCF Doctoral Student Wins 2nd Place in Global Quantum Computing Hackathon - University of Central Florida",
+      "type": "hackathons",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc1JYRVhxNUhrWXJvRWljOFdJMUVCSE9sZjFBZkFWZEUyRW5JQXF4UkhzVEg2MGhldEFOTjRpU2Y1LTVlTEpKbU92ejU2b0dtVGtmYmd3dFVod0U5Z3UtcktPd2lEWFhzTGcyMmRUTDd3eV9ob1pvaGJtbXp5bG1TVGdYVWxEQTE0UkJ0Q2VPajlDUmpyZGVjdkxlWllWWUpH?oc=5"
+    },
+    {
       "id": "ed333427142e24bb",
       "matched_keywords": [
         "hackathon",
@@ -388,6 +340,51 @@
       "title": "MTSU Hosts Interstate Hackathon to Expand Quantum Computing Education - The Quantum Insider",
       "type": "hackathons",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHNHalBWZjFmRDJ4d0xZOURTbGpad0FOZE1ZV1lLcjNoZGNLdnVCei1mQzdxVmJjZHFGN0RZeWhVODhydDczcy1WRlc1VklEM3VURk40Q2NZQWdGSUJFVHNQeFBPcEVzSlNVeHBoTzBBVXJESm1DbkEzaDVkQlpIaERvMDZiSzkyQy1NWkMyaHNyaEd5dHROdGJlRQ?oc=5"
+    },
+    {
+      "id": "70aa8005c967d202",
+      "matched_keywords": [
+        "fellowship",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-11-03T08:00:00Z",
+      "query": "quantum fellowship",
+      "score": 7,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPRDRucEZvWjNuYkhRdUswZ0RCazBacnlVTlpNc1o1VElTdmhpeUNtRUpFS2dYV3M3SGJkWXVycVpNTmxISzc5dXdPM3VYMmRhQjQyQVBHaXl6dUd0RkVwWnB3T2ZKcHAyT0dPYl9Sa25MaFFWcFRDU1RHTGJLVEd5cGJNbTFiQQ?oc=5\" target=\"_blank\">Google Awards A Third Quantum Computing PhD Fellowship To Berlin Researcher</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
+      "title": "Google Awards A Third Quantum Computing PhD Fellowship To Berlin Researcher - Quantum Zeitgeist",
+      "type": "fellowships",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRDRucEZvWjNuYkhRdUswZ0RCazBacnlVTlpNc1o1VElTdmhpeUNtRUpFS2dYV3M3SGJkWXVycVpNTmxISzc5dXdPM3VYMmRhQjQyQVBHaXl6dUd0RkVwWnB3T2ZKcHAyT0dPYl9Sa25MaFFWcFRDU1RHTGJLVEd5cGJNbTFiQQ?oc=5"
+    },
+    {
+      "id": "f21c9d5ca63f208e",
+      "matched_keywords": [
+        "workshop",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-11-02T08:00:00Z",
+      "query": "quantum computing workshop students",
+      "score": 7,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE51eFBadi1ER1ptLXJZdkc3S1FyZ251eGlOcVRJc3VkbmozOExoSVlJREFfSVRsMG94NGRaRU9CeDhpZ29VUEczTXhfNW9NdTVHakFzNXhfMXFRbWdXdkIyYm5qYTlhZ1Q2SHpSbkZDNVByMmJt?oc=5\" target=\"_blank\">IQST Backs Events For The Next Quantum Innovators</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
+      "title": "IQST Backs Events For The Next Quantum Innovators - Quantum Zeitgeist",
+      "type": "other",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51eFBadi1ER1ptLXJZdkc3S1FyZ251eGlOcVRJc3VkbmozOExoSVlJREFfSVRsMG94NGRaRU9CeDhpZ29VUEczTXhfNW9NdTVHakFzNXhfMXFRbWdXdkIyYm5qYTlhZ1Q2SHpSbkZDNVByMmJt?oc=5"
+    },
+    {
+      "id": "48739297d5398e6a",
+      "matched_keywords": [
+        "fellowship",
+        "fellowships",
+        "quantum"
+      ],
+      "published": "2026-11-17T08:00:00Z",
+      "query": "quantum fellowship",
+      "score": 6,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdDJibEU3RFRXbUJIajUtX2ljUDJ0YUhQZ0hIMVhLb2QtLTJrUkpLSWFWZk9hRWk0RkhuNGlfTk5vbEQ3QlRwbmJpX1JlN2FYT0tIbl9MNjRyenpITzFScy1tWGgxLWc5UnF5QmNWbTdpdkNHZXJUaUpUNVlidUU2elpyWDBiS1JocEd6N3ZlbEVmSHVXMDJqOWVIcDNISkd1ZGE2LThod3YxaGZYc1B0ZXJJekYwT0ZTNDY4RFJ2bDNSQQ?oc=5\" target=\"_blank\">ICDS awards seven Faculty Upskilling Fellowships in AI, quantum</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Pennsylvania State University</font>",
+      "title": "ICDS awards seven Faculty Upskilling Fellowships in AI, quantum - The Pennsylvania State University",
+      "type": "fellowships",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdDJibEU3RFRXbUJIajUtX2ljUDJ0YUhQZ0hIMVhLb2QtLTJrUkpLSWFWZk9hRWk0RkhuNGlfTk5vbEQ3QlRwbmJpX1JlN2FYT0tIbl9MNjRyenpITzFScy1tWGgxLWc5UnF5QmNWbTdpdkNHZXJUaUpUNVlidUU2elpyWDBiS1JocEd6N3ZlbEVmSHVXMDJqOWVIcDNISkd1ZGE2LThod3YxaGZYc1B0ZXJJekYwT0ZTNDY4RFJ2bDNSQQ?oc=5"
     }
   ]
 }
