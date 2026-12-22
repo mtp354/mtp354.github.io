@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-19T13:33:35Z",
+  "generated_at": "2026-12-22T13:34:29Z",
   "items": [
     {
       "application_source": "Grants.gov",
       "deadline": "2027-04-30",
       "eligibility": [
-        "Individuals",
-        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
         "Public and State controlled institutions of higher education",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Individuals",
         "Small businesses",
+        "Independent school districts",
         "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
         "Private institutions of higher education",
-        "For profit organizations other than small businesses",
-        "Independent school districts"
+        "For profit organizations other than small businesses"
       ],
       "grant_disposition": "actionable",
       "id": "1a7530639af44b85",
@@ -67,7 +67,7 @@
     },
     {
       "application_source": "Grants.gov",
-      "deadline": "2026-12-30",
+      "deadline": "2027-09-30",
       "eligibility": [
         "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
       ],
@@ -85,7 +85,7 @@
       "published": "",
       "query": "quantum computing",
       "score": 11,
-      "summary": "<p>Amendment 0008</p>\n<p><br></p>\n<p><span style=\"color: rgb(33, 33, 33);\">The purpose of this amendment is to extend the due date for acceptance of White Papers.&nbsp;All other terms and conditions remain unchanged.</span></p>\n<p><br></p>\n<p><span style=\"color: rgb(33, 33, 33);\">--------------------------------------------------------------</span></p>\n<p>Amendment 0007</p>\n<p><br></p>\n<p>The purpose of this amendment is to add Summary Topic 61-24-06 - AFFF ALTERNATIVE PROGRAM COMPATIBILITY OF FLUORINE-FREE FOAM (F3) WITH NON-ASPIRATING SPRINKLER NOZZLES to Appendix 1 in it’s entirety. All other terms and conditions remain unchanged.</p>\n<p><br></p>\n<p>--------------------------------------------------------------</p>\n<p>Amendment 0006</p>\n<p><br></p>\n<p>The purpose of this amendment is to extend the due date for acceptance of White Papers. All other terms and conditions remain unchanged.</p>\n<p>--------------------------------------------------------------</p>\n<p><br></p>\n<p>Amendment 0005</p>\n<p><br></p>\n<p>The purpose of this amendment is to provide a searchable list of Summary Topics contained in Appendix 1. Expanded descriptions of each topic can be found in the full announcement pdf.</p>\n<p><br></p>\n<p>APPENDIX 1 – RESEARCH DESCRIPTION - SUMMARY TOPICS</p>\n<p><strong>&nbsp;</strong></p>\n<p><strong>II. Detailed information about the funding opportunity</strong></p>\n<p><strong>&nbsp;</strong></p>\n<p>The Naval Research Laboratory (NRL) is the Navy's corporate laboratory. NRL conducts basic and applied research for the Navy in a variety of scientific and technical disciplines. The basic research program is driven by perceptions about future requirements of the Navy.</p>\n<p><br></p>\n<p>The Navy's operational effectiveness depends on its ability to keep pace with rapidly developing technologies. NRL contributes to this requirement by conducting research in the following areas, organized into NRL'S three research directorates and Naval Center for Space Technology:</p>\n<p><br></p>\n<p>Systems Directorate Code 5000</p>\n<p>Materials Science and Component Technology Directorate Code 6000 Ocean and Atmospheric Science and Technology Directorate Code 7000 Naval Center for Space Technology Code 8000</p>\n<p><br></p>\n<p>A.&nbsp;&nbsp;&nbsp;SYSTEMS DIRECTORATE - CODE 5000</p>\n<p><u>53-24-01</u> - HIGH FREQUENCY RADAR</p>\n<p><u>53-24-01C</u> - HIGH FREQUENCY RADAR (CLASSIFIED)</p>\n<p><u>53-24-02</u> - LOW-COST WIDEBAND ANTENNA ARRAY TECHNOLOGIES</p>\n<p><u>53-24-03</u> - ADVANCED COMPUTATIONAL ELECTROMAGNETICS</p>\n<p><u>55-24-01</u> - INFORMATION AND DECISION SCIENCES</p>\n<p><u>55-24-02</u> - MATHEMATICAL FOUNDATIONS OF HIGH ASSURANCE COMPUTING</p>\n<p><u>55-24-03</u> - HIGH ASSURANCE ENGINEERING AND COMPUTING</p>\n<p><u>55-24-04</u> - ADVANCED NAVAL NETWORK SOLUTIONS</p>\n<p><u>55-24-05</u> - FEDERATED, DISTRIBUTED COMPUTING/NETWORK INFRASTRUCTURE</p>\n<p><u>56-24-01</u> - OPTICAL SCIENCES R&amp;D</p>\n<p><u>57-24-01</u>&nbsp;- ELECTROMAGNETIC TECHNIQUES AND TECHNOLOGY RESEARCH AND DEVELOPMENT</p>\n<p><u>57-24-02&nbsp;&nbsp;​</u>- SHIPBOARD ELECTRONIC WARFARE</p>\n<p><strong>&nbsp;</strong></p>\n<p><strong>B.&nbsp;MATERIALS SCIENCE AND COMPONENT TECHNOLOGY DIRECTORATE CODE 6000</strong></p>\n<p><u>60-24-01</u> - HIGH PERFORMANCE COMPUTING ON MASSIVELY PARALLEL ARCHITECTURES</p>\n<p><u>61-24-01</u> - ELECTROCHEMICAL ENERGY STORAGE, CONVERSION AND COMMAND/CONTROL</p>\n<p><u>61-24-02 </u>- CORROSION PROCESSES, CONTROL, MITIGATION, AND TECHNOLOGY</p>\n<p><u>61-24-03</u> - APPLICATIONS OF MOLECULAR BIOLOGY, BIOCHEMISTRY, ANALYTICAL CHEMISTRY AND ADVANCED LASER TECHNIQUES</p>\n<p><u>61-24-04</u> - MULTIECHELON DIAGNOSTICS (MEDx) TECHNOLOGY DEVELOPMENT AND TIERED EVALUATION</p>\n<p><u>63-24-01</u> - MATERIALS PERFORMANCE, PROCESSING, AND MODELING</p>\n<p><u>67-24-01</u> - BASIC AND APPLIED RESEARCH IN PLASMA SCIENCE</p>\n<p><u>68-24-01</u> - RADIATION EFFECTS RESEARCH</p>\n<p><u>68-24-02</u> - PHOTOVOLTAICS FOR PORTABLE POWER</p>\n<p><strong>&nbsp;</strong></p>\n<p><strong>C.&nbsp;&nbsp;&nbsp;OCEAN AND ATMOSPHERIC SCIENCE AND TECHNOLOGY DIRECTORATE CODE 7000</strong></p>\n<p><u>71-24-01</u> - ACOUSTIC SIMULATION AND TACTICS</p>\n<p><u>72-24-01</u> - LOW FREQUENCY RADIO INTERFEROMETRY</p>\n<p><u>72-24-02</u> - OPTICAL REMOTE SENSING OF THE COASTAL REGIME</p>\n<p><u>72-24-03</u> - REMOTE SENSORS AND IMAGING SYSTEMS</p>\n<p><u>72-24-04</u> - AIRBORNE, SHIPBOARD, AND OVERHEAD DATA ACQUISITION AND ANALYSIS</p>\n<p><u>73-24-01</u> - OCEAN DYNAMICS AND PREDICTION OCEANOGRAPHY</p>\n<p><u>73-24-02</u> - SEAFLOOR SCIENCES</p>\n<p><u>73-24-03</u> - GEOSPATIAL SCIENCES AND TECHNOLOGY</p>\n<p><u>75-24-01</u> - ATMOSPHERIC EFFECTS, ANALYSIS, AND PREDICTION</p>\n<p><u>76-24-01</u> - RESEARCH INTO SPACE, BACKGROUNDS, IMAGING AND MODELING</p>\n<p><strong>&nbsp;</strong></p>\n<p><strong>D.&nbsp;&nbsp;&nbsp;NAVAL CENTER FOR SPACE TECHNOLOGY CODE 8000</strong></p>\n<p><u>82-24-01</u> - SPACECRAFT &amp; SPACE SYSTEMS TECHNOLOGY</p>\n<p><br></p>\n<p>--------------------------------------------------------------</p>\n<p>Amendment 0004</p>\n<p><br></p>\n<p>The purpose of this amendment is to extend the due date for acceptance of White Papers and revise Appendix 1 Summary Topics and email addresses in it’s entirety.</p>\n<p>--------------------------------------------------------------</p>\n<p>Amendment 0003</p>\n<p><br></p>\n<p>The purpose of this amendment is to extend the due date for acceptance of White Papers.&nbsp;All other terms and conditions remain unchanged.</p>\n<p><br></p>\n<p>-------------------------------------------------------------</p>\n<p>Amendment 0002</p>\n<p><br></p>\n<p>The purpose of this amendment is to extend the due date for acceptance of White Papers.&nbsp;All other terms and conditions remain unchanged.</p>\n<p><br></p>\n<p>-------------------------------------------------------------</p>\n<p>Amendment 0001</p>\n<p><br></p>\n<p>The purpose of this amendment is to extend the due date for acceptance of White Papers.&nbsp;All other terms and conditions remain unchanged.</p>\n<p><br></p>\n<p>--------------------------------------------------------------</p>\n<p>The Naval Research Laboratory is interested in receiving innovative proposals that offer potential for advancement and improvement in the technical topic areas listed. This notice constitutes a Broad Agency Announcement (BAA) as contemplated in FAR 6.302(d) that provides for the competitive selection of research proposals. The Government reserves the right to select for award all, some, or none of the proposals received. Awards under this BAA are expected to take the form of Contracts, Grants, Cooperative Agreements and Other Transactions may also be awarded if appropriate. NRL encourages Educational Institutions, Small Businesses (SBs), Small Disadvantaged Business Concerns (SDBs) and Historically Black Colleges and Universities (HBCUs) and Minority Institutions (MIs) to submit proposals under this BAA.</p>\n<p>In order to conserve valuable offeror and Government resources, prospective offerors shall first submit a White Paper (WP) to the email address identified in the individual Summary Topics contained in Appendix 1, to include a rough cost estimate. If there is interest in the proposed research the offeror will be invited to submit a Formal Proposal.&nbsp;The selection of proposals for award will be based on a scientific review of proposals submitted in response to each BAA Summary Topic. The major purpose of the evaluation will be to determine the relative merit of the technical approach of each proposal. Business and contractual aspects, including proposed&nbsp;cost and cost realism, will also be considered as part of the evaluation. Selection of proposals for award will be based on the potential benefits to the Government weighed against the cost of the proposals, in view of the availability of funds. The complete BAA including proposal preparation instructions, award considerations, and evaluation criteria is also available at https://www.nrl.navy.mil/Doing-Business/Contracts/Broad-Agency-Announcements/ .</p>\n<p><br></p>",
+      "summary": "<p>Amendment 0009</p>\n<p><br></p>\n<p><span style=\"color: rgb(33, 33, 33);\">The purpose of this amendment is to extend the due date for acceptance of White Papers.&nbsp;All other terms and conditions remain unchanged.</span></p>\n<p><br></p>\n<p><span style=\"color: rgb(33, 33, 33);\">--------------------------------------------------------------</span></p>\n<p><br></p>\n<p>Amendment 0008</p>\n<p><br></p>\n<p><span style=\"color: rgb(33, 33, 33);\">The purpose of this amendment is to extend the due date for acceptance of White Papers.&nbsp;All other terms and conditions remain unchanged.</span></p>\n<p><br></p>\n<p><span style=\"color: rgb(33, 33, 33);\">--------------------------------------------------------------</span></p>\n<p>Amendment 0007</p>\n<p><br></p>\n<p>The purpose of this amendment is to add Summary Topic 61-24-06 - AFFF ALTERNATIVE PROGRAM COMPATIBILITY OF FLUORINE-FREE FOAM (F3) WITH NON-ASPIRATING SPRINKLER NOZZLES to Appendix 1 in it’s entirety. All other terms and conditions remain unchanged.</p>\n<p><br></p>\n<p>--------------------------------------------------------------</p>\n<p>Amendment 0006</p>\n<p><br></p>\n<p>The purpose of this amendment is to extend the due date for acceptance of White Papers. All other terms and conditions remain unchanged.</p>\n<p>--------------------------------------------------------------</p>\n<p><br></p>\n<p>Amendment 0005</p>\n<p><br></p>\n<p>The purpose of this amendment is to provide a searchable list of Summary Topics contained in Appendix 1. Expanded descriptions of each topic can be found in the full announcement pdf.</p>\n<p><br></p>\n<p>APPENDIX 1 – RESEARCH DESCRIPTION - SUMMARY TOPICS</p>\n<p><strong>&nbsp;</strong></p>\n<p><strong>II. Detailed information about the funding opportunity</strong></p>\n<p><strong>&nbsp;</strong></p>\n<p>The Naval Research Laboratory (NRL) is the Navy's corporate laboratory. NRL conducts basic and applied research for the Navy in a variety of scientific and technical disciplines. The basic research program is driven by perceptions about future requirements of the Navy.</p>\n<p><br></p>\n<p>The Navy's operational effectiveness depends on its ability to keep pace with rapidly developing technologies. NRL contributes to this requirement by conducting research in the following areas, organized into NRL'S three research directorates and Naval Center for Space Technology:</p>\n<p><br></p>\n<p>Systems Directorate Code 5000</p>\n<p>Materials Science and Component Technology Directorate Code 6000 Ocean and Atmospheric Science and Technology Directorate Code 7000 Naval Center for Space Technology Code 8000</p>\n<p><br></p>\n<p>A.&nbsp;&nbsp;&nbsp;SYSTEMS DIRECTORATE - CODE 5000</p>\n<p><u>53-24-01</u> - HIGH FREQUENCY RADAR</p>\n<p><u>53-24-01C</u> - HIGH FREQUENCY RADAR (CLASSIFIED)</p>\n<p><u>53-24-02</u> - LOW-COST WIDEBAND ANTENNA ARRAY TECHNOLOGIES</p>\n<p><u>53-24-03</u> - ADVANCED COMPUTATIONAL ELECTROMAGNETICS</p>\n<p><u>55-24-01</u> - INFORMATION AND DECISION SCIENCES</p>\n<p><u>55-24-02</u> - MATHEMATICAL FOUNDATIONS OF HIGH ASSURANCE COMPUTING</p>\n<p><u>55-24-03</u> - HIGH ASSURANCE ENGINEERING AND COMPUTING</p>\n<p><u>55-24-04</u> - ADVANCED NAVAL NETWORK SOLUTIONS</p>\n<p><u>55-24-05</u> - FEDERATED, DISTRIBUTED COMPUTING/NETWORK INFRASTRUCTURE</p>\n<p><u>56-24-01</u> - OPTICAL SCIENCES R&amp;D</p>\n<p><u>57-24-01</u>&nbsp;- ELECTROMAGNETIC TECHNIQUES AND TECHNOLOGY RESEARCH AND DEVELOPMENT</p>\n<p><u>57-24-02&nbsp;&nbsp;​</u>- SHIPBOARD ELECTRONIC WARFARE</p>\n<p><strong>&nbsp;</strong></p>\n<p><strong>B.&nbsp;MATERIALS SCIENCE AND COMPONENT TECHNOLOGY DIRECTORATE CODE 6000</strong></p>\n<p><u>60-24-01</u> - HIGH PERFORMANCE COMPUTING ON MASSIVELY PARALLEL ARCHITECTURES</p>\n<p><u>61-24-01</u> - ELECTROCHEMICAL ENERGY STORAGE, CONVERSION AND COMMAND/CONTROL</p>\n<p><u>61-24-02 </u>- CORROSION PROCESSES, CONTROL, MITIGATION, AND TECHNOLOGY</p>\n<p><u>61-24-03</u> - APPLICATIONS OF MOLECULAR BIOLOGY, BIOCHEMISTRY, ANALYTICAL CHEMISTRY AND ADVANCED LASER TECHNIQUES</p>\n<p><u>61-24-04</u> - MULTIECHELON DIAGNOSTICS (MEDx) TECHNOLOGY DEVELOPMENT AND TIERED EVALUATION</p>\n<p><u>63-24-01</u> - MATERIALS PERFORMANCE, PROCESSING, AND MODELING</p>\n<p><u>67-24-01</u> - BASIC AND APPLIED RESEARCH IN PLASMA SCIENCE</p>\n<p><u>68-24-01</u> - RADIATION EFFECTS RESEARCH</p>\n<p><u>68-24-02</u> - PHOTOVOLTAICS FOR PORTABLE POWER</p>\n<p><strong>&nbsp;</strong></p>\n<p><strong>C.&nbsp;&nbsp;&nbsp;OCEAN AND ATMOSPHERIC SCIENCE AND TECHNOLOGY DIRECTORATE CODE 7000</strong></p>\n<p><u>71-24-01</u> - ACOUSTIC SIMULATION AND TACTICS</p>\n<p><u>72-24-01</u> - LOW FREQUENCY RADIO INTERFEROMETRY</p>\n<p><u>72-24-02</u> - OPTICAL REMOTE SENSING OF THE COASTAL REGIME</p>\n<p><u>72-24-03</u> - REMOTE SENSORS AND IMAGING SYSTEMS</p>\n<p><u>72-24-04</u> - AIRBORNE, SHIPBOARD, AND OVERHEAD DATA ACQUISITION AND ANALYSIS</p>\n<p><u>73-24-01</u> - OCEAN DYNAMICS AND PREDICTION OCEANOGRAPHY</p>\n<p><u>73-24-02</u> - SEAFLOOR SCIENCES</p>\n<p><u>73-24-03</u> - GEOSPATIAL SCIENCES AND TECHNOLOGY</p>\n<p><u>75-24-01</u> - ATMOSPHERIC EFFECTS, ANALYSIS, AND PREDICTION</p>\n<p><u>76-24-01</u> - RESEARCH INTO SPACE, BACKGROUNDS, IMAGING AND MODELING</p>\n<p><strong>&nbsp;</strong></p>\n<p><strong>D.&nbsp;&nbsp;&nbsp;NAVAL CENTER FOR SPACE TECHNOLOGY CODE 8000</strong></p>\n<p><u>82-24-01</u> - SPACECRAFT &amp; SPACE SYSTEMS TECHNOLOGY</p>\n<p><br></p>\n<p>--------------------------------------------------------------</p>\n<p>Amendment 0004</p>\n<p><br></p>\n<p>The purpose of this amendment is to extend the due date for acceptance of White Papers and revise Appendix 1 Summary Topics and email addresses in it’s entirety.</p>\n<p>--------------------------------------------------------------</p>\n<p>Amendment 0003</p>\n<p><br></p>\n<p>The purpose of this amendment is to extend the due date for acceptance of White Papers.&nbsp;All other terms and conditions remain unchanged.</p>\n<p><br></p>\n<p>-------------------------------------------------------------</p>\n<p>Amendment 0002</p>\n<p><br></p>\n<p>The purpose of this amendment is to extend the due date for acceptance of White Papers.&nbsp;All other terms and conditions remain unchanged.</p>\n<p><br></p>\n<p>-------------------------------------------------------------</p>\n<p>Amendment 0001</p>\n<p><br></p>\n<p>The purpose of this amendment is to extend the due date for acceptance of White Papers.&nbsp;All other terms and conditions remain unchanged.</p>\n<p><br></p>\n<p>--------------------------------------------------------------</p>\n<p>The Naval Research Laboratory is interested in receiving innovative proposals that offer potential for advancement and improvement in the technical topic areas listed. This notice constitutes a Broad Agency Announcement (BAA) as contemplated in FAR 6.302(d) that provides for the competitive selection of research proposals. The Government reserves the right to select for award all, some, or none of the proposals received. Awards under this BAA are expected to take the form of Contracts, Grants, Cooperative Agreements and Other Transactions may also be awarded if appropriate. NRL encourages Educational Institutions, Small Businesses (SBs), Small Disadvantaged Business Concerns (SDBs) and Historically Black Colleges and Universities (HBCUs) and Minority Institutions (MIs) to submit proposals under this BAA.</p>\n<p>In order to conserve valuable offeror and Government resources, prospective offerors shall first submit a White Paper (WP) to the email address identified in the individual Summary Topics contained in Appendix 1, to include a rough cost estimate. If there is interest in the proposed research the offeror will be invited to submit a Formal Proposal.&nbsp;The selection of proposals for award will be based on a scientific review of proposals submitted in response to each BAA Summary Topic. The major purpose of the evaluation will be to determine the relative merit of the technical approach of each proposal. Business and contractual aspects, including proposed&nbsp;cost and cost realism, will also be considered as part of the evaluation. Selection of proposals for award will be based on the potential benefits to the Government weighed against the cost of the proposals, in view of the availability of funds. The complete BAA including proposal preparation instructions, award considerations, and evaluation criteria is also available at https://www.nrl.navy.mil/Doing-Business/Contracts/Broad-Agency-Announcements/ .</p>\n<p><br></p>",
       "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research",
       "type": "grants",
       "url": "https://www.grants.gov/search-results-detail/352741"
@@ -137,6 +137,38 @@
       "title": "NIELIT Hyderabad and QClairvoyance Train Over 200 Students in Quantum Technology - The Quantum Insider",
       "type": "other",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGtsb3BvVE1OSUxod3NIQUxwcHdYTFlFZXVaa0lYWmNxV2ZGeWNhQnRfVk4xMU14WnJSQ2FZLUpYLXBQUF9tcW5Na3ZMSkMxdWZxblFPb1RjUlNSMWJsazhZT1dzS3hIb0M5SGZlb09ERl9wZ0R3VXZQRDBwTW1IeGlUeFdGYlpnZlV2QWVoLXNaenVFVko0ZGNBc0ltNS0tTVBnZFpEekVlOVlYZWxz?oc=5"
+    },
+    {
+      "id": "cf241f07cf5fbc36",
+      "matched_keywords": [
+        "fellowship",
+        "fellowships",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-12-21T07:47:24Z",
+      "query": "quantum fellowship",
+      "score": 9,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPVThNYXZVVFY1TnlaX241VllIak1zN3ZSMHhWeTNZVUt5M0dwVGhLQVVtZUZCeThOYkM3TEpEeVlJSVptZTNOb2VlVk9hbGhyTjZad1pJbVJheWxEaGl1Si1Bek43T2pNUlpyUUpjYl9CSG1QNmhaWVlUTC1CUVhDbkR6a2JmQ1hFUkd3ckZTTWJlRF9SUXFkNkcxZEI1alpDNEkyeE0yX0ttY01MbE5QdlZza0VRa2pyc3JObmxXU283RC1IUGNlZXdWSdIB0AFBVV95cUxQOVk0OGhJWTVXeXYtOGRyMnZrOTdSaXJLYnJGQ3FyTkpLZHVFNW9ISWpwc3JMekItaVFUSWEtNnZ1SWp3OUpjaGJSNzJJQWhzUjl5Y01jN2NLTnNJdHpmTHhrZUgzX3gwUEtmdzRVYTZhaFAtZ09PMTN2cmY4V1RITnVTQnFDaUE2Umtkb0dOV1dRZUlNMWJfby1zS3BrRHFqSHE2dTBzOWFSdklMN01NXzlDY20xUklvTXhQb1kxMmtKTjNJdklJeTRFZXJ4T0pr?oc=5\" target=\"_blank\">Google Quantum AI and Google.org Select Seven Projects and Add $1M for Fellowships Under REPLIQA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Computing Report</font>",
+      "title": "Google Quantum AI and Google.org Select Seven Projects and Add $1M for Fellowships Under REPLIQA - Quantum Computing Report",
+      "type": "fellowships",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVThNYXZVVFY1TnlaX241VllIak1zN3ZSMHhWeTNZVUt5M0dwVGhLQVVtZUZCeThOYkM3TEpEeVlJSVptZTNOb2VlVk9hbGhyTjZad1pJbVJheWxEaGl1Si1Bek43T2pNUlpyUUpjYl9CSG1QNmhaWVlUTC1CUVhDbkR6a2JmQ1hFUkd3ckZTTWJlRF9SUXFkNkcxZEI1alpDNEkyeE0yX0ttY01MbE5QdlZza0VRa2pyc3JObmxXU283RC1IUGNlZXdWSdIB0AFBVV95cUxQOVk0OGhJWTVXeXYtOGRyMnZrOTdSaXJLYnJGQ3FyTkpLZHVFNW9ISWpwc3JMekItaVFUSWEtNnZ1SWp3OUpjaGJSNzJJQWhzUjl5Y01jN2NLTnNJdHpmTHhrZUgzX3gwUEtmdzRVYTZhaFAtZ09PMTN2cmY4V1RITnVTQnFDaUE2Umtkb0dOV1dRZUlNMWJfby1zS3BrRHFqSHE2dTBzOWFSdklMN01NXzlDY20xUklvTXhQb1kxMmtKTjNJdklJeTRFZXJ4T0pr?oc=5"
+    },
+    {
+      "id": "a341552e2c8adbd8",
+      "matched_keywords": [
+        "internship",
+        "intern",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-12-07T08:00:00Z",
+      "query": "quantum computing internship",
+      "score": 9,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPRC02NE00dm5LTmtSNkZRMkJWWjlEeE1Rb2lQYXBUbFRLcDVmNHVXU2NKVzRTUzBGQ0RwelEtU3Nxd2FjZEpZeHgxZW1vUmx2NDFCdkRwa1VNcjU0b2JHNjZtRkNJNVlleFdjZ09EYlkzelJZYkQ1RGZpZGNYZXlDeXR0OTZRQQ?oc=5\" target=\"_blank\">Illinois Edelheit Award Assists Students With Quantum Internships</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
+      "title": "Illinois Edelheit Award Assists Students With Quantum Internships - Quantum Zeitgeist",
+      "type": "internships",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRC02NE00dm5LTmtSNkZRMkJWWjlEeE1Rb2lQYXBUbFRLcDVmNHVXU2NKVzRTUzBGQ0RwelEtU3Nxd2FjZEpZeHgxZW1vUmx2NDFCdkRwa1VNcjU0b2JHNjZtRkNJNVlleFdjZ09EYlkzelJZYkQ1RGZpZGNYZXlDeXR0OTZRQQ?oc=5"
     },
     {
       "id": "c5be8fd26b32461c",
@@ -299,6 +331,51 @@
       "url": "https://www.grants.gov/search-results-detail/362063"
     },
     {
+      "id": "dd03256b306f6fb9",
+      "matched_keywords": [
+        "workshop",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-12-20T04:38:00Z",
+      "query": "quantum computing workshop students",
+      "score": 7,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPVG8tVDBkbXNveElpSnI4dW1nVG5TVm9DbkdRckJmVHBBSFlLZDk3M1ZORnBMN0NwdV9vN0trck9CYUNfeHJvMkk5eE0tbGthblItWlgtaU95N0QyRDZIaG9hMnp2M0xnX2Y4U2tZN1JQVlY5d0tiS1Bkd3JIWUMyeE5sb0dOblpGQS01N0EyRHQxdUVvV1hMRTB5VVp0aXJOTW16V1JfdEF6Q3MzX2xzNjNWa9IBzwFBVV95cUxQWEJVeFhFYXJxNldPOW96YXZUZUt6RElOYUloSEx1OUpNczhLRThsNjFOeldKYnNzcTdkUmc4dW9jdWpDR0FPUS0zLUVQQ2ttNnNOYXVmOGswWXl4QWVZR2xCejU4V0RvOEsyQmhBYVRHOTMwa1cyRFNpbG5Na2RBWU5MeHZzNFFrSTN2TTJYcHlxSWtSTU1XUjhnN1E2Q280ZVFpUzFwZmQtR1VMc3N0ZGxYeV9rNFgzUUpfUm9ycVhEa19BcXduSWN5eEZpdkk?oc=5\" target=\"_blank\">Southampton High School Student Introduces Teens To Quantum Computing With New App</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Patch</font>",
+      "title": "Southampton High School Student Introduces Teens To Quantum Computing With New App - Patch",
+      "type": "other",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVG8tVDBkbXNveElpSnI4dW1nVG5TVm9DbkdRckJmVHBBSFlLZDk3M1ZORnBMN0NwdV9vN0trck9CYUNfeHJvMkk5eE0tbGthblItWlgtaU95N0QyRDZIaG9hMnp2M0xnX2Y4U2tZN1JQVlY5d0tiS1Bkd3JIWUMyeE5sb0dOblpGQS01N0EyRHQxdUVvV1hMRTB5VVp0aXJOTW16V1JfdEF6Q3MzX2xzNjNWa9IBzwFBVV95cUxQWEJVeFhFYXJxNldPOW96YXZUZUt6RElOYUloSEx1OUpNczhLRThsNjFOeldKYnNzcTdkUmc4dW9jdWpDR0FPUS0zLUVQQ2ttNnNOYXVmOGswWXl4QWVZR2xCejU4V0RvOEsyQmhBYVRHOTMwa1cyRFNpbG5Na2RBWU5MeHZzNFFrSTN2TTJYcHlxSWtSTU1XUjhnN1E2Q280ZVFpUzFwZmQtR1VMc3N0ZGxYeV9rNFgzUUpfUm9ycVhEa19BcXduSWN5eEZpdkk?oc=5"
+    },
+    {
+      "id": "6d3cc64eec1031e5",
+      "matched_keywords": [
+        "workshop",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-12-19T17:15:00Z",
+      "query": "quantum computing workshop students",
+      "score": 7,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNYzM5djdkMnZieVNOVkxiZXFIb2Y4dEJma3ZHUVZJeHpjSlFNR0FvZTJzSTJHcV91SERKUGQtdHBNZlZDQmlsc1R2VWVPRGNucTlrMGhmeUhKVzB1RTBDd0ZxaXFwZmJZZ0pENUZ2MzMzV0dHdDIwd1g3Y2lLZ2FvTjlpbVRUUlVqdWJPSUNLdWhNZmtnMkwyS1RkbXpsNFFsZWJRTnVpLUtLdDBfcXVKNGs2TkNveVNld2IzbnVB0gHLAUFVX3lxTFBpNmdiMXhtZjkxc19QZWFTbllmMC1Qb2VyRWhEN3lDbjNmeC04Q091WDRqc0NtRUNFRy1HdkFvODhXU2JMMGZYNG9tS2FCS3l6QkdjYzNmNlpPNERuOUhZSF9MQXREQWNfTVBRVUxYVGNHTVFNeG1hVC1zS3VoZ2tiOUxiS1V4MXpjdFR1cmFiUmhka2pnZFZjV0V1TTk2YTBnMktzY0hDdTltWGo2NzZ3UHFJdzJ0MkV5UTRySnkyaVdVYmFleTNwT0Fn?oc=5\" target=\"_blank\">Why quantum computing threatens India's telecom encryption and how DoT, C-DOT plan to respond</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EdexLive</font>",
+      "title": "Why quantum computing threatens India's telecom encryption and how DoT, C-DOT plan to respond - EdexLive",
+      "type": "other",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYzM5djdkMnZieVNOVkxiZXFIb2Y4dEJma3ZHUVZJeHpjSlFNR0FvZTJzSTJHcV91SERKUGQtdHBNZlZDQmlsc1R2VWVPRGNucTlrMGhmeUhKVzB1RTBDd0ZxaXFwZmJZZ0pENUZ2MzMzV0dHdDIwd1g3Y2lLZ2FvTjlpbVRUUlVqdWJPSUNLdWhNZmtnMkwyS1RkbXpsNFFsZWJRTnVpLUtLdDBfcXVKNGs2TkNveVNld2IzbnVB0gHLAUFVX3lxTFBpNmdiMXhtZjkxc19QZWFTbllmMC1Qb2VyRWhEN3lDbjNmeC04Q091WDRqc0NtRUNFRy1HdkFvODhXU2JMMGZYNG9tS2FCS3l6QkdjYzNmNlpPNERuOUhZSF9MQXREQWNfTVBRVUxYVGNHTVFNeG1hVC1zS3VoZ2tiOUxiS1V4MXpjdFR1cmFiUmhka2pnZFZjV0V1TTk2YTBnMktzY0hDdTltWGo2NzZ3UHFJdzJ0MkV5UTRySnkyaVdVYmFleTNwT0Fn?oc=5"
+    },
+    {
+      "id": "9029854f5777892d",
+      "matched_keywords": [
+        "workshop",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-12-12T08:00:00Z",
+      "query": "quantum computing workshop students",
+      "score": 7,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNR09aLUZ1YUNhaXJLbUpBOUE0ckVnRnpsTHZyNFlxMl92OUI1OVhKazY2QU5oQ2V0LUl2RURBUWhwTzJKLU0taHdxN3lHODJ0cVVHb0tTcjh4Y1ZmNzRhWUREdXEtQ1QxeFBiRl9ObUo1UzFuYjJ2R0YzVXlSUG9ZMlYySDBBMGhlMWdKRGZLWGpsaUNQV19wWm5GNTl2bGd4bWcwMktybWx4U2ZZZDRpek5kOE40RzlZZ01OME13?oc=5\" target=\"_blank\">Call for applications: UNESCO-University of Groningen remote training workshop on quantum sensing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UNESCO</font>",
+      "title": "Call for applications: UNESCO-University of Groningen remote training workshop on quantum sensing - UNESCO",
+      "type": "summer_programs",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR09aLUZ1YUNhaXJLbUpBOUE0ckVnRnpsTHZyNFlxMl92OUI1OVhKazY2QU5oQ2V0LUl2RURBUWhwTzJKLU0taHdxN3lHODJ0cVVHb0tTcjh4Y1ZmNzRhWUREdXEtQ1QxeFBiRl9ObUo1UzFuYjJ2R0YzVXlSUG9ZMlYySDBBMGhlMWdKRGZLWGpsaUNQV19wWm5GNTl2bGd4bWcwMktybWx4U2ZZZDRpek5kOE40RzlZZ01OME13?oc=5"
+    },
+    {
       "id": "8e8b24ce0977e4df",
       "matched_keywords": [
         "hackathon",
@@ -312,81 +389,6 @@
       "title": "UIC hosts its first quantum computing hackathon - UIC today",
       "type": "hackathons",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UNGVBWXktYVd1M0xmWWkxOHdxSlhwZ25iX0VWYWtnbWhJUm1uZ1ktRTZ4cW9NNWRjR0JrUC1nMHZrSFlvNlZRR2hfWFJsSE1qOHJDMXJsb012WW9EdXl3ckMwaTVpLTgzQnQtTlhiS29ZOU9vQUFLeWdR?oc=5"
-    },
-    {
-      "id": "e16b3af191a8caae",
-      "matched_keywords": [
-        "workshop",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-11-30T19:13:10Z",
-      "query": "quantum computing workshop students",
-      "score": 7,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTAySnlYLTM0Q3BOdnJ5eDBJSGNYN1o5MkhOX0E1Y0xiVVpJWnRULWViVEN6bnFpaDQxc3l5X3huM1hfWXc0VVpMSlljVUZzdUlNbU1wSHRkM0dIYXZ0ODZIQ1dIYnBlZmdpVEcwY3dSbGxqVjJjZDVTck5SVFhKNmFDZnVmN2c?oc=5\" target=\"_blank\">UA Little Rock to Host Arkansas Quantum Summit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">University of Arkansas at Little Rock</font>",
-      "title": "UA Little Rock to Host Arkansas Quantum Summit - University of Arkansas at Little Rock",
-      "type": "other",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTAySnlYLTM0Q3BOdnJ5eDBJSGNYN1o5MkhOX0E1Y0xiVVpJWnRULWViVEN6bnFpaDQxc3l5X3huM1hfWXc0VVpMSlljVUZzdUlNbU1wSHRkM0dIYXZ0ODZIQ1dIYnBlZmdpVEcwY3dSbGxqVjJjZDVTck5SVFhKNmFDZnVmN2c?oc=5"
-    },
-    {
-      "id": "cf68a5fa79fae0e8",
-      "matched_keywords": [
-        "workshop",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-11-18T07:30:00Z",
-      "query": "quantum computing workshop students",
-      "score": 7,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU2JmcU9KNUZHb0pCRElpdkFwczBBTmZlMlRYMkxmUWhaRlVEZm9Xc0ZqcEdEQk1PVzE5VkN4S05ER3Z0LURGQ1NubmFuV2kxSVFUQjhFTW5ORXkwUE9TZTQtaHJWZWNmV1lhY3BfcFZxcmZnYWQ0ZXJ2WlNVakhsNlVLM2VvSmdNMDNmUTlEZWNGUnZUcXFkQ2gxTnB5el9TRnRhUDdhTUPSAbYBQVVfeXFMUG1iVVRBcGMwQlRCOEp1ME9obmhaa0tiRHREV1J6eFVaSUNxaEF3Z2ZhdGNhTWt6dk5hNGtXTXZaeS1vZHpZSTVvRlpjcDAzTzB2Qk1HRXp0Vnk3TF9LZWNiOW03ZlJHOVBoT3Y4TkV5MmpYZmthNzBQQ3dhV215T0Y2VERWSUpRM1poaE1UNUhPOEtrbGdMdXoycjFhT21QLVVsR2hhUmpuNzVBUDg4ZS1FM29GN1E?oc=5\" target=\"_blank\">NIELIT Hyderabad trains over 200 students in quantum computing, cryptography</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EdexLive</font>",
-      "title": "NIELIT Hyderabad trains over 200 students in quantum computing, cryptography - EdexLive",
-      "type": "other",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU2JmcU9KNUZHb0pCRElpdkFwczBBTmZlMlRYMkxmUWhaRlVEZm9Xc0ZqcEdEQk1PVzE5VkN4S05ER3Z0LURGQ1NubmFuV2kxSVFUQjhFTW5ORXkwUE9TZTQtaHJWZWNmV1lhY3BfcFZxcmZnYWQ0ZXJ2WlNVakhsNlVLM2VvSmdNMDNmUTlEZWNGUnZUcXFkQ2gxTnB5el9TRnRhUDdhTUPSAbYBQVVfeXFMUG1iVVRBcGMwQlRCOEp1ME9obmhaa0tiRHREV1J6eFVaSUNxaEF3Z2ZhdGNhTWt6dk5hNGtXTXZaeS1vZHpZSTVvRlpjcDAzTzB2Qk1HRXp0Vnk3TF9LZWNiOW03ZlJHOVBoT3Y4TkV5MmpYZmthNzBQQ3dhV215T0Y2VERWSUpRM1poaE1UNUhPOEtrbGdMdXoycjFhT21QLVVsR2hhUmpuNzVBUDg4ZS1FM29GN1E?oc=5"
-    },
-    {
-      "id": "c8e6cd3a6821ae4a",
-      "matched_keywords": [
-        "hackathon",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-11-17T08:00:00Z",
-      "query": "quantum hackathon",
-      "score": 7,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wJBVV95cUxQeEdhenR2WnBla2hpa29RejhXSU9QdmdkNF9XVVNYRFZyRGI1TnR6dUNEb2ZGMTZiTk5RTE9jekh4NE0xeTZUc29vWm9ZRDkxMkJ4ZW1oVlRSZ0ctdTJwN2dFZlNXRTY5dk5ma3ozekdVdW05N21Pc3c5NGx1NWN4dndieG14aEotNHlQc0w5emtRNkFvdm5pYnFoZGZoRlhaVmhRRTltSEdBMDBaSXpuS2YtMEF5VE5ueGNnODdQb09yb2V0MEdEQlgyV1hvZWotWGtFSkE0UkNCWnY5TEJ5ME9BNFNpUUhseFRpYjBDX3JYN3FVTmNiODNzaGhYb3Y4ek9QSEdyWU9xbEZUWHc2RUFCYVR1dkxEQ1FoUWJ1dnhKN3M4VXVpVTdJUjhfMnVlWHBQUEtMeHlPbl93WFd4bzdPM3FKVXplMS12UHB5LVVmUEx0R1ZR?oc=5\" target=\"_blank\">Estonian logistics company Omniva has won QEst Hack 2026, a quantum computing hackathon held in Tallinn, Estonia. Its team explored whether quantum computing could help improve parcel delivery route planning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Baltic Times</font>",
-      "title": "Estonian logistics company Omniva has won QEst Hack 2026, a quantum computing hackathon held in Tallinn, Estonia. Its team explored whether quantum computing could help improve parcel delivery route planning - The Baltic Times",
-      "type": "hackathons",
-      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQeEdhenR2WnBla2hpa29RejhXSU9QdmdkNF9XVVNYRFZyRGI1TnR6dUNEb2ZGMTZiTk5RTE9jekh4NE0xeTZUc29vWm9ZRDkxMkJ4ZW1oVlRSZ0ctdTJwN2dFZlNXRTY5dk5ma3ozekdVdW05N21Pc3c5NGx1NWN4dndieG14aEotNHlQc0w5emtRNkFvdm5pYnFoZGZoRlhaVmhRRTltSEdBMDBaSXpuS2YtMEF5VE5ueGNnODdQb09yb2V0MEdEQlgyV1hvZWotWGtFSkE0UkNCWnY5TEJ5ME9BNFNpUUhseFRpYjBDX3JYN3FVTmNiODNzaGhYb3Y4ek9QSEdyWU9xbEZUWHc2RUFCYVR1dkxEQ1FoUWJ1dnhKN3M4VXVpVTdJUjhfMnVlWHBQUEtMeHlPbl93WFd4bzdPM3FKVXplMS12UHB5LVVmUEx0R1ZR?oc=5"
-    },
-    {
-      "id": "f6697997dedc2b42",
-      "matched_keywords": [
-        "hackathon",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-11-10T08:00:00Z",
-      "query": "quantum hackathon",
-      "score": 7,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNc1JYRVhxNUhrWXJvRWljOFdJMUVCSE9sZjFBZkFWZEUyRW5JQXF4UkhzVEg2MGhldEFOTjRpU2Y1LTVlTEpKbU92ejU2b0dtVGtmYmd3dFVod0U5Z3UtcktPd2lEWFhzTGcyMmRUTDd3eV9ob1pvaGJtbXp5bG1TVGdYVWxEQTE0UkJ0Q2VPajlDUmpyZGVjdkxlWllWWUpH?oc=5\" target=\"_blank\">UCF Doctoral Student Wins 2nd Place in Global Quantum Computing Hackathon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">University of Central Florida</font>",
-      "title": "UCF Doctoral Student Wins 2nd Place in Global Quantum Computing Hackathon - University of Central Florida",
-      "type": "hackathons",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc1JYRVhxNUhrWXJvRWljOFdJMUVCSE9sZjFBZkFWZEUyRW5JQXF4UkhzVEg2MGhldEFOTjRpU2Y1LTVlTEpKbU92ejU2b0dtVGtmYmd3dFVod0U5Z3UtcktPd2lEWFhzTGcyMmRUTDd3eV9ob1pvaGJtbXp5bG1TVGdYVWxEQTE0UkJ0Q2VPajlDUmpyZGVjdkxlWllWWUpH?oc=5"
-    },
-    {
-      "id": "ed333427142e24bb",
-      "matched_keywords": [
-        "hackathon",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-11-05T08:00:00Z",
-      "query": "quantum hackathon",
-      "score": 7,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHNHalBWZjFmRDJ4d0xZOURTbGpad0FOZE1ZV1lLcjNoZGNLdnVCei1mQzdxVmJjZHFGN0RZeWhVODhydDczcy1WRlc1VklEM3VURk40Q2NZQWdGSUJFVHNQeFBPcEVzSlNVeHBoTzBBVXJESm1DbkEzaDVkQlpIaERvMDZiSzkyQy1NWkMyaHNyaEd5dHROdGJlRQ?oc=5\" target=\"_blank\">MTSU Hosts Interstate Hackathon to Expand Quantum Computing Education</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Quantum Insider</font>",
-      "title": "MTSU Hosts Interstate Hackathon to Expand Quantum Computing Education - The Quantum Insider",
-      "type": "hackathons",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHNHalBWZjFmRDJ4d0xZOURTbGpad0FOZE1ZV1lLcjNoZGNLdnVCei1mQzdxVmJjZHFGN0RZeWhVODhydDczcy1WRlc1VklEM3VURk40Q2NZQWdGSUJFVHNQeFBPcEVzSlNVeHBoTzBBVXJESm1DbkEzaDVkQlpIaERvMDZiSzkyQy1NWkMyaHNyaEd5dHROdGJlRQ?oc=5"
     }
   ]
 }
