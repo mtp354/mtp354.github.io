@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-22T13:34:29Z",
+  "generated_at": "2026-12-25T13:34:04Z",
   "items": [
     {
       "application_source": "Grants.gov",
       "deadline": "2027-04-30",
       "eligibility": [
         "Public and State controlled institutions of higher education",
-        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
         "Individuals",
-        "Small businesses",
+        "For profit organizations other than small businesses",
+        "Private institutions of higher education",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
         "Independent school districts",
         "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
-        "Private institutions of higher education",
-        "For profit organizations other than small businesses"
+        "Small businesses"
       ],
       "grant_disposition": "actionable",
       "id": "1a7530639af44b85",
@@ -41,8 +41,8 @@
       "application_source": "Grants.gov",
       "deadline": "2027-02-19",
       "eligibility": [
-        "Private institutions of higher education",
-        "Public and State controlled institutions of higher education"
+        "Public and State controlled institutions of higher education",
+        "Private institutions of higher education"
       ],
       "grant_disposition": "actionable",
       "id": "6e9991a9c7c3a870",
@@ -89,22 +89,6 @@
       "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research",
       "type": "grants",
       "url": "https://www.grants.gov/search-results-detail/352741"
-    },
-    {
-      "id": "98aac26a13f32df5",
-      "matched_keywords": [
-        "workshop",
-        "quantum",
-        "quantum computing",
-        "quantum technology"
-      ],
-      "published": "2026-11-28T08:00:00Z",
-      "query": "quantum computing workshop students",
-      "score": 10,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOFJvNHNOdUtfU2Vma1JRTkw5SHVVeVhGMU5ZYndZVTY3YTRyZUVqdjhnaVNvb2RscFJYMGFxRklCWGhOVklsMkpOMmZ2eERid0FaTEoxRnliRXZJb2V2dURPanI3dnFKYXRoRVZVTFZyTXhDc0FlSEdyV0cxQUpmenJPeWlhekVpTi1jYV9XQnFybHJxM2VXbnFEek5mWXpmUDhIMzdfMVUyY1RyTnkxZll1Uko1Y3U0aEN5X0E4eW51bER6ZDI0QTlfM1U4R3Zmc1dROGZmR1ZaRU9KbFhSVzVvMFVTT0pQTnc?oc=5\" target=\"_blank\">FROM TEXTBOOKS TO LABS: Industry-academia tie-ups bring quantum technology closer to students</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Education Times</font>",
-      "title": "FROM TEXTBOOKS TO LABS: Industry-academia tie-ups bring quantum technology closer to students - Education Times",
-      "type": "other",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOFJvNHNOdUtfU2Vma1JRTkw5SHVVeVhGMU5ZYndZVTY3YTRyZUVqdjhnaVNvb2RscFJYMGFxRklCWGhOVklsMkpOMmZ2eERid0FaTEoxRnliRXZJb2V2dURPanI3dnFKYXRoRVZVTFZyTXhDc0FlSEdyV0cxQUpmenJPeWlhekVpTi1jYV9XQnFybHJxM2VXbnFEek5mWXpmUDhIMzdfMVUyY1RyTnkxZll1Uko1Y3U0aEN5X0E4eW51bER6ZDI0QTlfM1U4R3Zmc1dROGZmR1ZaRU9KbFhSVzVvMFVTT0pQTnc?oc=5"
     },
     {
       "id": "f17fb68574cf4a41",
@@ -329,6 +313,21 @@
       "title": "Transport Phenomena (TP)",
       "type": "grants",
       "url": "https://www.grants.gov/search-results-detail/362063"
+    },
+    {
+      "id": "50467bca8678a6b4",
+      "matched_keywords": [
+        "workshop",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-12-22T08:00:00Z",
+      "query": "quantum computing workshop students",
+      "score": 7,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNWTU0eFpfT09IWVZTLXloSUNFZ2JsYm5Qbk9qOG03V2JKamFaVEVuZFN2RUlLTVlPMEJUcGd3TF9oR2x4Z1d6bThkQ0hKWFBJbnZ5Qlg3eVp4aUFScVozLU9pMzdQMG9BLW5kSXpDVGRUc0ZiOFBnZTVlbGI2am5SU093T29WWU0?oc=5\" target=\"_blank\">NTU Quantum Industry Day 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nanyang Technological University - NTU Singapore</font>",
+      "title": "NTU Quantum Industry Day 2026 - Nanyang Technological University - NTU Singapore",
+      "type": "other",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWTU0eFpfT09IWVZTLXloSUNFZ2JsYm5Qbk9qOG03V2JKamFaVEVuZFN2RUlLTVlPMEJUcGd3TF9oR2x4Z1d6bThkQ0hKWFBJbnZ5Qlg3eVp4aUFScVozLU9pMzdQMG9BLW5kSXpDVGRUc0ZiOFBnZTVlbGI2am5SU093T29WWU0?oc=5"
     },
     {
       "id": "dd03256b306f6fb9",
