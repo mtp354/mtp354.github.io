@@ -1,6 +1,6 @@
 # Quantum publications and news digest
 
-_Generated: 2026-12-25 11:17 UTC_
+_Generated: 2026-12-27 11:18 UTC_
 
 ## Publications
 
@@ -66,62 +66,62 @@ _Generated: 2026-12-25 11:17 UTC_
 
 ## News
 
-1. [Neutral-atom Memory Design Could Hold A Logical Qubit For Five Hours - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmZoWHNDTndWd3llTGF4N01CdFMyRXo1d2ZINHBGeEgwaUlrQjVVRmxVMlhvMzQ3eHZJdG10YWFQVms3N1RIUl9LZEJtUXhFVVZSOVAzVE02RkY1RFUtTWc2R0tMU3Y2WDZtMHJiQTNFN3hETU10M0NUWEJacmViMG5md2NFYWNu?oc=5)
+1. [Fault Tolerance Road Map Separates Quantum Needs From Hardware Limits Now - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMijwFBVV95cUxPRGRua3JYa2Vla0hneGFDMVlWY0xnZFcycWE2b0ppRkItcjh6Q0ZuVXJVajVPSTZHTDY5SWxTVGwyRU1lOXpPSmlRNzBsNndHWW5CMGJldmp5bHNtTFN5dmdyWjZLel94RUpITmxiYTVjZk5mU1o3LXIweGR1ZVRLcEhYWWY5ZW9QZVB2VUdscw?oc=5)
+   - Published: 2026-12-27
+   - Query bucket: neutral atom quantum computing
+   - Matched: quantum computing, fault tolerance, neutral atom
+
+2. [Neutral-atom Memory Design Could Hold A Logical Qubit For Five Hours - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmZoWHNDTndWd3llTGF4N01CdFMyRXo1d2ZINHBGeEgwaUlrQjVVRmxVMlhvMzQ3eHZJdG10YWFQVms3N1RIUl9LZEJtUXhFVVZSOVAzVE02RkY1RFUtTWc2R0tMU3Y2WDZtMHJiQTNFN3hETU10M0NUWEJacmViMG5md2NFYWNu?oc=5)
    - Published: 2026-12-22
    - Query bucket: neutral atom quantum computing
    - Matched: quantum computing, logical qubit, neutral atom
 
-2. [Delft Links Two Diamond Chip Qubits In A Step Towards Faster Quantum Networks - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMif0FVX3lxTFBJZnZMcE9hZ1pTS2h3UU56VWdUOXRQNFpiSjltMUNxbkJTX0FrZ09Qb1M0a29pT2p3Y0IzSVl4cDRhTzRDeFh0U0M4SUJhNXhlTFg1QzFURElaajBnNnNLTG5tNDBPckVGTUYwU0JKVUthc1I2SXctUUEyT0Nfb0k?oc=5)
-   - Published: 2026-12-24
-   - Query bucket: quantum computing
-   - Matched: quantum computing, quantum network
-
-3. [Pasqal Proposes Stacked Planes Of Atoms For Error-corrected Machines - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOC1aejBhcjdQMzU3LXJ2VHhXQU0xNWZKbXVDTzBLUHo3ZnAzVEczbGlxNUJYWlBwTm0xNVQ0bXNQSXlkSGJITExVbjR2OE9tbGtEOV9DTklGVS1FQ2FONTg1NEJLMHp6UnN6X0pKQzluLV9ZYjVMZWxvQ2IzckhaclF6TFFndGxxZGJrMw?oc=5)
-   - Published: 2026-12-24
+3. [New Algorithm Could Speed Real-time Decoding Of Atom Loss In Qubits - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMiekFVX3lxTE5yY1REUUEtVVZ5N1V6c2w5Tk1GRXVTS0xfQWkwQ0w4RU9aMmtKVmktYW5kSDQzMnFDbFdVTzZZc1pmRDVoX0ZYUGptTVdGLWNRQ1FxMVlrNTFxbEtINW9PRjQzUVpWYkZkRldDajhMUWh0Q2VvRjFEcEJB?oc=5)
+   - Published: 2026-12-27
    - Query bucket: neutral atom quantum computing
    - Matched: quantum computing, neutral atom
 
-4. [Atom’s Quantum State Read Without Shining Light On It - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMidkFVX3lxTE5GQWplZzVZdS1BejdJX3hxay1xUjNheXJIMnZxajIzemZaNFVKQ2hsT2VmSUJMOUlHRHlKaEUtV3lfSmlZenpIM1VQb3FpUk0zRXRGVldqYkVKeFRXVzN2RjduRjV5N1B5ZGRDbGFiMktjLXZyN1E?oc=5)
-   - Published: 2026-12-24
+4. [Optical Memories Could Boost Neutral-atom Qubits With 67.5% Photon Recovery - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMihwFBVV95cUxPX21iSWI4dTRGQmhsQlJXNW5EZkY0M0RFZjdnd0dVcWNmdEhKN19pTVl3eUxfajRueHUzWW5ra2s4TG1Xa3JubEktTzRObTRudVFYUl9pVWtwcTd5YXF5MDZBOHFNNHVfRWF1VUdkd1RabzRKWWpfWElSQmF0Wk13Ui13NERBR28?oc=5)
+   - Published: 2026-12-27
    - Query bucket: neutral atom quantum computing
    - Matched: quantum computing, neutral atom
 
-5. [Scanning Camera Reads Neutral Atom Qubits In 15 Microseconds Each - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMihgFBVV95cUxOQVB0Z3FwbzE2Q1BUejdHdkpxTUpzQS1OVkFiUWxGMU1vaUpoMkNrenYzWUtUUnIwS01VbUtmRTNfdUhoME9QQ0xDa2tha0E0S0V0UGdiWU05N29LcURsMjBYWWVfZG9zZ2pTWFJCOGc5aHhkTlUzaFdRUWJjZ1NzbEJjb2tXUQ?oc=5)
-   - Published: 2026-12-24
-   - Query bucket: neutral atom quantum computing
-   - Matched: quantum computing, neutral atom
-
-6. [Quantum trick lets physicists detect an atom without shining light directly on it - Interesting Engineering](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbXZiMjM2Rk5XUFRrRG10TDRyZUJjbE9jeU9OaU9JZ3FGNnRZQTJUbUF4Y1hJU01tdldaT2lHaXRMTzFvdnRlUWxYUDYwTnBTRUYxeTdqWmM5bXdTazMteG1nckUxY2NGUHRfTGJHdzBTWmoyS1BCZnNWcXpXX1pncjI5WlAwdVBGc3RUa0hR?oc=5)
-   - Published: 2026-12-24
-   - Query bucket: neutral atom quantum computing
-   - Matched: quantum computing, neutral atom
-
-7. [Simulated Neutral-atom Circuits Recover Material Spectra Despite Gate Errors - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaEdNMDFENDhJODdIM0ZKMWlSMlNpbVVTd1JCM3A2OFRXQnlndHM1Q2pzSkc0UURkMk1zS3piSkxBY3RMZkgzMHQ1Rnd0ajRYN0RuOV9ySGIyQ2UzSGIzbUswQ2FDZGFJem83SHhReUd1ZzhXV2pvRnc4akxfdXk4MDFqTzhzUHBuc19F?oc=5)
-   - Published: 2026-12-23
-   - Query bucket: neutral atom quantum computing
-   - Matched: quantum computing, neutral atom
-
-8. [Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks - The Quantum Insider](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTGlsMUhsSzlzVEtneG5zLTIyZEk3VWxRd0l0U0dIRGVRbENWeFJ0aUF2cVpzdWc2eWlpRHk5cHNvM2dHMkdOVG00Tk1FOXZZb0RiREJJQXlmQTItSFl6eUtaTmYzbWMzLS1tdllmUlloRjd4dUNBenRXUXZSaExUN2c1OWwwaXFyTDFiR2xRTTNHZHJ0N2kxOTQwOTJTNXIzdmpvUGprN3dyUXdHVndNT2h6VnFLV0VlYTcxdHYtX1dxOUNqRjZzQnEweHNpNXVYaUU5b3J3?oc=5)
-   - Published: 2026-12-23
-   - Query bucket: quantum computing
-   - Matched: quantum computing, quantum network
-
-9. [House Intelligence and Financial Services Leaders Urge Financial Institutions to Accelerate Transition to Post-Quantum Cryptography - Consumer Finance Monitor](https://news.google.com/rss/articles/CBMijwJBVV95cUxOdFJRelNXdmZ1dlVSZHhyc1AwUUtTQkd4bEx3UE1mcmN5ME1MYUhqZ2lST2hHdTRQZEZuUGdJbWdoZmFteWY3Tm16R2dzMEpFUGdQdjNtUXB4Sl8xc3pLMU1TZnUxeWJhaHFUNzlmYmtnblRkYkJtb29NVG4tVktrcnlfSWpwLXRLa1ZJenU0QzdxLXFfQWNBeDNGSUhha0pIQVlVTWQ3SlFFZ05PTTVmNHVyMkxjaGhJTWhMdFNGN3plNzF4WGxDRW4yQ1FMVG4yNndCVXNLQ05hb1NpaXNITVdRWUZncFdOOEpTYjhNdXhDdXZ0RnhwcDJySUFpR1cxdnF2NXpUOWQwbHk3OEpF?oc=5)
-   - Published: 2026-12-23
+5. [USCC Urges Congress to Mandate Binding Federal Post-Quantum Cryptography Migration - Quantum Computing Report](https://news.google.com/rss/articles/CBMiugFBVV95cUxOdFdIVUN2TDhCLWNWZllkNHp0UEEyNlA2NHpXYUxrSEc4ZDZ5M3ZTcEhFYklmVEFGeFZkRHFkMktTbDVpVHVMcVVEUFBxYlZSS0haUTZORWNLNFZteGNQM2QwdDRzMzJfX1d4V1pJUkE0Y0UxTV84UHdmN1llSG5DWU5NSm9QNUM2LW9vM2Q4V0h3Tk13azRsak9ZUHRXVm0tWkI5ajdmeDdLNS1tZGYzLXNzYjloaWNRUkHSAb8BQVVfeXFMTnctR3RjQlpiTnJKMUJjc2R0Q3M2bm5MYUI4UkRwaW1NQTJiVExCSEMwT19OTlJvTmJhWkVtT3VRWngzbV9jaDhobERzbVU1aHRpeHU2blh6NjdXYUxod1lvSE5pQlBiQngzYjVhZTMxdGxFbzMyN0tTVE1xZ1RuSGdFNFZoX2NMZnZ3UGVtMUJtNlFBMDhwZVFpdjhtdng2MmNfZ1RGc21WSld0RVA4LThWTWlZb3NBRTZ5bUpWX0E?oc=5)
+   - Published: 2026-12-27
    - Query bucket: quantum computing
    - Matched: quantum computing, quantum cryptography
 
-10. [Infleqtion to Acquire Rydberg Technologies and Its Berlin Photonics Affiliate to Scale Quantum RF Sensing - Quantum Computing Report](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd2VjM0E4cTMzYTFmSll6ZUljOHowWUtydEk3d1g3TWtwdHpsVEw3OW9EVjh6RUx2dC1vUExJclpPNzNmUkx3S1BscThObEtUaDlLODg4cHVsRVdVY2VLb21rbzZreUJFOTl0dDhIYUxXa2ZTemxtQU1qZW5pdzh5UlgyajdpOVlQRUMyVm5GME9vWDBOdFR5UG54ZXVCSXpyUjZQOG5kUk5jODNZSElXLXVEem9VVGtpTjhfV3VQa0ZELWJJeUtwelhPODhCY3dIWnE2bmZza2HSAd4BQVVfeXFMT2s3WnIxMFVHUF9pNFR3bjJXR1hkbFgyMEQ3Sm9TR3V5R3ZySERtdGtfU2t2QTJCYkxxeU0tRVd0ZmV5MUpIeEJjRTRqNEVzYmVWSldFME5DR0N5YVg2bG8tT0s4WjBhaERUSnVUMnp4RVdPTTZubmR6Q0s5NC10ekNfN3RIWWlfUmpHQnZCTlE5MGVuZmcxRnRaclRrc3JjXzhra2tfUTVSbjVTNFpxalJRU1VMc25naGdxOTNzck1FV2c4Wm54ZjE3b3JhYkVjajdpOUpLZ2tWUTJOcmpR?oc=5)
-   - Published: 2026-12-22
+6. [New Optical Tweezers Load 1080 Yb Atoms Continuously For Quantum Computing - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMlFObFlTRnhpT0h4UHNMcHk2akJuNTNyVWMxSEZVZlRNM2lxTVhlVnFiRHFqSmM1eWcxbUlwSk1QNW1nVWFpR3Q3SFlQOUpuc25OcTZnUWRyWnRqbzBvUHB1dHNHN2ZIeXJvd2Z5N1BEOWM5NWxEYkl1aVN2TVpsdw?oc=5)
+   - Published: 2026-12-26
    - Query bucket: neutral atom quantum computing
    - Matched: quantum computing, neutral atom
 
-11. [Clouds Of Atoms Read Out A Neighbouring Quantum Bit Without Destroying It - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMif0FVX3lxTE1sUlhJR25UejN0YTVGVVI2TGNlOXlEZE9scTFDa1JQcmZ3NTFja0ljNDlrcEdFRENVSEI1RkdLdk5ibi1QaUR6MnZZeDB0S044YTktZmNyczdEclhvMzZjTjMzVkNlbFpabEJoeTVTWFFGRHp5VXNWVFg4bGRTRTA?oc=5)
-   - Published: 2026-12-22
+7. [Down 25% and 50%, Quantum Computing Leaders Quantinuum and IonQ Could Be Worth This Much by Year-End 2027 - The Globe and Mail](https://news.google.com/rss/articles/CBMilAJBVV95cUxOVi00Zk1JTnVlNXJzVUhDRUpxMnJSOEpyc1JNTnlKRC1FbTI2VEpzTzZYXzJOMzRsaDFxOEZhQWJEZmx1UHlRUFNGd2IzSHdhQlgyOHhiclNVN0t2Rm11Z2lvVU5WLTBtN3kzdm1DaWJPSDd6NUFNbzZaNGxabkdlLWpvVTY3N19ZRlZoV1pBbW1lRUlKbmpfTFhGYUpGcTZ2U3p1dVlBUnNNLVBpS2JPWE9VaEVTNjJ0VHE1VExZc2pQVHVsZGV3Ui0tVXc1c2ZzeHdBcjlnVkd4eU1YYWFKLVI4Qndlbks1LWtaQmt3YVRzUXBUd3Y3ZEJ0ajlvOXVtZ3pUU3JfX18zc3JpN1I4S1dLUkY?oc=5)
+   - Published: 2026-12-26
+   - Query bucket: quantum error correction
+   - Matched: quantum computing, error correction
+
+8. [Atom’s Quantum State Read Without Shining Light On It - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMidkFVX3lxTE5GQWplZzVZdS1BejdJX3hxay1xUjNheXJIMnZxajIzemZaNFVKQ2hsT2VmSUJMOUlHRHlKaEUtV3lfSmlZenpIM1VQb3FpUk0zRXRGVldqYkVKeFRXVzN2RjduRjV5N1B5ZGRDbGFiMktjLXZyN1E?oc=5)
+   - Published: 2026-12-24
    - Query bucket: neutral atom quantum computing
    - Matched: quantum computing, neutral atom
 
-12. [New Decoder Cuts The Damage From Lost Atoms About Eightfold In Simulations - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMijwFBVV95cUxNdmpxUjV6eElIY2tBei1EZXpNS2o5Yjk5S1IwX01Hc3Vnb1hhaWhpeG5sLU91ckd0REZWa240bzAtanE4eXU5QndYOVl3eW5aU3pjWHhpcU1JVWM4MUE1RU9TOGMzbUZKU0Fpa2xzVGl5RGpGcFl6RG54XzN6VlNNc0IySFNUSEM1djd2NDZjaw?oc=5)
+9. [Scanning Camera Reads Neutral Atom Qubits In 15 Microseconds Each - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMihgFBVV95cUxOQVB0Z3FwbzE2Q1BUejdHdkpxTUpzQS1OVkFiUWxGMU1vaUpoMkNrenYzWUtUUnIwS01VbUtmRTNfdUhoME9QQ0xDa2tha0E0S0V0UGdiWU05N29LcURsMjBYWWVfZG9zZ2pTWFJCOGc5aHhkTlUzaFdRUWJjZ1NzbEJjb2tXUQ?oc=5)
+   - Published: 2026-12-24
+   - Query bucket: neutral atom quantum computing
+   - Matched: quantum computing, neutral atom
+
+10. [Quantum trick lets physicists detect an atom without shining light directly on it - Interesting Engineering](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbXZiMjM2Rk5XUFRrRG10TDRyZUJjbE9jeU9OaU9JZ3FGNnRZQTJUbUF4Y1hJU01tdldaT2lHaXRMTzFvdnRlUWxYUDYwTnBTRUYxeTdqWmM5bXdTazMteG1nckUxY2NGUHRfTGJHdzBTWmoyS1BCZnNWcXpXX1pncjI5WlAwdVBGc3RUa0hR?oc=5)
+   - Published: 2026-12-24
+   - Query bucket: neutral atom quantum computing
+   - Matched: quantum computing, neutral atom
+
+11. [Simulated Neutral-atom Circuits Recover Material Spectra Despite Gate Errors - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaEdNMDFENDhJODdIM0ZKMWlSMlNpbVVTd1JCM3A2OFRXQnlndHM1Q2pzSkc0UURkMk1zS3piSkxBY3RMZkgzMHQ1Rnd0ajRYN0RuOV9ySGIyQ2UzSGIzbUswQ2FDZGFJem83SHhReUd1ZzhXV2pvRnc4akxfdXk4MDFqTzhzUHBuc19F?oc=5)
+   - Published: 2026-12-23
+   - Query bucket: neutral atom quantum computing
+   - Matched: quantum computing, neutral atom
+
+12. [Clouds Of Atoms Read Out A Neighbouring Quantum Bit Without Destroying It - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMif0FVX3lxTE1sUlhJR25UejN0YTVGVVI2TGNlOXlEZE9scTFDa1JQcmZ3NTFja0ljNDlrcEdFRENVSEI1RkdLdk5ibi1QaUR6MnZZeDB0S044YTktZmNyczdEclhvMzZjTjMzVkNlbFpabEJoeTVTWFFGRHp5VXNWVFg4bGRTRTA?oc=5)
    - Published: 2026-12-22
    - Query bucket: neutral atom quantum computing
    - Matched: quantum computing, neutral atom
