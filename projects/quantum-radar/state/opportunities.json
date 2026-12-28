@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-25T13:34:04Z",
+  "generated_at": "2026-12-28T13:34:09Z",
   "items": [
     {
       "application_source": "Grants.gov",
       "deadline": "2027-04-30",
       "eligibility": [
-        "Public and State controlled institutions of higher education",
-        "Individuals",
-        "For profit organizations other than small businesses",
-        "Private institutions of higher education",
-        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Small businesses",
         "Independent school districts",
         "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
-        "Small businesses"
+        "Public and State controlled institutions of higher education",
+        "For profit organizations other than small businesses",
+        "Individuals",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Private institutions of higher education"
       ],
       "grant_disposition": "actionable",
       "id": "1a7530639af44b85",
@@ -41,8 +41,8 @@
       "application_source": "Grants.gov",
       "deadline": "2027-02-19",
       "eligibility": [
-        "Public and State controlled institutions of higher education",
-        "Private institutions of higher education"
+        "Private institutions of higher education",
+        "Public and State controlled institutions of higher education"
       ],
       "grant_disposition": "actionable",
       "id": "6e9991a9c7c3a870",
@@ -137,22 +137,6 @@
       "title": "Google Quantum AI and Google.org Select Seven Projects and Add $1M for Fellowships Under REPLIQA - Quantum Computing Report",
       "type": "fellowships",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVThNYXZVVFY1TnlaX241VllIak1zN3ZSMHhWeTNZVUt5M0dwVGhLQVVtZUZCeThOYkM3TEpEeVlJSVptZTNOb2VlVk9hbGhyTjZad1pJbVJheWxEaGl1Si1Bek43T2pNUlpyUUpjYl9CSG1QNmhaWVlUTC1CUVhDbkR6a2JmQ1hFUkd3ckZTTWJlRF9SUXFkNkcxZEI1alpDNEkyeE0yX0ttY01MbE5QdlZza0VRa2pyc3JObmxXU283RC1IUGNlZXdWSdIB0AFBVV95cUxQOVk0OGhJWTVXeXYtOGRyMnZrOTdSaXJLYnJGQ3FyTkpLZHVFNW9ISWpwc3JMekItaVFUSWEtNnZ1SWp3OUpjaGJSNzJJQWhzUjl5Y01jN2NLTnNJdHpmTHhrZUgzX3gwUEtmdzRVYTZhaFAtZ09PMTN2cmY4V1RITnVTQnFDaUE2Umtkb0dOV1dRZUlNMWJfby1zS3BrRHFqSHE2dTBzOWFSdklMN01NXzlDY20xUklvTXhQb1kxMmtKTjNJdklJeTRFZXJ4T0pr?oc=5"
-    },
-    {
-      "id": "a341552e2c8adbd8",
-      "matched_keywords": [
-        "internship",
-        "intern",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-12-07T08:00:00Z",
-      "query": "quantum computing internship",
-      "score": 9,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPRC02NE00dm5LTmtSNkZRMkJWWjlEeE1Rb2lQYXBUbFRLcDVmNHVXU2NKVzRTUzBGQ0RwelEtU3Nxd2FjZEpZeHgxZW1vUmx2NDFCdkRwa1VNcjU0b2JHNjZtRkNJNVlleFdjZ09EYlkzelJZYkQ1RGZpZGNYZXlDeXR0OTZRQQ?oc=5\" target=\"_blank\">Illinois Edelheit Award Assists Students With Quantum Internships</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Quantum Zeitgeist</font>",
-      "title": "Illinois Edelheit Award Assists Students With Quantum Internships - Quantum Zeitgeist",
-      "type": "internships",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRC02NE00dm5LTmtSNkZRMkJWWjlEeE1Rb2lQYXBUbFRLcDVmNHVXU2NKVzRTUzBGQ0RwelEtU3Nxd2FjZEpZeHgxZW1vUmx2NDFCdkRwa1VNcjU0b2JHNjZtRkNJNVlleFdjZ09EYlkzelJZYkQ1RGZpZGNYZXlDeXR0OTZRQQ?oc=5"
     },
     {
       "id": "c5be8fd26b32461c",
@@ -330,21 +314,6 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWTU0eFpfT09IWVZTLXloSUNFZ2JsYm5Qbk9qOG03V2JKamFaVEVuZFN2RUlLTVlPMEJUcGd3TF9oR2x4Z1d6bThkQ0hKWFBJbnZ5Qlg3eVp4aUFScVozLU9pMzdQMG9BLW5kSXpDVGRUc0ZiOFBnZTVlbGI2am5SU093T29WWU0?oc=5"
     },
     {
-      "id": "dd03256b306f6fb9",
-      "matched_keywords": [
-        "workshop",
-        "quantum",
-        "quantum computing"
-      ],
-      "published": "2026-12-20T04:38:00Z",
-      "query": "quantum computing workshop students",
-      "score": 7,
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPVG8tVDBkbXNveElpSnI4dW1nVG5TVm9DbkdRckJmVHBBSFlLZDk3M1ZORnBMN0NwdV9vN0trck9CYUNfeHJvMkk5eE0tbGthblItWlgtaU95N0QyRDZIaG9hMnp2M0xnX2Y4U2tZN1JQVlY5d0tiS1Bkd3JIWUMyeE5sb0dOblpGQS01N0EyRHQxdUVvV1hMRTB5VVp0aXJOTW16V1JfdEF6Q3MzX2xzNjNWa9IBzwFBVV95cUxQWEJVeFhFYXJxNldPOW96YXZUZUt6RElOYUloSEx1OUpNczhLRThsNjFOeldKYnNzcTdkUmc4dW9jdWpDR0FPUS0zLUVQQ2ttNnNOYXVmOGswWXl4QWVZR2xCejU4V0RvOEsyQmhBYVRHOTMwa1cyRFNpbG5Na2RBWU5MeHZzNFFrSTN2TTJYcHlxSWtSTU1XUjhnN1E2Q280ZVFpUzFwZmQtR1VMc3N0ZGxYeV9rNFgzUUpfUm9ycVhEa19BcXduSWN5eEZpdkk?oc=5\" target=\"_blank\">Southampton High School Student Introduces Teens To Quantum Computing With New App</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Patch</font>",
-      "title": "Southampton High School Student Introduces Teens To Quantum Computing With New App - Patch",
-      "type": "other",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVG8tVDBkbXNveElpSnI4dW1nVG5TVm9DbkdRckJmVHBBSFlLZDk3M1ZORnBMN0NwdV9vN0trck9CYUNfeHJvMkk5eE0tbGthblItWlgtaU95N0QyRDZIaG9hMnp2M0xnX2Y4U2tZN1JQVlY5d0tiS1Bkd3JIWUMyeE5sb0dOblpGQS01N0EyRHQxdUVvV1hMRTB5VVp0aXJOTW16V1JfdEF6Q3MzX2xzNjNWa9IBzwFBVV95cUxQWEJVeFhFYXJxNldPOW96YXZUZUt6RElOYUloSEx1OUpNczhLRThsNjFOeldKYnNzcTdkUmc4dW9jdWpDR0FPUS0zLUVQQ2ttNnNOYXVmOGswWXl4QWVZR2xCejU4V0RvOEsyQmhBYVRHOTMwa1cyRFNpbG5Na2RBWU5MeHZzNFFrSTN2TTJYcHlxSWtSTU1XUjhnN1E2Q280ZVFpUzFwZmQtR1VMc3N0ZGxYeV9rNFgzUUpfUm9ycVhEa19BcXduSWN5eEZpdkk?oc=5"
-    },
-    {
       "id": "6d3cc64eec1031e5",
       "matched_keywords": [
         "workshop",
@@ -358,6 +327,21 @@
       "title": "Why quantum computing threatens India's telecom encryption and how DoT, C-DOT plan to respond - EdexLive",
       "type": "other",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYzM5djdkMnZieVNOVkxiZXFIb2Y4dEJma3ZHUVZJeHpjSlFNR0FvZTJzSTJHcV91SERKUGQtdHBNZlZDQmlsc1R2VWVPRGNucTlrMGhmeUhKVzB1RTBDd0ZxaXFwZmJZZ0pENUZ2MzMzV0dHdDIwd1g3Y2lLZ2FvTjlpbVRUUlVqdWJPSUNLdWhNZmtnMkwyS1RkbXpsNFFsZWJRTnVpLUtLdDBfcXVKNGs2TkNveVNld2IzbnVB0gHLAUFVX3lxTFBpNmdiMXhtZjkxc19QZWFTbllmMC1Qb2VyRWhEN3lDbjNmeC04Q091WDRqc0NtRUNFRy1HdkFvODhXU2JMMGZYNG9tS2FCS3l6QkdjYzNmNlpPNERuOUhZSF9MQXREQWNfTVBRVUxYVGNHTVFNeG1hVC1zS3VoZ2tiOUxiS1V4MXpjdFR1cmFiUmhka2pnZFZjV0V1TTk2YTBnMktzY0hDdTltWGo2NzZ3UHFJdzJ0MkV5UTRySnkyaVdVYmFleTNwT0Fn?oc=5"
+    },
+    {
+      "id": "ca679487b62bca84",
+      "matched_keywords": [
+        "workshop",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-12-19T08:00:00Z",
+      "query": "quantum computing workshop students",
+      "score": 7,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPVG8tVDBkbXNveElpSnI4dW1nVG5TVm9DbkdRckJmVHBBSFlLZDk3M1ZORnBMN0NwdV9vN0trck9CYUNfeHJvMkk5eE0tbGthblItWlgtaU95N0QyRDZIaG9hMnp2M0xnX2Y4U2tZN1JQVlY5d0tiS1Bkd3JIWUMyeE5sb0dOblpGQS01N0EyRHQxdUVvV1hMRTB5VVp0aXJOTW16V1JfdEF6Q3MzX2xzNjNWaw?oc=5\" target=\"_blank\">Southampton High School Student Introduces Teens To Quantum Computing With New App</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Patch</font>",
+      "title": "Southampton High School Student Introduces Teens To Quantum Computing With New App - Patch",
+      "type": "other",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVG8tVDBkbXNveElpSnI4dW1nVG5TVm9DbkdRckJmVHBBSFlLZDk3M1ZORnBMN0NwdV9vN0trck9CYUNfeHJvMkk5eE0tbGthblItWlgtaU95N0QyRDZIaG9hMnp2M0xnX2Y4U2tZN1JQVlY5d0tiS1Bkd3JIWUMyeE5sb0dOblpGQS01N0EyRHQxdUVvV1hMRTB5VVp0aXJOTW16V1JfdEF6Q3MzX2xzNjNWaw?oc=5"
     },
     {
       "id": "9029854f5777892d",
@@ -388,6 +372,21 @@
       "title": "UIC hosts its first quantum computing hackathon - UIC today",
       "type": "hackathons",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UNGVBWXktYVd1M0xmWWkxOHdxSlhwZ25iX0VWYWtnbWhJUm1uZ1ktRTZ4cW9NNWRjR0JrUC1nMHZrSFlvNlZRR2hfWFJsSE1qOHJDMXJsb012WW9EdXl3ckMwaTVpLTgzQnQtTlhiS29ZOU9vQUFLeWdR?oc=5"
+    },
+    {
+      "id": "e16b3af191a8caae",
+      "matched_keywords": [
+        "workshop",
+        "quantum",
+        "quantum computing"
+      ],
+      "published": "2026-11-30T08:00:00Z",
+      "query": "quantum computing workshop students",
+      "score": 7,
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTAySnlYLTM0Q3BOdnJ5eDBJSGNYN1o5MkhOX0E1Y0xiVVpJWnRULWViVEN6bnFpaDQxc3l5X3huM1hfWXc0VVpMSlljVUZzdUlNbU1wSHRkM0dIYXZ0ODZIQ1dIYnBlZmdpVEcwY3dSbGxqVjJjZDVTck5SVFhKNmFDZnVmN2c?oc=5\" target=\"_blank\">UA Little Rock to Host Arkansas Quantum Summit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">University of Arkansas at Little Rock</font>",
+      "title": "UA Little Rock to Host Arkansas Quantum Summit - University of Arkansas at Little Rock",
+      "type": "other",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTAySnlYLTM0Q3BOdnJ5eDBJSGNYN1o5MkhOX0E1Y0xiVVpJWnRULWViVEN6bnFpaDQxc3l5X3huM1hfWXc0VVpMSlljVUZzdUlNbU1wSHRkM0dIYXZ0ODZIQ1dIYnBlZmdpVEcwY3dSbGxqVjJjZDVTck5SVFhKNmFDZnVmN2c?oc=5"
     }
   ]
 }
