@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:34:09Z",
+  "generated_at": "2026-12-31T13:34:14Z",
   "items": [
     {
       "amounts": [
@@ -85,6 +85,19 @@
       "published": "2026-12-15T17:25:19Z",
       "title": "MTSU, MTE Receive $5.4M Grant for Quantum Technology Development - Rutherford Source",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTTB4XzlLYjMzMnQ4X1JCc0xaNUxTeFltVXF3NndyNTRzTXRmTENCMkZ4R05fMWNqZUpKOFVpZEZyTVBieUtiWXRIM1NjbFdTdmFvQUc3TUh0X1BoSDg2YjBleXVWUXNwNmF1TTIxeDNoQ0lMd3JvNXV6RFptaVhOdFJVREduWFc0d1JoeFRFOEFyU09BaHJz?oc=5"
+    },
+    {
+      "amounts": [
+        {
+          "amount": 40000000,
+          "currency": "USD",
+          "display": "$40 Million"
+        }
+      ],
+      "id": "e77c17e33451abff",
+      "published": "2026-12-15T08:00:00Z",
+      "title": "Monarch Quantum Secures $40 Million Convertible Note Investment from Quantinuum to Scale U.S. Quantum Photonics Manufacturing - Quantum Computing Report",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRTZ1UE5WbTBRNGxrY01iN21melNTN0NkT0V6ZWZTQ3Nld0VZbkRBMlRWT0dkMExPMld0ZTQ1Yy0tT3NRUUROVHc3RkdZTDBfTjdYNHVnYXBsZWpVb1ZQRHNYSU9xOTZZVFotT3pFR2xSLXA4OHpoWk1zMHY2NWtEd3V4aHRsbHRCeTBMWDVEM2pOTUpmaHlHVkxETFlXYnBSdjlBY3BKV0RuR19JSG1iUVFVdWVHQlQ2VFk2OEFqSkM3RDF6eFRuODJ6T3VwaTFKU050QU84VHd3V2l5aVFiQmpGeGlJS3JMSUtTdVM5RDDSAfYBQVVfeXFMUDZOUDdRSTg0d0FPQ0s5QWFKQTl5dWI5a19xMTNOcm41aF95azh5SldHZlZYVEZEc3I2Y3dWWktLbEdGYzFTQjBlaEY1dWVuRGZYSnlaVHRSdGFsaHAtVFFiYXpRXzB1Z2FvZE9MVG16a25JTjJPak53NWxtT1RRbGFjR0ZJT0RRWW1CUG16eE5pWVlkRThaZjNiZ3ZlM3BwTEhXbUhiRlZ4Z2xFLUpJN3V5WGVuX1prNjFzT0tIUVFaaUVaTzBXbEZuWDR4azFaei1WbFpUdVItYWUtQkxTSjlJMGJ1TnZQVGZ6dHh0MHRtTDFhYjZR?oc=5"
     },
     {
       "amounts": [
@@ -1490,6 +1503,19 @@
     {
       "amounts": [
         {
+          "amount": 50000000,
+          "currency": "USD",
+          "display": "$50 Million"
+        }
+      ],
+      "id": "7a64f5c22d0e5e96",
+      "published": "2026-09-19T07:00:00Z",
+      "title": "Fortaegis Technologies Raises $50 Million Series A to Deploy Hardware-Rooted Quantum-Safe Secure Compute Architecture - Quantum Computing Report",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTGE1MFZ6MWJLMW1tYlhuWUlmR05yX29pVE5VOVlHQkJvbUFiTG5Zd2tEWVZWVTc4dzQwa0NTNkw4bXY0ZlB3MWJMYXFLczBMNzZnX1Y1ZV95bV9UVHg2S1pXV1Y0eXBOamRFcUZmUS1BUzZ5eEYwSnRvNUFNalRseUs3OG5obXUwUWpCWjVkU25FLUs0TXV5YWdaYU9PVXNFa1dhc1F1bE9BaVc0QmdzNzU1T05Ud2h0RlN0ZC1WZmM1QWM2ZXpxMjRTQTZCajZQUHA5VURocDNSemhRMk1VQjVWNzZSV2vSAewBQVVfeXFMTUtGQWsyUnNJX0xIMHQ1eFpSVGZNbFg3SXhkQzd6MkVKWlpaZGlkR1RqVDJBWlFGMjRGN0JlcDJueWRNWlhpWGZNT3hpSnJ4MDFoU3c2UDE1ZGVkaS05Ykc4SjdzQ2JRS0ZCS1JuWGl5cC1RRHVXYzhxaGlscXkzYU1DTXZQbGs5eEE2elp3Ry04V1BXaEEteFBxcXVpY3RZZDc1azRBZURoWktlbkhmWDRCcHVDWkQtSGtkVm43TEgwVEhhZWpMd3A3N24takhaVjlsQnF4ckF5S3RjZHR5Q1ZhRWlfcl96eUxZSjQ?oc=5"
+    },
+    {
+      "amounts": [
+        {
           "amount": 100000000,
           "currency": "USD",
           "display": "$100 million"
@@ -2437,10 +2463,10 @@
           "display": "$30M"
         }
       ],
-      "id": "765d62609e2872d6",
+      "id": "f44d771253cf5aff",
       "published": "2026-07-21T07:00:00Z",
-      "title": "Illinois Governor announces $30M secured in grant funding for quantum technology - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQUVySmpDNVk5MWNYbjE3eFBmRGM1TWI2NElJWUt1bjNjMzVxTDBMWHQ0d2s2dG4taVRETl9oUlU3aWc3Ynd1U25BN1NyVkw4VV9KSXZ1UmxITGtZT0szaVdNN0RpZk9sNlNnZmdiNm9jeGNmT3ZqdERRV1NXREs3X0J6a2NSZFl2ZXhjT3J3QU9SOXJWM2p6anFnZG10Ync?oc=5"
+      "title": "Illinois Governor announces $30M secured in grant funding for quantum technology - WCIA.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ1hQOXRMa2tTd0FkX1pnOXIzMXJKaW44QThneU5yWVlmeHBZV21LWTU3Mk8ySHFxM0VVX2owMlFnbVZDU2dUN2ZDbXRISmFXU2VOTDVFMlFfUDljNFE5OTg5SGFtbGdBRV9EUFZHMGNkMUJJWjF4cU14T3loNlBSeVVjMXo1LXZVQ1lWa0ZYYlRyUjRwSW1kNUlBaXNSR2djc3Ffd2lVVFBNbUdMVm5hZnpWWUNsMnZnam5EMtIBwgFBVV95cUxOVnBSQlRYZWhfYnlJRDVVUTlyZGI1SmEybS1uYmxnUEhVeHFwS3ZQWFZRcUlvN2ZjaFhtUXFjNDZYTlZYRVExZzd2aTE5a2dwVXZBYWdsSldtY2c5VlFTYy1EczFCLTltRkJRUGFBWElCTnRoWGhYSE03OHl4aWJteng0NTBYNHhwdjR6SjBKMFlrQklwd3JTVHpPcHZNSEdyd21IOFBXeWNpUTFNSEJOVld3MkNvNW41MHptUEdLc0ViQQ?oc=5"
     },
     {
       "amounts": [
@@ -2450,10 +2476,10 @@
           "display": "$30M"
         }
       ],
-      "id": "f44d771253cf5aff",
+      "id": "765d62609e2872d6",
       "published": "2026-07-21T07:00:00Z",
-      "title": "Illinois Governor announces $30M secured in grant funding for quantum technology - WCIA.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ1hQOXRMa2tTd0FkX1pnOXIzMXJKaW44QThneU5yWVlmeHBZV21LWTU3Mk8ySHFxM0VVX2owMlFnbVZDU2dUN2ZDbXRISmFXU2VOTDVFMlFfUDljNFE5OTg5SGFtbGdBRV9EUFZHMGNkMUJJWjF4cU14T3loNlBSeVVjMXo1LXZVQ1lWa0ZYYlRyUjRwSW1kNUlBaXNSR2djc3Ffd2lVVFBNbUdMVm5hZnpWWUNsMnZnam5EMtIBwgFBVV95cUxOVnBSQlRYZWhfYnlJRDVVUTlyZGI1SmEybS1uYmxnUEhVeHFwS3ZQWFZRcUlvN2ZjaFhtUXFjNDZYTlZYRVExZzd2aTE5a2dwVXZBYWdsSldtY2c5VlFTYy1EczFCLTltRkJRUGFBWElCTnRoWGhYSE03OHl4aWJteng0NTBYNHhwdjR6SjBKMFlrQklwd3JTVHpPcHZNSEdyd21IOFBXeWNpUTFNSEJOVld3MkNvNW41MHptUEdLc0ViQQ?oc=5"
+      "title": "Illinois Governor announces $30M secured in grant funding for quantum technology - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQUVySmpDNVk5MWNYbjE3eFBmRGM1TWI2NElJWUt1bjNjMzVxTDBMWHQ0d2s2dG4taVRETl9oUlU3aWc3Ynd1U25BN1NyVkw4VV9KSXZ1UmxITGtZT0szaVdNN0RpZk9sNlNnZmdiNm9jeGNmT3ZqdERRV1NXREs3X0J6a2NSZFl2ZXhjT3J3QU9SOXJWM2p6anFnZG10Ync?oc=5"
     },
     {
       "amounts": [
@@ -3566,13 +3592,6 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdndybUtza3M1bzBFbjNuOHVwYXpOQzdUTWwwZHpndnVYdHpFY25iNi1rZDlGTEVicWRVa0hNUVpSNVVJNU9fcUZ3TWE3TkJvdjRxSGQtUlA1UlZLanNTMzRPbFRxOV92X1dXLVp3anZhMk5HX0xSYmNWelpsQkZPT3pnTUVCWTFPSGVqbWJ5a2lZT3N0TW9iVjk0SnpHYmtCVWNyX25PWVBJV2VjekI5eUFRX3ZoSldkTlUzMWpiUDhRaVFmYlZRUg?oc=5"
     },
     {
-      "amounts": [],
-      "id": "a543de0dba7fbe97",
-      "published": "2026-05-22T07:00:00Z",
-      "title": "Four URI students awarded mini-grants for quantum computing research – Rhody Today - The University of Rhode Island",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcVltVC1BWnoyMGhTdE43WEdlUGlsRkhRZEJlMlJTUU1ISVZRb1ljUU9hTERIazM4c24wNWFWMTFUNXVkVnozdWxhOHBOTy1YYVl3VEdDM3VwM0VQUUtha1AzeTM0WnNpbHNTYjZpSlJzOTg5LWw1TXQ5N2tVdENSaXhrc0N2TmVGVXZHN2FxYjdubDZOTV9aTDJBM2Zzako3bzcxZQ?oc=5"
-    },
-    {
       "amounts": [
         {
           "amount": 1000000000,
@@ -3584,6 +3603,13 @@
       "published": "2026-05-22T07:00:00Z",
       "title": "Alice & Bob Secures NVentures Backing and Backs Expanded €1 Billion French Plan Quantique - Quantum Computing Report",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUV8wMjhFal95OWQ1WjRCY1IzdndMVmNxMTNCNXcyMk1WRUV1cWN2Mld1dXdrdGd0c2k5bGxlNzU3UU5pLUJXYzZ6MTgzUHItYUdQYkQ4d1Q0S05ST3EycFVQYjgwcHdib3dtTkxfZWp0eG53eFhXUjk2RElQU0ljMldnOTlBSHljeGhlNUlxblVtdDRDRUh2bVhfUjU4aVBtc2hZenZfQkpVQjVmZ3hEVkh1NGY2TXRjSmxyWmcyczHSAcYBQVVfeXFMUDNJSi1uVnFmYlhXTEZTWHJiSlpCWDhraXlGbDBlazZVS2dIbmR3QmxTeng4TGdfNFI1Ti04OTJOY2llelQ2cEt4TGVQdHE0UEdmb1dQZlI4akZzNG1pajRLRDRCemQ2c3UwUUdxVzFFY1M1VVF2blNTMnliNUxuZzVvbGMxa2JFQzVtdmt6bElYenBNQ1YtWXd1WGZMS1lxbmxTVTdRSzFqc2YzTm5KX0FxZ3pkQmU5T29tdmpTb09VUkN2N21n?oc=5"
+    },
+    {
+      "amounts": [],
+      "id": "a543de0dba7fbe97",
+      "published": "2026-05-22T07:00:00Z",
+      "title": "Four URI students awarded mini-grants for quantum computing research – Rhody Today - The University of Rhode Island",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcVltVC1BWnoyMGhTdE43WEdlUGlsRkhRZEJlMlJTUU1ISVZRb1ljUU9hTERIazM4c24wNWFWMTFUNXVkVnozdWxhOHBOTy1YYVl3VEdDM3VwM0VQUUtha1AzeTM0WnNpbHNTYjZpSlJzOTg5LWw1TXQ5N2tVdENSaXhrc0N2TmVGVXZHN2FxYjdubDZOTV9aTDJBM2Zzako3bzcxZQ?oc=5"
     },
     {
       "amounts": [],
@@ -4799,6 +4825,19 @@
       "published": "2026-02-20T08:00:00Z",
       "title": "SFU to build quantum network and secure high-performance computing platform with PacifiCan investment, advancing B.C.’s defence innovation - sfu.ca",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNml0b1FxRk8zcG4zR3p5VnNFYmpMUUVwOFBiMlZvOVozQ2JQTW9PdFVDcHkzWmxmV09uYWtZSWVLVVptWW1HeUQzcVpCZkJJcFBSdVRnNzhId0hPWFd3V1luMUFzN2NTUkgyd2dWRjd4ako5ZF9aYl8xTF8xd0luclNUYXJ6U3RYSnRIWFV4NFVUSDlLeEJaYmRGTWdNVm1yRzhDYllhRFN4STFWV01uR3d3?oc=5"
+    },
+    {
+      "amounts": [
+        {
+          "amount": 1000000,
+          "currency": "USD",
+          "display": "$1M"
+        }
+      ],
+      "id": "5122a23f0371f670",
+      "published": "2026-02-18T08:00:00Z",
+      "title": "Palm Beach County Receives $1M Federal Funding to Expand Quantum Ecosystem - Quantum Computing Report",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUk12dzk1a2VPX1ZWMEgwSEx6S18xTTBrdnNDNm9wSzBVZWRFaWR2YUpiTHNvYWhSX21EVWFoR2pHZEtDbFlQejRUZVphOG10a1Y4WkszQTI3aDVOR2hrRnFoN0RsSzZfdzZZTDNPWDY2TW9UbWFYWkVqR3pFS1Jkd2N2SlRrT2dxZklDQXR0M0IwZ29paVNDSDh3V3pWdHJjeFhWQVhrVGgtOFFUVGfSAbMBQVVfeXFMT1dnUndMb0lTOTJ1YVBtWEk4eDdQZXRuanNNN0R4NU1fcVhqNmU2R3NXYlJhdDN4UThydWI3bWJZRjBvdllEcUx5WFhoRkFNZXlGSjJDc3hHaTFPQjYzS2tFQ09kNDNPXzUxdGZkQkZpOG1odHJibS1HcWRYWDZpUUtEVVgwWGs2OWlPc1hsUExqNGRFUmhvX3czMHlQNFA5X2ZpcDJIZndPVFQ0Z2xhcGVjT1k?oc=5"
     },
     {
       "amounts": [
@@ -6271,17 +6310,17 @@
     },
     {
       "amounts": [],
-      "id": "9024ca720652bee8",
-      "published": "2025-09-02T07:00:00Z",
-      "title": "Jom Luiten receives NWO grant to enhance electron microscope with microwave technology - Eindhoven University of Technology",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcUVyWGktUGh4WnBzNENzQ3htM3lXeXJwUW5zSElTeGNlZVNIR0R5TGpIT200T2lHSTIzeHlza0xSc0I3dFNNNmZiY2tfQTFUb1g4RkxCR0ppUXZ4ZHVpTjNwMGdzU3R4bW1oMG1SOUVSLU1TMDFJbE1sdmlhNzQ1MDRGZ3hpM19uT0NhYmd2R1pkY25CMlJxWlpNSVM2YkV0Wllidjd0cXpIVDBnRjlOektFajNDT0hBMkYtSGhRWkFsMzN3dFRKQUhjWG5vdnp3MEszRjZXOXl1UTFxYjZDSVZzWDRPVjk5YWc?oc=5"
-    },
-    {
-      "amounts": [],
       "id": "e9a7bee31bf95c9b",
       "published": "2025-09-02T07:00:00Z",
       "title": "Jom Luiten receives NWO grant to enhance electron microscope with microwave technology - Eindhoven University of Technology",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOa3BSRTFsS19XMjJrSXU5YVAyS091NzNxWG9mRmN6MF9ncG56UEItVVpxdWI1Sk16YV9nVE5ISHdUaUQ4OFBnOHZIalhpR192VDFBVXFRS2VfcmZ6cC15MDlhVGxxQkZsMldTTGktdDhmX2tyN2dPY3FnSUxrZUdLTl9rUEpVQjk1a2JBaDdTUnE0MnVRblhnNGV5VHJFS19iVm5vakhaQkJqNlZ4UndnQXl3TnZ3ZFpoZ1VuSjJGQ2hUOEdVMjBMTV9VbHM1NzFJTXJUdEE2bGVCYmVJODVLUFExTQ?oc=5"
+    },
+    {
+      "amounts": [],
+      "id": "9024ca720652bee8",
+      "published": "2025-09-02T07:00:00Z",
+      "title": "Jom Luiten receives NWO grant to enhance electron microscope with microwave technology - Eindhoven University of Technology",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcUVyWGktUGh4WnBzNENzQ3htM3lXeXJwUW5zSElTeGNlZVNIR0R5TGpIT200T2lHSTIzeHlza0xSc0I3dFNNNmZiY2tfQTFUb1g4RkxCR0ppUXZ4ZHVpTjNwMGdzU3R4bW1oMG1SOUVSLU1TMDFJbE1sdmlhNzQ1MDRGZ3hpM19uT0NhYmd2R1pkY25CMlJxWlpNSVM2YkV0Wllidjd0cXpIVDBnRjlOektFajNDT0hBMkYtSGhRWkFsMzN3dFRKQUhjWG5vdnp3MEszRjZXOXl1UTFxYjZDSVZzWDRPVjk5YWc?oc=5"
     },
     {
       "amounts": [],
@@ -6756,19 +6795,6 @@
     {
       "amounts": [
         {
-          "amount": 9000000,
-          "currency": "USD",
-          "display": "$9M"
-        }
-      ],
-      "id": "ecee79ab4617971b",
-      "published": "2025-01-21T08:00:00Z",
-      "title": "Science researchers receive $9M in NSERC Quantum Grants - University of Waterloo",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX3hTcnY0NkR2dDY1LVE4cUNYeDdPUDNNWE42VVk1R19HQmJJWWhvQ3gyNGhOcTZ6d2JrZHRLTDROTjB0NlREb3RGSzVyNzFSMWhaQ3RKR1QtakM4RnFNMnljdzlNQkFHRHNERVBIYnpXaUI4eFNGWWVvN2RFdVJ0YlZnaXBlcUszczM1WjRR?oc=5"
-    },
-    {
-      "amounts": [
-        {
           "amount": 8000000,
           "currency": "USD",
           "display": "$8 million"
@@ -6778,6 +6804,19 @@
       "published": "2025-01-21T08:00:00Z",
       "title": "More than $8 million awarded to INRS, a leader in quantum research - Gouvernement du Québec",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTjBVRUR0QzdDZVhGOHRSZmFDVDBMSVRSQkV6VmppNEFVd0ZDTksySkFtZmJrZHZQNnFoazd0Z0t6N29EY2hHcC1DaFgycHh0dUFjLUlRSE5sdUFKeUcyZ2VjYW1rTkdQeDBlMWJNTFZJR2F2TXVXeHhpZkdhUnV3bVJhcHFVcldDNnRSYndOYjlKR1A5a3NoSFdQY25DOHVIRUpOUHVxY3NheUViSkZsRWpuLVF4MkJyWWc?oc=5"
+    },
+    {
+      "amounts": [
+        {
+          "amount": 9000000,
+          "currency": "USD",
+          "display": "$9M"
+        }
+      ],
+      "id": "ecee79ab4617971b",
+      "published": "2025-01-21T08:00:00Z",
+      "title": "Science researchers receive $9M in NSERC Quantum Grants - University of Waterloo",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX3hTcnY0NkR2dDY1LVE4cUNYeDdPUDNNWE42VVk1R19HQmJJWWhvQ3gyNGhOcTZ6d2JrZHRLTDROTjB0NlREb3RGSzVyNzFSMWhaQ3RKR1QtakM4RnFNMnljdzlNQkFHRHNERVBIYnpXaUI4eFNGWWVvN2RFdVJ0YlZnaXBlcUszczM1WjRR?oc=5"
     },
     {
       "amounts": [],
@@ -7414,16 +7453,16 @@
     },
     {
       "amounts": [],
-      "id": "16156bddcff7505b",
+      "id": "a8cf731a474cd03c",
       "published": "2024-01-19T08:00:00Z",
-      "title": "Finnish Quantum Flagship receives significant funding – Tampere University participates in quantum matter research - tuni.fi",
+      "title": "Finnish Quantum Flagship receives significant funding – Tampere University participates in quantum matter research - www.tuni.fi",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON1QxbVNQRko4bXJNTmVmNWdlcXBBTGwtN0ZOTktiUWdkZzZ2bTRCNTFrSmd2bUhtOEhnR0cxc0ZESnFIem0yX1VxcU0xOTc5cHpvWkdqbEV5VU1TVjVoLVl0SmJrdkE3RHdfUVBtSS1YVkhOa1FEY201bTdvT0lVTU5LWkVPc1pVT3RCUlR6Rkl2SWt6V2RQTDEzXzB1Qlg1ekxyV0lITEw5RUtvZVBodWJhT0lEUQ?oc=5"
     },
     {
       "amounts": [],
-      "id": "a8cf731a474cd03c",
+      "id": "16156bddcff7505b",
       "published": "2024-01-19T08:00:00Z",
-      "title": "Finnish Quantum Flagship receives significant funding – Tampere University participates in quantum matter research - www.tuni.fi",
+      "title": "Finnish Quantum Flagship receives significant funding – Tampere University participates in quantum matter research - tuni.fi",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON1QxbVNQRko4bXJNTmVmNWdlcXBBTGwtN0ZOTktiUWdkZzZ2bTRCNTFrSmd2bUhtOEhnR0cxc0ZESnFIem0yX1VxcU0xOTc5cHpvWkdqbEV5VU1TVjVoLVl0SmJrdkE3RHdfUVBtSS1YVkhOa1FEY201bTdvT0lVTU5LWkVPc1pVT3RCUlR6Rkl2SWt6V2RQTDEzXzB1Qlg1ekxyV0lITEw5RUtvZVBodWJhT0lEUQ?oc=5"
     },
     {
@@ -7486,6 +7525,19 @@
       "published": "2024-01-08T08:00:00Z",
       "title": "Anupam Mazumdar receives grant for research project ' ‘MAST-QG: Macroscopic superpositions towards witnessing the quantum nature of gravity’. - Rijksuniversiteit Groningen",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdWRXSW9WbzBqalk4dC0tUGJzU0t6QjBxdy1ELVhVNXo0Y0ZWYUxkWXpTdjNZenVZZkFTNndBcEx0WjlEd2QwRk5IaUdqU0RnMHFrWlJJcTVmZ1FKNXVuTTRWdllEV1Rua3BYQmdJY09hR2M0eVNSSGRtWXZhVGtKUlpFTQ?oc=5"
+    },
+    {
+      "amounts": [
+        {
+          "amount": 100000,
+          "currency": "USD",
+          "display": "$100,000"
+        }
+      ],
+      "id": "27f0248bffc21155",
+      "published": "2023-12-21T08:00:00Z",
+      "title": "Tuskegee University Team Receives 2023 $100,000 IBM-SPIE HBCU Faculty Accelerator Award in Quantum Optics And Photonics - The Quantum Insider",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcnRUb3ptaGU4Q0R2OXUxMjNzSkJwUFJQYnB0M1J2M2l4MlNxdExSOGNLNDFWQTdwcUM4SmE0TjFqS3RKTmRtNlY1UzFxak15TEJtME9lWlZFWFRnVnNBVENvak8wU1pSZHRpUllkd3RHMDkxYkI4TnhBQktCd1I3X09Zc3M1ZFZNLVFMdldaYjNIb3IzYjIxVlZIMV90RmxVaDZySnZNak9nd1Y0RHlJaW1wLXRLdHVZaHNrc19tNFdvTHJSdEw2aW41a2YwOHRvdElVNW9scDg5Yi1sWDY0ZDVGaHViTEVYSHJ1Y3pjUW8?oc=5"
     },
     {
       "amounts": [
@@ -7812,6 +7864,13 @@
       "published": "2023-06-20T07:00:00Z",
       "title": "King's scientists awarded two research grants to make quantum computing more reliable - kcl.ac.uk",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tcnVUaWw0WFpSTURpV1RBckJ6UC1ZLXJodnMzRmNyZFYwa0pybGxtV0tNREJCVU1MUUlVQk92TkdlUl9reEFNQVBnR1MzU3BFODZnYml1c0pOdDQ1ZlpBOTdNMFpBZjVCM1lpQnJiMGR4dEJ4azVTeUFhUQ?oc=5"
+    },
+    {
+      "amounts": [],
+      "id": "accfb8ba86f152ee",
+      "published": "2023-05-25T07:00:00Z",
+      "title": "Rob Thew & Hugo Zbinden Awarded Quantum Transitional Measures Grant - UNIGE",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObWFKYWhxaGIxMnJSdldQWWpHcC1RQlFybzZGWWZOZjFWbmZxTEZQbk84VTY3Z3hSNzVmdGRpc2k3OGFEOTV1dThPS0Y0d3o1bE9fdlA4cE5SbWRnWWhUSEtRQWM4ZlJETDZpV19hNmVaR1d1NU11R2JvRmJnOHJEdklsQjFVUFd0V3NWQVpaNDl1YXJQaGFqOFdjVzdFVkRxLV8wNXpzV3k?oc=5"
     },
     {
       "amounts": [],
