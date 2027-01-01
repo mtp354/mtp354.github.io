@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-31T13:34:14Z",
+  "generated_at": "2027-01-01T13:34:15Z",
   "items": [
     {
       "application_source": "Grants.gov",
       "deadline": "2027-04-30",
       "eligibility": [
-        "Private institutions of higher education",
+        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
         "Individuals",
-        "Independent school districts",
-        "Small businesses",
-        "Public and State controlled institutions of higher education",
         "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+        "Independent school districts",
+        "Public and State controlled institutions of higher education",
+        "Private institutions of higher education",
         "For profit organizations other than small businesses",
-        "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        "Small businesses"
       ],
       "grant_disposition": "actionable",
       "id": "1a7530639af44b85",
@@ -41,8 +41,8 @@
       "application_source": "Grants.gov",
       "deadline": "2027-02-19",
       "eligibility": [
-        "Public and State controlled institutions of higher education",
-        "Private institutions of higher education"
+        "Private institutions of higher education",
+        "Public and State controlled institutions of higher education"
       ],
       "grant_disposition": "actionable",
       "id": "6e9991a9c7c3a870",
@@ -98,7 +98,7 @@
         "quantum computing",
         "quantum technology"
       ],
-      "published": "2026-11-17T08:00:00Z",
+      "published": "2026-11-18T08:00:00Z",
       "query": "quantum computing workshop students",
       "score": 10,
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOZUhzUFFnZjBBV2R0T3FOLWVkWWxJWF9oNVllbXVVWDRzUDBTZ0N0MHV3b1VNblZaM3QwczZ4QWItZGNPVWtEVkdhMXJ4dXdubEdSTGVTQUhHVVFzbTVobUhzQ2FXM1doQk9WVWVubGZSSkpxUFNkVjd1eUwzTnE5dkxYRnJLcFprT0ZDV19tRW9icWViUTZpNC01OFk3VXhtQVk0R0FBNHBvVzEyS3FrUTZrSW54OVNSNVRvc3kzQmpFYXhpTkhxRXNIRjRxbEXSAdQBQVVfeXFMUHJZSFhHMEowc2NQdE5lSllJUm1jZE53YVgwSVcta3FBX3ZQQ3F0a2FxMW5GcTB4ekVnOHlXZXROOWRSMnVmenlaMHFfdnJld0laTlphSzh5cmlSQjZ2VElTaXZ4REtFa0RJaDE2SnBzd25xQXFhMUlKd1hLNXRNQWxiLVdGVWFQVTFVS2x1eTJOQlVsN2JBeVRma04wRUY4T2FqR1hzU2J1TlR4b2xuRWZCOFdzdlBfOTZKa3NtSEVtUHg0a0JjX0dtOHlRQ2NyZlFvclk?oc=5\" target=\"_blank\">NIELIT Hyderabad trains over 200 students in quantum technology</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ET Education</font>",
